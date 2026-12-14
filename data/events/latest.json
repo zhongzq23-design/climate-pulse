@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated_at": "2026-12-13T13:32:15Z",
+  "generated_at": "2026-12-14T06:29:09Z",
   "monitor": {
     "cadence": "3x daily",
     "schedule_utc": [
@@ -25,8 +25,11 @@
           21
         ]
       ],
-      "recovered_source_events": 41,
-      "errors": []
+      "recovered_source_events": 0,
+      "errors": [
+        "8-14d:HTTPError:HTTP Error 503: Service Unavailable",
+        "15-21d:HTTPError:HTTP Error 503: Service Unavailable"
+      ]
     },
     "wildfire_identity_policy": "distinct wildfire source IDs are published individually; proximity does not merge or cluster fires",
     "storm_display_rule": "CEMS activation OR GDACS Orange/Red OR populated GDACS TC footprint; EONET-only fallback uses populated 300 km center buffer",
@@ -44,7 +47,7 @@
       "no_polygon_behavior": "do not display a footprint panel or polygon-derived exposure metric"
     },
     "asset_exposure": {
-      "calculated_at": "2026-12-13T13:35:09Z",
+      "calculated_at": "2026-12-14T06:29:34Z",
       "drought": "mapped area; MODIS 2024 land/forest area and FAO CROPGRIDS 2020 crop physical area when prepared",
       "wildfire": "MODIS 2024 forest area within mapped wildfire footprint when prepared",
       "flood_population": "GHSL 2025 population inside the QC-passed GDACS reported flood event-area polygon; labelled potentially affected population, not confirmed impact",
@@ -78,13 +81,11 @@
     },
     "incremental_event_refresh": {
       "version": "INCREMENTAL_EVENT_REFRESH_V1",
-      "changed_canonical_event_count": 5,
+      "changed_canonical_event_count": 3,
       "changed_canonical_event_ids": [
         "cems-EMSR939",
         "cems-EMSR940",
-        "eonet-EONET_26869",
-        "gdacs-WF-1034326",
-        "gdacs-WF-1034330"
+        "eonet-EONET_26869"
       ],
       "strategy": "reuse unchanged published products; run existing expensive event enrichers only on changed canonical events; rebuild global display afterward"
     }
@@ -97,8 +98,8 @@
     },
     "gdacs": {
       "status": "stale_carry_forward",
-      "relevant_count": 71,
-      "error": "TimeoutError: The read operation timed out"
+      "relevant_count": 73,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     "cems": {
       "status": "ok",
@@ -124,7 +125,7 @@
       "lat": 2.3,
       "lon": 72.8,
       "status": "Open",
-      "updated": "Updated 2 days ago",
+      "updated": "Updated 3 days ago",
       "priority": "Standard",
       "climate_link": "Not assessed",
       "summary": "Storm event tracked by NASA EONET.",
@@ -142,21 +143,21 @@
       "origin": "eonet",
       "title": "Tropical Cyclone Bertrand",
       "type": "Storm",
-      "region": "-14.10°, 69.70°",
-      "lat": -14.1,
-      "lon": 69.7,
+      "region": "-15.50°, 67.80°",
+      "lat": -15.5,
+      "lon": 67.8,
       "status": "Open",
-      "updated": "Updated 14 h ago",
+      "updated": "Updated 6 h ago",
       "priority": "Standard",
       "climate_link": "Not assessed",
       "summary": "Storm event tracked by NASA EONET.",
       "source": "NASA EONET",
       "source_url": "https://www.metoc.navy.mil/jtwc/products/sh0527.tcw",
-      "event_date": "2026-12-13T00:00:00Z",
-      "source_updated_at": "2026-12-13T00:00:00Z",
+      "event_date": "2026-12-14T00:00:00Z",
+      "source_updated_at": "2026-12-14T00:00:00Z",
       "event_start": "2026-12-03T06:00:00Z",
       "event_end": null,
-      "last_detection": "2026-12-13T00:00:00Z"
+      "last_detection": "2026-12-14T00:00:00Z"
     },
     {
       "id": "gdacs-TC-1001356",
@@ -1792,52 +1793,6 @@
       "burned_area_ha": 22914.0
     },
     {
-      "id": "cems-EMSR940",
-      "source_id": "EMSR940",
-      "origin": "cems",
-      "title": "Flood in Maldives",
-      "type": "Flood",
-      "region": "Maldives",
-      "lat": 2.283552857445973,
-      "lon": 73.22560241262677,
-      "status": "Active",
-      "updated": "Updated 1 h ago",
-      "priority": "Review",
-      "climate_link": "Not assessed",
-      "summary": "Copernicus EMS Rapid Mapping activation EMSR940.",
-      "source": "Copernicus CEMS",
-      "source_url": "https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR940",
-      "event_date": "2026-12-13T12:57:03.672714",
-      "source_updated_at": "2026-12-13T12:57:03.672714",
-      "event_start": "2026-12-10T00:00:00",
-      "event_end": null,
-      "last_detection": "2026-12-13T12:57:03.672714",
-      "gdacs_id": null
-    },
-    {
-      "id": "cems-EMSR939",
-      "source_id": "EMSR939",
-      "origin": "cems",
-      "title": "Flood in Manabi, Ecuador",
-      "type": "Flood",
-      "region": "Ecuador",
-      "lat": -0.585691,
-      "lon": -80.408174,
-      "status": "Active",
-      "updated": "Updated 4 h ago",
-      "priority": "Review",
-      "climate_link": "Not assessed",
-      "summary": "Copernicus EMS Rapid Mapping activation EMSR939. Linked GDACS ID: FL1104167.",
-      "source": "Copernicus CEMS",
-      "source_url": "https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR939",
-      "event_date": "2026-12-13T09:32:41.548053",
-      "source_updated_at": "2026-12-13T09:32:41.548053",
-      "event_start": "2026-12-04T22:00:00",
-      "event_end": null,
-      "last_detection": "2026-12-13T09:32:41.548053",
-      "gdacs_id": "FL1104167"
-    },
-    {
       "id": "gdacs-WF-1034326",
       "source_id": "1034326",
       "origin": "gdacs",
@@ -1882,9 +1837,198 @@
       "event_end": "2026-12-13T00:00:00",
       "last_detection": "2026-12-13T00:00:00",
       "burned_area_ha": 15462.0
+    },
+    {
+      "id": "cems-EMSR940",
+      "source_id": "EMSR940",
+      "origin": "cems",
+      "title": "Flood in Maldives",
+      "type": "Flood",
+      "region": "Maldives",
+      "lat": 2.283552857445973,
+      "lon": 73.22560241262677,
+      "status": "Active",
+      "updated": "Updated 8 h ago",
+      "priority": "Review",
+      "climate_link": "Not assessed",
+      "summary": "Copernicus EMS Rapid Mapping activation EMSR940.",
+      "source": "Copernicus CEMS",
+      "source_url": "https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR940",
+      "event_date": "2026-12-13T22:02:32.609711",
+      "source_updated_at": "2026-12-13T22:02:32.609711",
+      "event_start": "2026-12-10T00:00:00",
+      "event_end": null,
+      "last_detection": "2026-12-13T22:02:32.609711",
+      "gdacs_id": null
+    },
+    {
+      "id": "cems-EMSR939",
+      "source_id": "EMSR939",
+      "origin": "cems",
+      "title": "Flood in Manabi, Ecuador",
+      "type": "Flood",
+      "region": "Ecuador",
+      "lat": -0.585691,
+      "lon": -80.408174,
+      "status": "Active",
+      "updated": "Updated 10 h ago",
+      "priority": "Review",
+      "climate_link": "Not assessed",
+      "summary": "Copernicus EMS Rapid Mapping activation EMSR939. Linked GDACS ID: FL1104167.",
+      "source": "Copernicus CEMS",
+      "source_url": "https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR939",
+      "event_date": "2026-12-13T20:27:01.746340",
+      "source_updated_at": "2026-12-13T20:27:01.746340",
+      "event_start": "2026-12-04T22:00:00",
+      "event_end": null,
+      "last_detection": "2026-12-13T20:27:01.746340",
+      "gdacs_id": "FL1104167"
     }
   ],
   "canonical_events": [
+    {
+      "id": "eonet-EONET_26869",
+      "source_id": "EONET_26869",
+      "origin": "eonet",
+      "title": "Tropical Cyclone Bertrand",
+      "type": "Storm",
+      "region": "-15.50°, 67.80°",
+      "lat": -15.5,
+      "lon": 67.8,
+      "status": "Open",
+      "updated": "Updated 6 h ago",
+      "priority": "Standard",
+      "climate_link": "Not assessed",
+      "summary": "Storm event tracked by NASA EONET.",
+      "source": "NASA EONET",
+      "source_url": "https://www.metoc.navy.mil/jtwc/products/sh0527.tcw",
+      "event_date": "2026-12-14T00:00:00Z",
+      "source_updated_at": "2026-12-14T00:00:00Z",
+      "event_start": "2026-12-03T06:00:00Z",
+      "event_end": null,
+      "last_detection": "2026-12-14T00:00:00Z",
+      "source_urls": [
+        "https://www.metoc.navy.mil/jtwc/products/sh0527.tcw"
+      ],
+      "source_members": [
+        {
+          "origin": "eonet",
+          "source_id": "EONET_26869"
+        }
+      ],
+      "exposure": {
+        "hazard": "storm",
+        "footprint_method": "300_km_point_population_fallback",
+        "population_within_300km_of_center": 0,
+        "quality": "screening",
+        "metric_provenance": {
+          "population_within_300km_of_center": {
+            "source": "Climate Pulse",
+            "source_field": "population_within_300km_of_center",
+            "method": "300 km centre proximity × JRC GHSL 2025",
+            "derived_by_climate_pulse": true
+          }
+        }
+      },
+      "display_rule": "eonet_center_within_300km_of_populated_land",
+      "display_eligible": false,
+      "climate_context": {
+        "status": "unavailable",
+        "reason": "No valid CRU land grid cell within 500 km of the reported coordinate",
+        "variables": [
+          "tmp",
+          "pre"
+        ]
+      }
+    },
+    {
+      "id": "cems-EMSR940",
+      "source_id": "EMSR940",
+      "origin": "cems",
+      "title": "Flood in Maldives",
+      "type": "Flood",
+      "region": "Maldives",
+      "lat": 2.283552857445973,
+      "lon": 73.22560241262677,
+      "status": "Active",
+      "updated": "Updated 8 h ago",
+      "priority": "Review",
+      "climate_link": "Not assessed",
+      "summary": "Copernicus EMS Rapid Mapping activation EMSR940.",
+      "source": "Copernicus CEMS",
+      "source_url": "https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR940",
+      "event_date": "2026-12-13T22:02:32.609711",
+      "source_updated_at": "2026-12-13T22:02:32.609711",
+      "event_start": "2026-12-10T00:00:00",
+      "event_end": null,
+      "last_detection": "2026-12-13T22:02:32.609711",
+      "gdacs_id": null,
+      "source_urls": [
+        "https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR940"
+      ],
+      "source_members": [
+        {
+          "origin": "cems",
+          "source_id": "EMSR940"
+        }
+      ],
+      "climate_context": {
+        "status": "ready",
+        "path": "data/climate/event_timeseries/cems-EMSR940.json",
+        "variables": [
+          "tmp",
+          "pre"
+        ],
+        "grid_lat": 4.25,
+        "grid_lon": 73.25,
+        "grid_distance_km": 218.7,
+        "recent_status": "ready"
+      }
+    },
+    {
+      "id": "cems-EMSR939",
+      "source_id": "EMSR939",
+      "origin": "cems",
+      "title": "Flood in Manabi, Ecuador",
+      "type": "Flood",
+      "region": "Ecuador",
+      "lat": -0.585691,
+      "lon": -80.408174,
+      "status": "Active",
+      "updated": "Updated 10 h ago",
+      "priority": "Review",
+      "climate_link": "Not assessed",
+      "summary": "Copernicus EMS Rapid Mapping activation EMSR939. Linked GDACS ID: FL1104167.",
+      "source": "Copernicus CEMS",
+      "source_url": "https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR939",
+      "event_date": "2026-12-13T20:27:01.746340",
+      "source_updated_at": "2026-12-13T20:27:01.746340",
+      "event_start": "2026-12-04T22:00:00",
+      "event_end": null,
+      "last_detection": "2026-12-13T20:27:01.746340",
+      "gdacs_id": "FL1104167",
+      "source_urls": [
+        "https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR939"
+      ],
+      "source_members": [
+        {
+          "origin": "cems",
+          "source_id": "EMSR939"
+        }
+      ],
+      "climate_context": {
+        "status": "ready",
+        "path": "data/climate/event_timeseries/cems-EMSR939.json",
+        "variables": [
+          "tmp",
+          "pre"
+        ],
+        "grid_lat": -0.75,
+        "grid_lon": -80.25,
+        "grid_distance_km": 25.4,
+        "recent_status": "ready"
+      }
+    },
     {
       "id": "gdacs-WF-1034326",
       "source_id": "1034326",
@@ -1916,7 +2060,6 @@
           "source_id": "1034326"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -1972,15 +2115,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 11412.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 9,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 11412.0,
-        "wildfire_start_date": "2026-12-03",
-        "wildfire_last_detection": "2026-12-13",
-        "wildfire_duration_days": 10
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034326.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -1997,13 +2137,17 @@
         "relative_area_difference_pct": 0.87,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034326.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 9,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 11412.0,
+        "wildfire_start_date": "2026-12-03",
+        "wildfire_last_detection": "2026-12-13",
+        "wildfire_duration_days": 10
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034326.json",
@@ -2015,50 +2159,6 @@
         "grid_lat": -17.75,
         "grid_lon": 144.75,
         "grid_distance_km": 10.9,
-        "recent_status": "ready"
-      }
-    },
-    {
-      "id": "cems-EMSR940",
-      "source_id": "EMSR940",
-      "origin": "cems",
-      "title": "Flood in Maldives",
-      "type": "Flood",
-      "region": "Maldives",
-      "lat": 2.283552857445973,
-      "lon": 73.22560241262677,
-      "status": "Active",
-      "updated": "Updated 1 h ago",
-      "priority": "Review",
-      "climate_link": "Not assessed",
-      "summary": "Copernicus EMS Rapid Mapping activation EMSR940.",
-      "source": "Copernicus CEMS",
-      "source_url": "https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR940",
-      "event_date": "2026-12-13T12:57:03.672714",
-      "source_updated_at": "2026-12-13T12:57:03.672714",
-      "event_start": "2026-12-10T00:00:00",
-      "event_end": null,
-      "last_detection": "2026-12-13T12:57:03.672714",
-      "gdacs_id": null,
-      "source_urls": [
-        "https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR940"
-      ],
-      "source_members": [
-        {
-          "origin": "cems",
-          "source_id": "EMSR940"
-        }
-      ],
-      "climate_context": {
-        "status": "ready",
-        "path": "data/climate/event_timeseries/cems-EMSR940.json",
-        "variables": [
-          "tmp",
-          "pre"
-        ],
-        "grid_lat": 4.25,
-        "grid_lon": 73.25,
-        "grid_distance_km": 218.7,
         "recent_status": "ready"
       }
     },
@@ -2093,7 +2193,6 @@
           "source_id": "1034330"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "gdacs_event_id": "1034330",
@@ -2126,15 +2225,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 15462.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 7,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 15462.0,
-        "wildfire_start_date": "2026-12-04",
-        "wildfire_last_detection": "2026-12-13",
-        "wildfire_duration_days": 9
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034330.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -2151,13 +2247,17 @@
         "relative_area_difference_pct": 0.07,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034330.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 7,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 15462.0,
+        "wildfire_start_date": "2026-12-04",
+        "wildfire_last_detection": "2026-12-13",
+        "wildfire_duration_days": 9
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034330.json",
@@ -2169,50 +2269,6 @@
         "grid_lat": 8.75,
         "grid_lon": 22.25,
         "grid_distance_km": 33.7,
-        "recent_status": "ready"
-      }
-    },
-    {
-      "id": "cems-EMSR939",
-      "source_id": "EMSR939",
-      "origin": "cems",
-      "title": "Flood in Manabi, Ecuador",
-      "type": "Flood",
-      "region": "Ecuador",
-      "lat": -0.585691,
-      "lon": -80.408174,
-      "status": "Active",
-      "updated": "Updated 4 h ago",
-      "priority": "Review",
-      "climate_link": "Not assessed",
-      "summary": "Copernicus EMS Rapid Mapping activation EMSR939. Linked GDACS ID: FL1104167.",
-      "source": "Copernicus CEMS",
-      "source_url": "https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR939",
-      "event_date": "2026-12-13T09:32:41.548053",
-      "source_updated_at": "2026-12-13T09:32:41.548053",
-      "event_start": "2026-12-04T22:00:00",
-      "event_end": null,
-      "last_detection": "2026-12-13T09:32:41.548053",
-      "gdacs_id": "FL1104167",
-      "source_urls": [
-        "https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR939"
-      ],
-      "source_members": [
-        {
-          "origin": "cems",
-          "source_id": "EMSR939"
-        }
-      ],
-      "climate_context": {
-        "status": "ready",
-        "path": "data/climate/event_timeseries/cems-EMSR939.json",
-        "variables": [
-          "tmp",
-          "pre"
-        ],
-        "grid_lat": -0.75,
-        "grid_lon": -80.25,
-        "grid_distance_km": 25.4,
         "recent_status": "ready"
       }
     },
@@ -3367,61 +3423,6 @@
         "grid_lon": 135.75,
         "grid_distance_km": 26.4,
         "recent_status": "ready"
-      }
-    },
-    {
-      "id": "eonet-EONET_26869",
-      "source_id": "EONET_26869",
-      "origin": "eonet",
-      "title": "Tropical Cyclone Bertrand",
-      "type": "Storm",
-      "region": "-14.10°, 69.70°",
-      "lat": -14.1,
-      "lon": 69.7,
-      "status": "Open",
-      "updated": "Updated 14 h ago",
-      "priority": "Standard",
-      "climate_link": "Not assessed",
-      "summary": "Storm event tracked by NASA EONET.",
-      "source": "NASA EONET",
-      "source_url": "https://www.metoc.navy.mil/jtwc/products/sh0527.tcw",
-      "event_date": "2026-12-13T00:00:00Z",
-      "source_updated_at": "2026-12-13T00:00:00Z",
-      "event_start": "2026-12-03T06:00:00Z",
-      "event_end": null,
-      "last_detection": "2026-12-13T00:00:00Z",
-      "source_urls": [
-        "https://www.metoc.navy.mil/jtwc/products/sh0527.tcw"
-      ],
-      "source_members": [
-        {
-          "origin": "eonet",
-          "source_id": "EONET_26869"
-        }
-      ],
-      "exposure": {
-        "hazard": "storm",
-        "footprint_method": "300_km_point_population_fallback",
-        "population_within_300km_of_center": 0,
-        "quality": "screening",
-        "metric_provenance": {
-          "population_within_300km_of_center": {
-            "source": "Climate Pulse",
-            "source_field": "population_within_300km_of_center",
-            "method": "300 km centre proximity × JRC GHSL 2025",
-            "derived_by_climate_pulse": true
-          }
-        }
-      },
-      "display_rule": "eonet_center_within_300km_of_populated_land",
-      "display_eligible": false,
-      "climate_context": {
-        "status": "unavailable",
-        "reason": "No valid CRU land grid cell within 500 km of the reported coordinate",
-        "variables": [
-          "tmp",
-          "pre"
-        ]
       }
     },
     {
@@ -10744,17 +10745,17 @@
       "lat": 2.283552857445973,
       "lon": 73.22560241262677,
       "status": "Active",
-      "updated": "Updated 1 h ago",
+      "updated": "Updated 8 h ago",
       "priority": "Review",
       "climate_link": "Not assessed",
       "summary": "Copernicus EMS Rapid Mapping activation EMSR940.",
       "source": "Copernicus CEMS",
       "source_url": "https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR940",
-      "event_date": "2026-12-13T12:57:03.672714",
-      "source_updated_at": "2026-12-13T12:57:03.672714",
+      "event_date": "2026-12-13T22:02:32.609711",
+      "source_updated_at": "2026-12-13T22:02:32.609711",
       "event_start": "2026-12-10T00:00:00",
       "event_end": null,
-      "last_detection": "2026-12-13T12:57:03.672714",
+      "last_detection": "2026-12-13T22:02:32.609711",
       "gdacs_id": null,
       "source_urls": [
         "https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR940"
@@ -10788,17 +10789,17 @@
       "lat": -0.585691,
       "lon": -80.408174,
       "status": "Active",
-      "updated": "Updated 4 h ago",
+      "updated": "Updated 10 h ago",
       "priority": "Review",
       "climate_link": "Not assessed",
       "summary": "Copernicus EMS Rapid Mapping activation EMSR939. Linked GDACS ID: FL1104167.",
       "source": "Copernicus CEMS",
       "source_url": "https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR939",
-      "event_date": "2026-12-13T09:32:41.548053",
-      "source_updated_at": "2026-12-13T09:32:41.548053",
+      "event_date": "2026-12-13T20:27:01.746340",
+      "source_updated_at": "2026-12-13T20:27:01.746340",
       "event_start": "2026-12-04T22:00:00",
       "event_end": null,
-      "last_detection": "2026-12-13T09:32:41.548053",
+      "last_detection": "2026-12-13T20:27:01.746340",
       "gdacs_id": "FL1104167",
       "source_urls": [
         "https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR939"
@@ -12766,7 +12767,7 @@
     }
   ],
   "hazard_exposure": {
-    "calculated_at": "2026-12-13T13:34:00Z",
+    "calculated_at": "2026-12-14T06:29:33Z",
     "wildfire_rule": "GDACS Orange/Red visible; Green requires burned area >= 10,000 ha AND population within 5 km > 10,000. GDACS/GWIS POP scalars are preferred; polygon × GHSL is fallback only.",
     "storm_rule": "GDACS advisory pop39/pop74/popstormsurge preferred; polygon × GHSL is fallback when structured source exposure is unavailable. Orange/Red remain visible.",
     "interpretation": "Exposure is not observed harm, casualties, displacement, crop loss or economic loss.",
@@ -12788,7 +12789,7 @@
     "wildfire_source_alignment": "GDACS/GWIS current-episode headline metrics; event-list values are discovery metadata only."
   },
   "asset_exposure": {
-    "calculated_at": "2026-12-13T13:35:09Z",
+    "calculated_at": "2026-12-14T06:29:34Z",
     "drought": "mapped area; MODIS 2024 land/forest area and FAO CROPGRIDS 2020 crop physical area when prepared",
     "wildfire": "MODIS 2024 forest area within mapped wildfire footprint when prepared",
     "flood_population": "GHSL 2025 population inside the QC-passed GDACS reported flood event-area polygon; labelled potentially affected population, not confirmed impact",
