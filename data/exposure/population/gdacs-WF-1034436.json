@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "event_id": "gdacs-WF-1034436",
+  "event_type": "Wildfire",
+  "title": "Forest fires in Australia",
+  "region": "Australia",
+  "calculated_at": "2026-12-15T05:52:41Z",
+  "population_reference": {
+    "dataset": "JRC GHSL GHS-WUP-POP R2025A",
+    "epoch": 2025,
+    "resolution": "~1 km authoritative source",
+    "interpretation": "Population exposure, not observed casualties or economic loss"
+  },
+  "hazard": "wildfire",
+  "gdacs_event_id": "1034436",
+  "gdacs_episode_id": 7,
+  "footprint_method": "GDACS burned-area/event polygon",
+  "population_direct": 0,
+  "population_within_5km": 2,
+  "quality": "high_spatial_reference_fallback",
+  "metric_provenance": {
+    "population_direct": {
+      "source": "Climate Pulse",
+      "source_field": "population_direct",
+      "method": "GDACS mapped fire polygon × JRC GHSL 2025",
+      "derived_by_climate_pulse": true
+    },
+    "population_within_5km": {
+      "source": "Climate Pulse",
+      "source_field": "population_within_5km",
+      "method": "GDACS mapped fire polygon + 5 km × JRC GHSL 2025",
+      "derived_by_climate_pulse": true
+    },
+    "burned_area_ha": {
+      "source": "GDACS/GWIS",
+      "source_field": "severitytext",
+      "method": "source_reported_current_episode",
+      "derived_by_climate_pulse": false,
+      "gdacs_episode_id": 7
+    }
+  },
+  "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
+  "burned_area_ha": 16527.0
+}
