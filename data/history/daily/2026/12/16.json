@@ -2,79 +2,68 @@
   "schema_version": "2.0",
   "date_utc": "2026-12-16",
   "first_run_at": "2026-12-16T03:46:31Z",
-  "last_run_at": "2026-12-16T03:46:31Z",
-  "run_count": 1,
+  "last_run_at": "2026-12-16T18:58:27Z",
+  "run_count": 2,
   "source_runs": [
-    "2026-12-16T03:46:31Z"
+    "2026-12-16T03:46:31Z",
+    "2026-12-16T18:58:27Z"
   ],
   "raw_archive_authority": "data/events/archive (3x-daily enriched snapshots)",
   "events": {
     "gdacs:TC:1001356": {
       "stable_id": "gdacs:TC:1001356",
       "event_ids": [
+        "eonet-EONET_27088",
         "gdacs-TC-1001356"
       ],
       "type": "Storm",
-      "title": "Tropical Cyclone YANI-26",
-      "region": "Cook Islands",
-      "lat": -11.8,
-      "lon": -165.5,
+      "title": "Tropical Cyclone Yani",
+      "region": "-11.40°, -165.20°",
+      "lat": -11.4,
+      "lon": -165.2,
       "source_members": [
-        {
-          "origin": "gdacs",
-          "source_id": "1001356"
-        },
         {
           "origin": "eonet",
           "source_id": "EONET_27088"
+        },
+        {
+          "origin": "gdacs",
+          "source_id": "1001356"
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
-      "event_date_latest": "2026-12-16T03:01:24",
+      "last_observed_at": "2026-12-16T18:58:27Z",
+      "event_date_latest": "2026-12-16T06:00:00Z",
       "temporal_latest": {
-        "source_updated_at": "2026-12-16T03:01:24",
-        "event_start": "2026-12-11T18:00:00",
-        "event_end": "2026-12-15T18:00:00",
-        "last_detection": null,
-        "operational_event_date": "2026-12-16T03:01:24"
+        "source_updated_at": "2026-12-16T06:00:00Z",
+        "event_start": "2026-12-11T18:00:00Z",
+        "event_end": null,
+        "last_detection": "2026-12-16T06:00:00Z",
+        "operational_event_date": "2026-12-16T06:00:00Z"
       },
       "lifecycle_first_seen": "2026-12-12T01:35:05Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 8,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 10,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": true,
       "public_significant": true,
-      "display_rule_latest": "gdacs_orange_red_or_nonzero_source_modelled_exposure",
+      "display_rule_latest": "eonet_center_within_300km_of_populated_land",
       "raw_metrics_latest": {
-        "population_wind_39kt": 130,
-        "population_wind_74kt": 130,
-        "population_storm_surge": 0
+        "population_within_300km_of_center": 455
       },
       "raw_metrics_max": {
         "population_wind_39kt": 130,
         "population_wind_74kt": 130,
-        "population_storm_surge": 0
+        "population_storm_surge": 0,
+        "population_within_300km_of_center": 455
       },
       "metric_provenance": {
-        "population_wind_39kt": {
-          "source": "GDACS/JTWC",
-          "source_field": "pop39",
-          "method": "source_modelled",
-          "derived_by_climate_pulse": false
-        },
-        "population_wind_74kt": {
-          "source": "GDACS/JTWC",
-          "source_field": "pop74",
-          "method": "source_modelled",
-          "derived_by_climate_pulse": false
-        },
-        "population_storm_surge": {
-          "source": "GDACS/JTWC",
-          "source_field": "popstormsurge",
-          "method": "source_modelled",
-          "derived_by_climate_pulse": false
+        "population_within_300km_of_center": {
+          "source": "Climate Pulse",
+          "source_field": "population_within_300km_of_center",
+          "method": "300 km centre proximity × JRC GHSL 2025",
+          "derived_by_climate_pulse": true
         }
       },
       "reporting_footprint": {
@@ -412,65 +401,57 @@
     "gdacs:TC:1001353": {
       "stable_id": "gdacs:TC:1001353",
       "event_ids": [
+        "eonet-EONET_26869",
         "gdacs-TC-1001353"
       ],
       "type": "Storm",
-      "title": "Tropical Cyclone BERTRAND-27",
-      "region": "-21.58°, 67.65°",
-      "lat": -21.58,
-      "lon": 67.65,
+      "title": "Tropical Cyclone Bertrand",
+      "region": "-21.40°, 68.00°",
+      "lat": -21.4,
+      "lon": 68.0,
       "source_members": [
+        {
+          "origin": "eonet",
+          "source_id": "EONET_26869"
+        },
         {
           "origin": "gdacs",
           "source_id": "1001353"
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
-      "event_date_latest": "2026-12-16T02:50:23",
+      "last_observed_at": "2026-12-16T18:58:27Z",
+      "event_date_latest": "2026-12-16T12:00:00Z",
       "temporal_latest": {
-        "source_updated_at": "2026-12-16T02:50:23",
-        "event_start": "2026-12-03T06:00:00",
-        "event_end": "2026-12-16T00:00:00",
-        "last_detection": null,
-        "operational_event_date": "2026-12-16T02:50:23"
+        "source_updated_at": "2026-12-16T12:00:00Z",
+        "event_start": "2026-12-03T06:00:00Z",
+        "event_end": null,
+        "last_detection": "2026-12-16T12:00:00Z",
+        "operational_event_date": "2026-12-16T12:00:00Z"
       },
       "lifecycle_first_seen": "2026-12-04T08:57:24Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 18,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 37,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
       "public_significant": false,
-      "display_rule_latest": "gdacs_orange_red_or_nonzero_source_modelled_exposure",
+      "display_rule_latest": "eonet_center_within_300km_of_populated_land",
       "raw_metrics_latest": {
-        "population_wind_39kt": 0,
-        "population_wind_74kt": 0,
-        "population_storm_surge": 0
+        "population_within_300km_of_center": 0
       },
       "raw_metrics_max": {
         "population_wind_39kt": 0,
         "population_wind_74kt": 0,
-        "population_storm_surge": 0
+        "population_storm_surge": 0,
+        "population_within_300km_of_center": 0
       },
       "metric_provenance": {
-        "population_wind_39kt": {
-          "source": "GDACS/RSMC",
-          "source_field": "pop39",
-          "method": "source_modelled",
-          "derived_by_climate_pulse": false
-        },
-        "population_wind_74kt": {
-          "source": "GDACS/RSMC",
-          "source_field": "pop74",
-          "method": "source_modelled",
-          "derived_by_climate_pulse": false
-        },
-        "population_storm_surge": {
-          "source": "GDACS/RSMC",
-          "source_field": "popstormsurge",
-          "method": "source_modelled",
-          "derived_by_climate_pulse": false
+        "population_within_300km_of_center": {
+          "source": "Climate Pulse",
+          "source_field": "population_within_300km_of_center",
+          "method": "300 km centre proximity × JRC GHSL 2025",
+          "derived_by_climate_pulse": true
         }
       },
       "reporting_footprint": {
@@ -1392,7 +1373,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-10",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T01:44:46",
@@ -1402,8 +1383,8 @@
         "operational_event_date": "2026-12-10"
       },
       "lifecycle_first_seen": "2026-12-06T17:13:13Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 8,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 9,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -2713,7 +2694,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T01:43:32",
@@ -2723,8 +2704,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-08T20:30:46Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 10,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 11,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -7690,7 +7671,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T01:43:25",
@@ -7700,8 +7681,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-13T00:11:54Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 5,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 6,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -9109,7 +9090,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T01:42:06",
@@ -9119,8 +9100,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-15T05:15:37Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 2,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 3,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -11242,7 +11223,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T01:34:50",
@@ -11252,8 +11233,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-13T00:11:54Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 5,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 6,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": true,
@@ -13125,7 +13106,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T01:33:28",
@@ -13135,8 +13116,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-14T06:29:09Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 3,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 4,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -14504,7 +14485,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-13",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T01:33:00",
@@ -14514,8 +14495,8 @@
         "operational_event_date": "2026-12-13"
       },
       "lifecycle_first_seen": "2026-12-09T11:33:31Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 7,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 8,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -16511,7 +16492,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T01:32:25",
@@ -16521,8 +16502,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-15T05:15:37Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 2,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 3,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -18070,7 +18051,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T01:31:48",
@@ -18080,8 +18061,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-12T01:35:05Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 6,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 7,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -20739,7 +20720,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T01:31:11",
@@ -20749,8 +20730,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-08T20:30:46Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 10,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 11,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -22366,7 +22347,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-14",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T01:30:47",
@@ -22376,8 +22357,8 @@
         "operational_event_date": "2026-12-14"
       },
       "lifecycle_first_seen": "2026-12-15T05:15:37Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 1,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 2,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -22965,7 +22946,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T01:30:25",
@@ -22975,8 +22956,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 1,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 2,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -23828,7 +23809,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-13",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T01:29:48",
@@ -23838,8 +23819,8 @@
         "operational_event_date": "2026-12-13"
       },
       "lifecycle_first_seen": "2026-12-10T06:17:13Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 5,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 6,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -25187,7 +25168,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T01:28:57",
@@ -25197,8 +25178,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-12T01:35:05Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 4,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 5,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -26648,7 +26629,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T01:25:19",
@@ -26658,8 +26639,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-08T20:30:46Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 10,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 11,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -28719,7 +28700,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T01:25:04",
@@ -28729,8 +28710,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-14T06:29:09Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 3,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 4,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -30916,7 +30897,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T01:23:32",
@@ -30926,8 +30907,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 1,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 2,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -32257,7 +32238,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-13",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T01:23:28",
@@ -32267,8 +32248,8 @@
         "operational_event_date": "2026-12-13"
       },
       "lifecycle_first_seen": "2026-12-08T20:30:46Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 8,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 9,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -34704,7 +34685,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T01:20:25",
@@ -34714,8 +34695,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-15T05:15:37Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 2,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 3,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -38401,7 +38382,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T01:15:24",
@@ -38411,8 +38392,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-15T05:15:37Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 2,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 3,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -40072,7 +40053,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T01:05:34",
@@ -40082,8 +40063,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-13T00:11:54Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 4,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 5,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -41335,7 +41316,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T01:05:15",
@@ -41345,8 +41326,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-13T00:11:54Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 4,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 5,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -42612,7 +42593,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T01:03:31",
@@ -42622,8 +42603,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-13T00:11:54Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 5,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 6,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -44829,7 +44810,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T01:03:27",
@@ -44839,8 +44820,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-12T01:35:05Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 6,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 7,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -45930,7 +45911,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-14",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T01:03:23",
@@ -45940,8 +45921,8 @@
         "operational_event_date": "2026-12-14"
       },
       "lifecycle_first_seen": "2026-12-13T00:11:54Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 4,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 5,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -47941,7 +47922,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T01:02:08",
@@ -47951,8 +47932,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 1,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 2,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -50370,7 +50351,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T00:44:01",
@@ -50380,8 +50361,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 1,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 2,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -51433,7 +51414,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T00:41:34",
@@ -51443,8 +51424,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-15T05:15:37Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 2,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 3,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -53022,7 +53003,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T00:40:45",
@@ -53032,8 +53013,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 1,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 2,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -54623,7 +54604,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T00:39:52",
@@ -54633,8 +54614,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-15T05:15:37Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 2,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 3,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -56306,7 +56287,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-13",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T00:38:14",
@@ -56316,8 +56297,8 @@
         "operational_event_date": "2026-12-13"
       },
       "lifecycle_first_seen": "2026-12-12T01:35:05Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 5,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 6,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -57455,7 +57436,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T00:37:55",
@@ -57465,8 +57446,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-12T01:35:05Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 6,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 7,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -59582,7 +59563,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T00:37:39",
@@ -59592,8 +59573,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-13T00:11:54Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 5,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 6,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -60833,7 +60814,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T00:37:00",
@@ -60843,8 +60824,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-15T05:15:37Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 2,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 3,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -62718,7 +62699,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T00:34:53",
@@ -62728,8 +62709,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-15T05:15:37Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 2,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 3,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -64515,7 +64496,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T00:27:45",
@@ -64525,8 +64506,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-15T05:15:37Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 2,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 3,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -65662,7 +65643,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T00:27:34",
@@ -65672,8 +65653,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-15T05:15:37Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 2,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 3,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -68079,7 +68060,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T00:27:19",
@@ -68089,8 +68070,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-12T01:35:05Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 6,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 7,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -70006,7 +69987,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-14",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T00:27:04",
@@ -70016,8 +69997,8 @@
         "operational_event_date": "2026-12-14"
       },
       "lifecycle_first_seen": "2026-12-12T01:35:05Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 5,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 6,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -72825,7 +72806,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T00:25:59",
@@ -72835,8 +72816,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-15T05:15:37Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 2,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 3,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -74324,7 +74305,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T00:25:03",
@@ -74334,8 +74315,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-15T05:15:37Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 2,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 3,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -77855,7 +77836,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T00:22:22",
@@ -77865,8 +77846,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-15T05:15:37Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 2,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 3,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -79386,7 +79367,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T00:20:03",
@@ -79396,8 +79377,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 1,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 2,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -80981,7 +80962,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T00:09:38",
@@ -80991,8 +80972,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-15T05:15:37Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 2,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 3,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -82074,7 +82055,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-16T00:08:42",
@@ -82084,8 +82065,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-15T05:15:37Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 2,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 3,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -84551,7 +84532,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15",
       "temporal_latest": {
         "source_updated_at": "2026-12-15T21:19:24",
@@ -84561,8 +84542,8 @@
         "operational_event_date": "2026-12-15"
       },
       "lifecycle_first_seen": "2026-12-15T05:15:37Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 2,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 3,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -86439,7 +86420,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15T06:05:58",
       "temporal_latest": {
         "source_updated_at": "2026-12-15T06:05:58",
@@ -86449,8 +86430,8 @@
         "operational_event_date": "2026-12-15T06:05:58"
       },
       "lifecycle_first_seen": "2026-09-05T03:52:37Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 204,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 205,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": true,
@@ -86638,7 +86619,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15T06:05:03",
       "temporal_latest": {
         "source_updated_at": "2026-12-15T06:05:03",
@@ -86648,8 +86629,8 @@
         "operational_event_date": "2026-12-15T06:05:03"
       },
       "lifecycle_first_seen": "2026-11-12T16:51:11Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 43,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 44,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": true,
@@ -93801,7 +93782,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15T06:04:15",
       "temporal_latest": {
         "source_updated_at": "2026-12-15T06:04:15",
@@ -93811,8 +93792,8 @@
         "operational_event_date": "2026-12-15T06:04:15"
       },
       "lifecycle_first_seen": "2026-09-05T03:52:37Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 239,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 240,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": true,
@@ -98180,7 +98161,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15T06:03:28",
       "temporal_latest": {
         "source_updated_at": "2026-12-15T06:03:28",
@@ -98190,8 +98171,8 @@
         "operational_event_date": "2026-12-15T06:03:28"
       },
       "lifecycle_first_seen": "2026-09-05T03:52:37Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 191,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 192,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": true,
@@ -100327,7 +100308,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15T06:02:35",
       "temporal_latest": {
         "source_updated_at": "2026-12-15T06:02:35",
@@ -100337,8 +100318,8 @@
         "operational_event_date": "2026-12-15T06:02:35"
       },
       "lifecycle_first_seen": "2026-09-05T03:52:37Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 191,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 192,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": true,
@@ -100628,7 +100609,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15T06:01:19",
       "temporal_latest": {
         "source_updated_at": "2026-12-15T06:01:19",
@@ -100638,8 +100619,8 @@
         "operational_event_date": "2026-12-15T06:01:19"
       },
       "lifecycle_first_seen": "2026-09-05T03:52:37Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 239,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 240,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": true,
@@ -145169,7 +145150,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15T06:01:12",
       "temporal_latest": {
         "source_updated_at": "2026-12-15T06:01:12",
@@ -145179,8 +145160,8 @@
         "operational_event_date": "2026-12-15T06:01:12"
       },
       "lifecycle_first_seen": "2026-09-24T16:31:14Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 186,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 187,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": true,
@@ -145492,7 +145473,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15T05:59:51",
       "temporal_latest": {
         "source_updated_at": "2026-12-15T05:59:51",
@@ -145502,8 +145483,8 @@
         "operational_event_date": "2026-12-15T05:59:51"
       },
       "lifecycle_first_seen": "2026-10-29T21:11:23Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 78,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 79,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": true,
@@ -149853,7 +149834,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15T05:58:48",
       "temporal_latest": {
         "source_updated_at": "2026-12-15T05:58:48",
@@ -149863,8 +149844,8 @@
         "operational_event_date": "2026-12-15T05:58:48"
       },
       "lifecycle_first_seen": "2026-09-05T03:52:37Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 239,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 240,
       "alert_level_latest": "Orange",
       "max_alert_level": "Orange",
       "public_significant_latest": true,
@@ -157574,7 +157555,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15T05:58:03",
       "temporal_latest": {
         "source_updated_at": "2026-12-15T05:58:03",
@@ -157584,8 +157565,8 @@
         "operational_event_date": "2026-12-15T05:58:03"
       },
       "lifecycle_first_seen": "2026-09-05T03:52:37Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 239,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 240,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": true,
@@ -158105,7 +158086,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15T05:57:02",
       "temporal_latest": {
         "source_updated_at": "2026-12-15T05:57:02",
@@ -158115,8 +158096,8 @@
         "operational_event_date": "2026-12-15T05:57:02"
       },
       "lifecycle_first_seen": "2026-09-05T03:52:37Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 226,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 227,
       "alert_level_latest": "Orange",
       "max_alert_level": "Orange",
       "public_significant_latest": true,
@@ -172050,7 +172031,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15T05:48:18",
       "temporal_latest": {
         "source_updated_at": "2026-12-15T05:48:18",
@@ -172060,8 +172041,8 @@
         "operational_event_date": "2026-12-15T05:48:18"
       },
       "lifecycle_first_seen": "2026-09-14T16:28:19Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 190,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 191,
       "alert_level_latest": "Orange",
       "max_alert_level": "Orange",
       "public_significant_latest": true,
@@ -173575,7 +173556,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-15T05:48:02",
       "temporal_latest": {
         "source_updated_at": "2026-12-15T05:48:02",
@@ -173585,8 +173566,8 @@
         "operational_event_date": "2026-12-15T05:48:02"
       },
       "lifecycle_first_seen": "2026-09-05T03:52:37Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 226,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 227,
       "alert_level_latest": "Orange",
       "max_alert_level": "Orange",
       "public_significant_latest": true,
@@ -179154,7 +179135,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-13",
       "temporal_latest": {
         "source_updated_at": "2026-12-14T22:06:14",
@@ -179164,8 +179145,8 @@
         "operational_event_date": "2026-12-13"
       },
       "lifecycle_first_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 0,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 1,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -180717,7 +180698,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-12",
       "temporal_latest": {
         "source_updated_at": "2026-12-14T22:05:28",
@@ -180727,8 +180708,8 @@
         "operational_event_date": "2026-12-12"
       },
       "lifecycle_first_seen": "2026-12-08T20:30:46Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 8,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 9,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -182400,7 +182381,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-10",
       "temporal_latest": {
         "source_updated_at": "2026-12-14T22:05:08",
@@ -182410,8 +182391,8 @@
         "operational_event_date": "2026-12-10"
       },
       "lifecycle_first_seen": "2026-12-06T17:13:13Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 9,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 10,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -183899,7 +183880,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-13",
       "temporal_latest": {
         "source_updated_at": "2026-12-14T21:57:15",
@@ -183909,8 +183890,8 @@
         "operational_event_date": "2026-12-13"
       },
       "lifecycle_first_seen": "2026-12-05T17:16:01Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 13,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 14,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -185862,7 +185843,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-14",
       "temporal_latest": {
         "source_updated_at": "2026-12-14T16:44:41",
@@ -185872,8 +185853,8 @@
         "operational_event_date": "2026-12-14"
       },
       "lifecycle_first_seen": "2026-12-15T05:15:37Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 1,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 2,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -186547,7 +186528,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-11",
       "temporal_latest": {
         "source_updated_at": "2026-12-13T21:19:44",
@@ -186557,8 +186538,8 @@
         "operational_event_date": "2026-12-11"
       },
       "lifecycle_first_seen": "2026-12-06T17:13:13Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 10,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 11,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -190100,7 +190081,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-13T20:27:01.746340",
       "temporal_latest": {
         "source_updated_at": "2026-12-13T20:27:01.746340",
@@ -190110,8 +190091,8 @@
         "operational_event_date": "2026-12-13T20:27:01.746340"
       },
       "lifecycle_first_seen": "2026-12-08T05:05:47Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 11,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 12,
       "alert_level_latest": "",
       "max_alert_level": "",
       "public_significant_latest": true,
@@ -190138,7 +190119,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-12",
       "temporal_latest": {
         "source_updated_at": "2026-12-12T21:56:17",
@@ -190148,8 +190129,8 @@
         "operational_event_date": "2026-12-12"
       },
       "lifecycle_first_seen": "2026-12-04T23:18:16Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 15,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 16,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": false,
@@ -192790,14 +192771,10 @@
         {
           "origin": "gdacs",
           "source_id": "1001355"
-        },
-        {
-          "origin": "eonet",
-          "source_id": "EONET_26968"
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-11T18:21:28",
       "temporal_latest": {
         "source_updated_at": "2026-12-11T18:21:28",
@@ -192807,7 +192784,7 @@
         "operational_event_date": "2026-12-11T18:21:28"
       },
       "lifecycle_first_seen": "2026-12-08T20:30:46Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
       "lifecycle_source_observations": 20,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
@@ -193197,7 +193174,7 @@
         }
       ],
       "first_observed_at": "2026-12-16T03:46:31Z",
-      "last_observed_at": "2026-12-16T03:46:31Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
       "event_date_latest": "2026-12-02T07:31:12",
       "temporal_latest": {
         "source_updated_at": "2026-12-02T07:31:12",
@@ -193207,8 +193184,8 @@
         "operational_event_date": "2026-12-02T07:31:12"
       },
       "lifecycle_first_seen": "2026-12-07T08:23:11Z",
-      "lifecycle_last_seen": "2026-12-16T03:46:31Z",
-      "lifecycle_source_observations": 12,
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 13,
       "alert_level_latest": "Green",
       "max_alert_level": "Green",
       "public_significant_latest": true,
@@ -197089,8 +197066,50 @@
         "gdacs_episode_id": 1,
         "captured_at": "2026-12-16T03:46:31Z"
       }
+    },
+    "gdacs:WF:1034416": {
+      "stable_id": "gdacs:WF:1034416",
+      "event_ids": [
+        "gdacs-WF-1034416"
+      ],
+      "type": "Wildfire",
+      "title": "Forest fires in South Africa",
+      "region": "South Africa",
+      "lat": -25.2564,
+      "lon": 31.7058,
+      "source_members": [
+        {
+          "origin": "gdacs",
+          "source_id": "1034416"
+        }
+      ],
+      "first_observed_at": "2026-12-16T18:58:27Z",
+      "last_observed_at": "2026-12-16T18:58:27Z",
+      "event_date_latest": "2026-12-16T16:36:27",
+      "temporal_latest": {
+        "source_updated_at": "2026-12-16T16:36:27",
+        "event_start": "2026-12-07T00:00:00",
+        "event_end": "2026-12-13T00:00:00",
+        "last_detection": "2026-12-13T00:00:00",
+        "operational_event_date": "2026-12-16T16:36:27"
+      },
+      "lifecycle_first_seen": "2026-12-13T00:11:54Z",
+      "lifecycle_last_seen": "2026-12-16T18:58:27Z",
+      "lifecycle_source_observations": 4,
+      "alert_level_latest": "Green",
+      "max_alert_level": "Green",
+      "public_significant_latest": false,
+      "public_significant": false,
+      "display_rule_latest": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "raw_metrics_latest": {
+        "burned_area_ha": 14775
+      },
+      "raw_metrics_max": {
+        "burned_area_ha": 14775
+      },
+      "metric_provenance": {}
     }
   },
-  "event_count": 73,
+  "event_count": 74,
   "public_significant_event_count": 18
 }
