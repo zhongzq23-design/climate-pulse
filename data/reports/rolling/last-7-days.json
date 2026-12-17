@@ -5,10 +5,10 @@
   "label": "Rolling 7 days",
   "frozen": false,
   "publication_status": "complete_preview",
-  "generated_at": "2026-12-16T19:13:03Z",
+  "generated_at": "2026-12-17T06:07:58Z",
   "period": {
-    "start": "2026-12-10",
-    "end": "2026-12-16",
+    "start": "2026-12-11",
+    "end": "2026-12-17",
     "timezone": "UTC"
   },
   "data_coverage": {
@@ -16,13 +16,13 @@
     "days_with_ledger": 7,
     "monitor_runs": 9,
     "ledger_files": [
-      "data/history/daily/2026/12/10.json",
       "data/history/daily/2026/12/11.json",
       "data/history/daily/2026/12/12.json",
       "data/history/daily/2026/12/13.json",
       "data/history/daily/2026/12/14.json",
       "data/history/daily/2026/12/15.json",
-      "data/history/daily/2026/12/16.json"
+      "data/history/daily/2026/12/16.json",
+      "data/history/daily/2026/12/17.json"
     ],
     "missing_dates": [],
     "complete": true,
@@ -32,9 +32,9 @@
   },
   "metrics": {
     "unique_mapped_population_exposed": {
-      "raw_value": 79282,
+      "raw_value": 83963,
       "by_hazard_raw": {
-        "Wildfire": 79282
+        "Wildfire": 83963
       },
       "included_hazards": [
         "Wildfire"
@@ -44,74 +44,75 @@
       "interpretation": "Cross-hazard headline excludes context-grade flood event areas and risk-grade drought areas; it is mapped exposure, not verified unique affected individuals."
     },
     "flood_reported_event_area_population_context": {
-      "raw_value": 6077514,
+      "raw_value": 71559911,
       "geometry_grade": "context_grade",
       "method": "GHSL 2025 population inside the union of public/significant GDACS reported flood event/affected-area polygons",
       "interpretation": "Context only: these polygons are not observed inundation extent and are excluded from the cross-hazard exposure headline."
     },
     "event_deduped_source_population_sum": {
-      "raw_value": 76552,
+      "raw_value": 76856,
       "contributing_events": 3,
       "method": "maximum preferred source/model population metric per public/significant stable event, then event-level sum",
       "interpretation": "Stable events are counted once but people shared by different events may still be counted more than once; secondary diagnostic only."
     },
     "drought_crop_area_within_mapped_risk_footprints_km2": {
-      "raw_value": 1752156.5,
+      "raw_value": 1739169.7,
       "geometry_grade": "risk_grade",
       "method": "FAO CROPGRIDS 2020 physical crop area inside the spatial union of public/significant mapped drought risk/impact footprints",
       "interpretation": "Spatial crop exposure/context, not confirmed crop damage or crop loss."
     },
     "wildfire_burned_area": {
-      "unique_mapped_union_km2": 128.8,
-      "unique_mapped_union_ha": 12882,
-      "source_event_deduped_ha": 12679,
+      "unique_mapped_union_km2": 136.6,
+      "unique_mapped_union_ha": 13661,
+      "source_event_deduped_ha": 13441,
       "source_contributing_events": 1,
       "headline": "unique_mapped_union_ha"
     },
     "event_counts": {
-      "total_unique_events": 30,
+      "total_unique_events": 35,
       "by_hazard": {
         "Drought": 13,
-        "Flood": 13,
+        "Flood": 18,
         "Storm": 3,
         "Wildfire": 1
       },
       "by_max_alert": {
-        "Green": 23,
+        "Green": 28,
         "Orange": 4,
         "Unclassified": 3
       }
     },
     "lifecycle_counts": {
-      "New this period": 3,
-      "Ongoing": 15,
-      "Resolved this period": 12
+      "New & resolved this period": 1,
+      "New this period": 5,
+      "Ongoing": 22,
+      "Resolved this period": 7
     },
     "mapped_event_counts_by_hazard": {
       "Drought": 13,
-      "Flood": 8,
+      "Flood": 14,
       "Storm": 2,
       "Wildfire": 1
     },
     "geometry_semantics_counts": {
-      "context_grade:Flood": 20,
-      "context_grade:Storm": 5,
-      "exposure_grade:Wildfire": 3,
-      "risk_grade:Drought": 58
+      "context_grade:Flood": 31,
+      "context_grade:Storm": 6,
+      "exposure_grade:Wildfire": 4,
+      "risk_grade:Drought": 65
     }
   },
   "event_universe": {
     "headline": "public_significant",
-    "all_monitored_count": 125,
-    "public_significant_count": 30
+    "all_monitored_count": 134,
+    "public_significant_count": 35
   },
   "all_monitored_event_counts": {
-    "total_unique_events": 125,
+    "total_unique_events": 134,
     "by_hazard": {
       "Drought": 13,
-      "Flood": 13,
+      "Flood": 18,
       "Storm": 6,
-      "Wildfire": 93
+      "Wildfire": 97
     }
   },
   "events": [
@@ -129,14 +130,14 @@
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-09-05T03:52:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
       "preferred_population_metric_latest": null,
       "preferred_population_latest_raw": null,
-      "period_mapped_footprint_union_km2": 2092141.9,
-      "additional_mapped_area_after_first_observed_day_km2": 408738.1,
+      "period_mapped_footprint_union_km2": 1733565.9,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
       "burned_area_ha_max": null,
       "agricultural_drought_impact_area_km2_max": 1733804
     },
@@ -147,14 +148,14 @@
       "region": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
       "public_significant": true,
       "max_alert_level": "Orange",
-      "days_observed": 5,
+      "days_observed": 6,
       "lifecycle": {
         "label": "Ongoing",
         "new_this_period": false,
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-09-14T16:28:19Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
@@ -172,14 +173,14 @@
       "region": "Belize, Costa Rica, Cuba, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador, United States",
       "public_significant": true,
       "max_alert_level": "Orange",
-      "days_observed": 5,
+      "days_observed": 6,
       "lifecycle": {
         "label": "Ongoing",
         "new_this_period": false,
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-09-05T03:52:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
@@ -197,14 +198,14 @@
       "region": "Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine, ",
       "public_significant": true,
       "max_alert_level": "Orange",
-      "days_observed": 5,
+      "days_observed": 6,
       "lifecycle": {
         "label": "Ongoing",
         "new_this_period": false,
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-09-05T03:52:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
@@ -222,22 +223,22 @@
       "region": "India",
       "public_significant": true,
       "max_alert_level": "Green",
-      "days_observed": 4,
+      "days_observed": 5,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-13T00:11:54Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
-      "preferred_population_peak_raw": 72949,
+      "preferred_population_peak_raw": 73253,
       "preferred_population_metric_latest": "population_direct",
-      "preferred_population_latest_raw": 72949,
-      "period_mapped_footprint_union_km2": 128.8,
-      "additional_mapped_area_after_first_observed_day_km2": 24.4,
-      "burned_area_ha_max": 12679,
+      "preferred_population_latest_raw": 73253,
+      "period_mapped_footprint_union_km2": 136.6,
+      "additional_mapped_area_after_first_observed_day_km2": 32.2,
+      "burned_area_ha_max": 13441,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -247,7 +248,7 @@
       "region": "Solomon Islands",
       "public_significant": true,
       "max_alert_level": "Green",
-      "days_observed": 3,
+      "days_observed": 2,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -268,25 +269,25 @@
     {
       "stable_id": "gdacs:TC:1001356",
       "type": "Storm",
-      "title": "Tropical Cyclone Yani",
-      "region": "-11.40°, -165.20°",
+      "title": "Tropical Cyclone YANI-26",
+      "region": "Cook Islands",
       "public_significant": true,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 6,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-12T01:35:05Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_wind_39kt",
       "preferred_population_peak_raw": 609,
-      "preferred_population_metric_latest": null,
-      "preferred_population_latest_raw": null,
-      "period_mapped_footprint_union_km2": 589916.9,
-      "additional_mapped_area_after_first_observed_day_km2": 42431.2,
+      "preferred_population_metric_latest": "population_wind_39kt",
+      "preferred_population_latest_raw": 609,
+      "period_mapped_footprint_union_km2": 589921.9,
+      "additional_mapped_area_after_first_observed_day_km2": 42436.3,
       "burned_area_ha_max": null,
       "agricultural_drought_impact_area_km2_max": null
     },
@@ -304,14 +305,14 @@
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-09-05T03:52:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
       "preferred_population_metric_latest": null,
       "preferred_population_latest_raw": null,
       "period_mapped_footprint_union_km2": 110417.6,
-      "additional_mapped_area_after_first_observed_day_km2": 9641.7,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
       "burned_area_ha_max": null,
       "agricultural_drought_impact_area_km2_max": 110418
     },
@@ -329,14 +330,14 @@
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-09-05T03:52:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
       "preferred_population_metric_latest": null,
       "preferred_population_latest_raw": null,
-      "period_mapped_footprint_union_km2": 112906.8,
-      "additional_mapped_area_after_first_observed_day_km2": 48452.9,
+      "period_mapped_footprint_union_km2": 112891.0,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
       "burned_area_ha_max": null,
       "agricultural_drought_impact_area_km2_max": 112841
     },
@@ -354,7 +355,7 @@
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-09-24T16:31:14Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
@@ -379,14 +380,14 @@
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-09-05T03:52:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
       "preferred_population_metric_latest": null,
       "preferred_population_latest_raw": null,
-      "period_mapped_footprint_union_km2": 95401.3,
-      "additional_mapped_area_after_first_observed_day_km2": 10648.3,
+      "period_mapped_footprint_union_km2": 95400.5,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
       "burned_area_ha_max": null,
       "agricultural_drought_impact_area_km2_max": 95396
     },
@@ -404,14 +405,14 @@
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-09-05T03:52:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
       "preferred_population_metric_latest": null,
       "preferred_population_latest_raw": null,
-      "period_mapped_footprint_union_km2": 1703983.6,
-      "additional_mapped_area_after_first_observed_day_km2": 227469.5,
+      "period_mapped_footprint_union_km2": 1702907.8,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
       "burned_area_ha_max": null,
       "agricultural_drought_impact_area_km2_max": 1704211
     },
@@ -422,7 +423,7 @@
       "region": "Paraguay",
       "public_significant": true,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 1,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -449,19 +450,19 @@
       "max_alert_level": "Green",
       "days_observed": 5,
       "lifecycle": {
-        "label": "Resolved this period",
+        "label": "Ongoing",
         "new_this_period": false,
-        "ongoing": false,
-        "resolved_this_period": true,
+        "ongoing": true,
+        "resolved_this_period": false,
         "first_seen": "2026-09-17T16:27:44Z",
-        "last_seen": "2026-12-14T06:29:09Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
       "preferred_population_metric_latest": null,
       "preferred_population_latest_raw": null,
-      "period_mapped_footprint_union_km2": 7225.5,
-      "additional_mapped_area_after_first_observed_day_km2": 0.0,
+      "period_mapped_footprint_union_km2": 9124.1,
+      "additional_mapped_area_after_first_observed_day_km2": 1898.6,
       "burned_area_ha_max": null,
       "agricultural_drought_impact_area_km2_max": null
     },
@@ -474,19 +475,19 @@
       "max_alert_level": "Green",
       "days_observed": 6,
       "lifecycle": {
-        "label": "Resolved this period",
+        "label": "Ongoing",
         "new_this_period": false,
-        "ongoing": false,
-        "resolved_this_period": true,
+        "ongoing": true,
+        "resolved_this_period": false,
         "first_seen": "2026-11-20T16:59:52Z",
-        "last_seen": "2026-12-15T05:15:37Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
       "preferred_population_metric_latest": null,
       "preferred_population_latest_raw": null,
-      "period_mapped_footprint_union_km2": 1601.7,
-      "additional_mapped_area_after_first_observed_day_km2": 0.0,
+      "period_mapped_footprint_union_km2": 1611.9,
+      "additional_mapped_area_after_first_observed_day_km2": 10.2,
       "burned_area_ha_max": null,
       "agricultural_drought_impact_area_km2_max": null
     },
@@ -499,19 +500,19 @@
       "max_alert_level": "Green",
       "days_observed": 6,
       "lifecycle": {
-        "label": "Resolved this period",
+        "label": "Ongoing",
         "new_this_period": false,
-        "ongoing": false,
-        "resolved_this_period": true,
+        "ongoing": true,
+        "resolved_this_period": false,
         "first_seen": "2026-10-19T16:08:11Z",
-        "last_seen": "2026-12-15T05:15:37Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
       "preferred_population_metric_latest": null,
       "preferred_population_latest_raw": null,
-      "period_mapped_footprint_union_km2": 77.9,
-      "additional_mapped_area_after_first_observed_day_km2": 0.0,
+      "period_mapped_footprint_union_km2": 28542.8,
+      "additional_mapped_area_after_first_observed_day_km2": 28464.9,
       "burned_area_ha_max": null,
       "agricultural_drought_impact_area_km2_max": null
     },
@@ -524,19 +525,19 @@
       "max_alert_level": "Green",
       "days_observed": 6,
       "lifecycle": {
-        "label": "Resolved this period",
+        "label": "Ongoing",
         "new_this_period": false,
-        "ongoing": false,
-        "resolved_this_period": true,
+        "ongoing": true,
+        "resolved_this_period": false,
         "first_seen": "2026-10-29T21:11:23Z",
-        "last_seen": "2026-12-15T05:15:37Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
       "preferred_population_metric_latest": null,
       "preferred_population_latest_raw": null,
-      "period_mapped_footprint_union_km2": 7364.6,
-      "additional_mapped_area_after_first_observed_day_km2": 0.0,
+      "period_mapped_footprint_union_km2": 64291.4,
+      "additional_mapped_area_after_first_observed_day_km2": 56926.7,
       "burned_area_ha_max": null,
       "agricultural_drought_impact_area_km2_max": null
     },
@@ -547,7 +548,7 @@
       "region": "Colombia",
       "public_significant": true,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 4,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -572,7 +573,7 @@
       "region": "Peru",
       "public_significant": true,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 4,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -599,19 +600,19 @@
       "max_alert_level": "Green",
       "days_observed": 3,
       "lifecycle": {
-        "label": "Resolved this period",
+        "label": "Ongoing",
         "new_this_period": false,
-        "ongoing": false,
-        "resolved_this_period": true,
+        "ongoing": true,
+        "resolved_this_period": false,
         "first_seen": "2026-11-21T16:12:18Z",
-        "last_seen": "2026-12-12T01:35:05Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
       "preferred_population_metric_latest": null,
       "preferred_population_latest_raw": null,
-      "period_mapped_footprint_union_km2": 63.2,
-      "additional_mapped_area_after_first_observed_day_km2": 0.0,
+      "period_mapped_footprint_union_km2": 22039.0,
+      "additional_mapped_area_after_first_observed_day_km2": 21975.8,
       "burned_area_ha_max": null,
       "agricultural_drought_impact_area_km2_max": null
     },
@@ -622,7 +623,7 @@
       "region": "Iraq",
       "public_significant": true,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 1,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -649,19 +650,19 @@
       "max_alert_level": "Green",
       "days_observed": 2,
       "lifecycle": {
-        "label": "Resolved this period",
+        "label": "Ongoing",
         "new_this_period": false,
-        "ongoing": false,
-        "resolved_this_period": true,
+        "ongoing": true,
+        "resolved_this_period": false,
         "first_seen": "2026-11-29T16:58:20Z",
-        "last_seen": "2026-12-11T01:37:03Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
       "preferred_population_metric_latest": null,
       "preferred_population_latest_raw": null,
-      "period_mapped_footprint_union_km2": null,
-      "additional_mapped_area_after_first_observed_day_km2": null,
+      "period_mapped_footprint_union_km2": 29938.7,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
       "burned_area_ha_max": null,
       "agricultural_drought_impact_area_km2_max": null
     },
@@ -672,12 +673,12 @@
       "region": "Indonesia",
       "public_significant": true,
       "max_alert_level": "Green",
-      "days_observed": 7,
+      "days_observed": 6,
       "lifecycle": {
-        "label": "Ongoing",
+        "label": "Resolved this period",
         "new_this_period": false,
-        "ongoing": true,
-        "resolved_this_period": false,
+        "ongoing": false,
+        "resolved_this_period": true,
         "first_seen": "2026-12-07T08:23:11Z",
         "last_seen": "2026-12-16T18:58:27Z"
       },
@@ -697,14 +698,14 @@
       "region": "New Zealand",
       "public_significant": true,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 6,
       "lifecycle": {
         "label": "Ongoing",
         "new_this_period": false,
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-11-12T16:51:11Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
@@ -722,14 +723,14 @@
       "region": "India",
       "public_significant": true,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 6,
       "lifecycle": {
         "label": "Ongoing",
         "new_this_period": false,
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-09-05T03:52:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
@@ -747,14 +748,14 @@
       "region": "China, Kazakhstan, Mongolia",
       "public_significant": true,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 6,
       "lifecycle": {
         "label": "Ongoing",
         "new_this_period": false,
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-09-05T03:52:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
@@ -772,14 +773,14 @@
       "region": "Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Thailand, Vietnam",
       "public_significant": true,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 6,
       "lifecycle": {
         "label": "Ongoing",
         "new_this_period": false,
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-10-29T21:11:23Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
@@ -789,6 +790,156 @@
       "additional_mapped_area_after_first_observed_day_km2": 0.0,
       "burned_area_ha_max": null,
       "agricultural_drought_impact_area_km2_max": 894717
+    },
+    {
+      "stable_id": "gdacs:FL:1104216",
+      "type": "Flood",
+      "title": "Flood in Brazil",
+      "region": "Brazil",
+      "public_significant": true,
+      "max_alert_level": "Green",
+      "days_observed": 1,
+      "lifecycle": {
+        "label": "Ongoing",
+        "new_this_period": false,
+        "ongoing": true,
+        "resolved_this_period": false,
+        "first_seen": "2026-10-09T06:14:36Z",
+        "last_seen": "2026-12-17T05:59:01Z"
+      },
+      "preferred_population_metric_peak": null,
+      "preferred_population_peak_raw": null,
+      "preferred_population_metric_latest": null,
+      "preferred_population_latest_raw": null,
+      "period_mapped_footprint_union_km2": 269601.0,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
+      "burned_area_ha_max": null,
+      "agricultural_drought_impact_area_km2_max": null
+    },
+    {
+      "stable_id": "gdacs:FL:1104323",
+      "type": "Flood",
+      "title": "Flood in Paraguay",
+      "region": "Paraguay",
+      "public_significant": true,
+      "max_alert_level": "Green",
+      "days_observed": 1,
+      "lifecycle": {
+        "label": "New this period",
+        "new_this_period": true,
+        "ongoing": false,
+        "resolved_this_period": false,
+        "first_seen": "2026-12-17T05:59:01Z",
+        "last_seen": "2026-12-17T05:59:01Z"
+      },
+      "preferred_population_metric_peak": null,
+      "preferred_population_peak_raw": null,
+      "preferred_population_metric_latest": null,
+      "preferred_population_latest_raw": null,
+      "period_mapped_footprint_union_km2": 20331.7,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
+      "burned_area_ha_max": null,
+      "agricultural_drought_impact_area_km2_max": null
+    },
+    {
+      "stable_id": "gdacs:FL:1104322",
+      "type": "Flood",
+      "title": "Flood in Canada",
+      "region": "Canada",
+      "public_significant": true,
+      "max_alert_level": "Green",
+      "days_observed": 1,
+      "lifecycle": {
+        "label": "New this period",
+        "new_this_period": true,
+        "ongoing": false,
+        "resolved_this_period": false,
+        "first_seen": "2026-12-17T05:59:01Z",
+        "last_seen": "2026-12-17T05:59:01Z"
+      },
+      "preferred_population_metric_peak": null,
+      "preferred_population_peak_raw": null,
+      "preferred_population_metric_latest": null,
+      "preferred_population_latest_raw": null,
+      "period_mapped_footprint_union_km2": 50.7,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
+      "burned_area_ha_max": null,
+      "agricultural_drought_impact_area_km2_max": null
+    },
+    {
+      "stable_id": "gdacs:FL:1104321",
+      "type": "Flood",
+      "title": "Flood in Afghanistan",
+      "region": "Afghanistan",
+      "public_significant": true,
+      "max_alert_level": "Green",
+      "days_observed": 1,
+      "lifecycle": {
+        "label": "New this period",
+        "new_this_period": true,
+        "ongoing": false,
+        "resolved_this_period": false,
+        "first_seen": "2026-12-17T05:59:01Z",
+        "last_seen": "2026-12-17T05:59:01Z"
+      },
+      "preferred_population_metric_peak": null,
+      "preferred_population_peak_raw": null,
+      "preferred_population_metric_latest": null,
+      "preferred_population_latest_raw": null,
+      "period_mapped_footprint_union_km2": 53438.8,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
+      "burned_area_ha_max": null,
+      "agricultural_drought_impact_area_km2_max": null
+    },
+    {
+      "stable_id": "gdacs:FL:1104313",
+      "type": "Flood",
+      "title": "Flood in Mexico",
+      "region": "Mexico",
+      "public_significant": true,
+      "max_alert_level": "Green",
+      "days_observed": 1,
+      "lifecycle": {
+        "label": "Ongoing",
+        "new_this_period": false,
+        "ongoing": true,
+        "resolved_this_period": false,
+        "first_seen": "2026-12-04T08:57:24Z",
+        "last_seen": "2026-12-17T05:59:01Z"
+      },
+      "preferred_population_metric_peak": null,
+      "preferred_population_peak_raw": null,
+      "preferred_population_metric_latest": null,
+      "preferred_population_latest_raw": null,
+      "period_mapped_footprint_union_km2": 73305.8,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
+      "burned_area_ha_max": null,
+      "agricultural_drought_impact_area_km2_max": null
+    },
+    {
+      "stable_id": "eonet:TC:EONET_26968",
+      "type": "Storm",
+      "title": "Tropical Cyclone Kaani",
+      "region": "1.90°, 73.70°",
+      "public_significant": true,
+      "max_alert_level": "",
+      "days_observed": 1,
+      "lifecycle": {
+        "label": "Resolved this period",
+        "new_this_period": false,
+        "ongoing": false,
+        "resolved_this_period": true,
+        "first_seen": "2026-12-08T20:30:46Z",
+        "last_seen": "2026-12-11T01:37:03Z"
+      },
+      "preferred_population_metric_peak": null,
+      "preferred_population_peak_raw": null,
+      "preferred_population_metric_latest": null,
+      "preferred_population_latest_raw": null,
+      "period_mapped_footprint_union_km2": null,
+      "additional_mapped_area_after_first_observed_day_km2": null,
+      "burned_area_ha_max": null,
+      "agricultural_drought_impact_area_km2_max": null
     },
     {
       "stable_id": "cems:FL:EMSR939",
@@ -804,32 +955,7 @@
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-12-08T05:05:47Z",
-        "last_seen": "2026-12-16T18:58:27Z"
-      },
-      "preferred_population_metric_peak": null,
-      "preferred_population_peak_raw": null,
-      "preferred_population_metric_latest": null,
-      "preferred_population_latest_raw": null,
-      "period_mapped_footprint_union_km2": null,
-      "additional_mapped_area_after_first_observed_day_km2": null,
-      "burned_area_ha_max": null,
-      "agricultural_drought_impact_area_km2_max": null
-    },
-    {
-      "stable_id": "eonet:TC:EONET_26968",
-      "type": "Storm",
-      "title": "Tropical Cyclone Kaani",
-      "region": "1.90°, 73.70°",
-      "public_significant": true,
-      "max_alert_level": "",
-      "days_observed": 2,
-      "lifecycle": {
-        "label": "Resolved this period",
-        "new_this_period": false,
-        "ongoing": false,
-        "resolved_this_period": true,
-        "first_seen": "2026-12-08T20:30:46Z",
-        "last_seen": "2026-12-11T01:37:03Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
@@ -849,10 +975,10 @@
       "max_alert_level": "",
       "days_observed": 4,
       "lifecycle": {
-        "label": "New this period",
+        "label": "New & resolved this period",
         "new_this_period": true,
         "ongoing": false,
-        "resolved_this_period": false,
+        "resolved_this_period": true,
         "first_seen": "2026-12-13T00:11:54Z",
         "last_seen": "2026-12-16T03:46:31Z"
       },
@@ -881,14 +1007,14 @@
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-09-05T03:52:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
       "preferred_population_metric_latest": null,
       "preferred_population_latest_raw": null,
-      "period_mapped_footprint_union_km2": 2092141.9,
-      "additional_mapped_area_after_first_observed_day_km2": 408738.1,
+      "period_mapped_footprint_union_km2": 1733565.9,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
       "burned_area_ha_max": null,
       "agricultural_drought_impact_area_km2_max": 1733804
     },
@@ -899,14 +1025,14 @@
       "region": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
       "public_significant": true,
       "max_alert_level": "Orange",
-      "days_observed": 5,
+      "days_observed": 6,
       "lifecycle": {
         "label": "Ongoing",
         "new_this_period": false,
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-09-14T16:28:19Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
@@ -924,14 +1050,14 @@
       "region": "Belize, Costa Rica, Cuba, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador, United States",
       "public_significant": true,
       "max_alert_level": "Orange",
-      "days_observed": 5,
+      "days_observed": 6,
       "lifecycle": {
         "label": "Ongoing",
         "new_this_period": false,
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-09-05T03:52:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
@@ -949,14 +1075,14 @@
       "region": "Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine, ",
       "public_significant": true,
       "max_alert_level": "Orange",
-      "days_observed": 5,
+      "days_observed": 6,
       "lifecycle": {
         "label": "Ongoing",
         "new_this_period": false,
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-09-05T03:52:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
@@ -974,22 +1100,22 @@
       "region": "India",
       "public_significant": true,
       "max_alert_level": "Green",
-      "days_observed": 4,
+      "days_observed": 5,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-13T00:11:54Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
-      "preferred_population_peak_raw": 72949,
+      "preferred_population_peak_raw": 73253,
       "preferred_population_metric_latest": "population_direct",
-      "preferred_population_latest_raw": 72949,
-      "period_mapped_footprint_union_km2": 128.8,
-      "additional_mapped_area_after_first_observed_day_km2": 24.4,
-      "burned_area_ha_max": 12679,
+      "preferred_population_latest_raw": 73253,
+      "period_mapped_footprint_union_km2": 136.6,
+      "additional_mapped_area_after_first_observed_day_km2": 32.2,
+      "burned_area_ha_max": 13441,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -999,7 +1125,7 @@
       "region": "Solomon Islands",
       "public_significant": true,
       "max_alert_level": "Green",
-      "days_observed": 3,
+      "days_observed": 2,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -1024,22 +1150,22 @@
       "region": "Ghana",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 6,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-12T01:35:05Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 2366,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 2366,
-      "period_mapped_footprint_union_km2": 299.6,
-      "additional_mapped_area_after_first_observed_day_km2": 64.0,
-      "burned_area_ha_max": 29735,
+      "period_mapped_footprint_union_km2": 301.6,
+      "additional_mapped_area_after_first_observed_day_km2": 66.0,
+      "burned_area_ha_max": 29900,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -1049,7 +1175,7 @@
       "region": "Nigeria",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 3,
+      "days_observed": 2,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -1070,25 +1196,25 @@
     {
       "stable_id": "gdacs:TC:1001356",
       "type": "Storm",
-      "title": "Tropical Cyclone Yani",
-      "region": "-11.40°, -165.20°",
+      "title": "Tropical Cyclone YANI-26",
+      "region": "Cook Islands",
       "public_significant": true,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 6,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-12T01:35:05Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_wind_39kt",
       "preferred_population_peak_raw": 609,
-      "preferred_population_metric_latest": null,
-      "preferred_population_latest_raw": null,
-      "period_mapped_footprint_union_km2": 589916.9,
-      "additional_mapped_area_after_first_observed_day_km2": 42431.2,
+      "preferred_population_metric_latest": "population_wind_39kt",
+      "preferred_population_latest_raw": 609,
+      "period_mapped_footprint_union_km2": 589921.9,
+      "additional_mapped_area_after_first_observed_day_km2": 42436.3,
       "burned_area_ha_max": null,
       "agricultural_drought_impact_area_km2_max": null
     },
@@ -1099,22 +1225,22 @@
       "region": "Nigeria",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 3,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-15T05:15:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
-      "preferred_population_peak_raw": 138,
+      "preferred_population_peak_raw": 159,
       "preferred_population_metric_latest": "population_direct",
-      "preferred_population_latest_raw": 138,
-      "period_mapped_footprint_union_km2": 116.3,
-      "additional_mapped_area_after_first_observed_day_km2": 1.3,
-      "burned_area_ha_max": 11529,
+      "preferred_population_latest_raw": 159,
+      "period_mapped_footprint_union_km2": 141.0,
+      "additional_mapped_area_after_first_observed_day_km2": 26.0,
+      "burned_area_ha_max": 13971,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -1124,22 +1250,22 @@
       "region": "South Sudan",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 3,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-15T05:15:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 70,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 56,
-      "period_mapped_footprint_union_km2": 128.7,
-      "additional_mapped_area_after_first_observed_day_km2": 12.6,
-      "burned_area_ha_max": 12744,
+      "period_mapped_footprint_union_km2": 137.7,
+      "additional_mapped_area_after_first_observed_day_km2": 21.6,
+      "burned_area_ha_max": 13611,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -1149,22 +1275,22 @@
       "region": "South Sudan",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 3,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-15T05:15:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 59,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 59,
-      "period_mapped_footprint_union_km2": 127.9,
-      "additional_mapped_area_after_first_observed_day_km2": 27.0,
-      "burned_area_ha_max": 12666,
+      "period_mapped_footprint_union_km2": 210.1,
+      "additional_mapped_area_after_first_observed_day_km2": 109.2,
+      "burned_area_ha_max": 20870,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -1174,22 +1300,22 @@
       "region": "South Sudan",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 1,
+      "days_observed": 2,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-16T03:46:31Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 59,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 59,
-      "period_mapped_footprint_union_km2": 112.4,
-      "additional_mapped_area_after_first_observed_day_km2": 0.0,
-      "burned_area_ha_max": 11150,
+      "period_mapped_footprint_union_km2": 114.1,
+      "additional_mapped_area_after_first_observed_day_km2": 1.8,
+      "burned_area_ha_max": 11320,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -1199,7 +1325,7 @@
       "region": "Benin, Niger, Burkina Faso",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 4,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -1224,14 +1350,14 @@
       "region": "Benin",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 6,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-12T01:35:05Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 39,
@@ -1243,6 +1369,31 @@
       "agricultural_drought_impact_area_km2_max": null
     },
     {
+      "stable_id": "gdacs:WF:1034433",
+      "type": "Wildfire",
+      "title": "Forest fires in South Africa",
+      "region": "South Africa",
+      "public_significant": false,
+      "max_alert_level": "Green",
+      "days_observed": 1,
+      "lifecycle": {
+        "label": "New this period",
+        "new_this_period": true,
+        "ongoing": false,
+        "resolved_this_period": false,
+        "first_seen": "2026-12-17T05:59:01Z",
+        "last_seen": "2026-12-17T05:59:01Z"
+      },
+      "preferred_population_metric_peak": "population_direct",
+      "preferred_population_peak_raw": 32,
+      "preferred_population_metric_latest": "population_direct",
+      "preferred_population_latest_raw": 32,
+      "period_mapped_footprint_union_km2": 119.9,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
+      "burned_area_ha_max": 11963,
+      "agricultural_drought_impact_area_km2_max": null
+    },
+    {
       "stable_id": "gdacs:WF:1034416",
       "type": "Wildfire",
       "title": "Forest fires in South Africa",
@@ -1251,10 +1402,10 @@
       "max_alert_level": "Green",
       "days_observed": 4,
       "lifecycle": {
-        "label": "New this period",
+        "label": "New & resolved this period",
         "new_this_period": true,
         "ongoing": false,
-        "resolved_this_period": false,
+        "resolved_this_period": true,
         "first_seen": "2026-12-13T00:11:54Z",
         "last_seen": "2026-12-16T18:58:27Z"
       },
@@ -1274,19 +1425,19 @@
       "region": "Ghana",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 3,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-15T05:15:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 17,
-      "preferred_population_metric_latest": null,
-      "preferred_population_latest_raw": null,
+      "preferred_population_metric_latest": "population_direct",
+      "preferred_population_latest_raw": 17,
       "period_mapped_footprint_union_km2": 138.8,
       "additional_mapped_area_after_first_observed_day_km2": 0.0,
       "burned_area_ha_max": 13879,
@@ -1299,7 +1450,7 @@
       "region": "Australia",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 4,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -1324,22 +1475,22 @@
       "region": "Benin, Burkina Faso",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 3,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-15T05:15:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
-      "preferred_population_peak_raw": 13,
+      "preferred_population_peak_raw": 14,
       "preferred_population_metric_latest": "population_direct",
-      "preferred_population_latest_raw": 13,
-      "period_mapped_footprint_union_km2": 328.2,
-      "additional_mapped_area_after_first_observed_day_km2": 42.9,
-      "burned_area_ha_max": 32729,
+      "preferred_population_latest_raw": 14,
+      "period_mapped_footprint_union_km2": 343.6,
+      "additional_mapped_area_after_first_observed_day_km2": 58.2,
+      "burned_area_ha_max": 34239,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -1349,22 +1500,22 @@
       "region": "Benin, Burkina Faso",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 6,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-12T01:35:05Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 9,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 9,
-      "period_mapped_footprint_union_km2": 181.4,
-      "additional_mapped_area_after_first_observed_day_km2": 77.4,
-      "burned_area_ha_max": 18009,
+      "period_mapped_footprint_union_km2": 185.5,
+      "additional_mapped_area_after_first_observed_day_km2": 81.4,
+      "burned_area_ha_max": 18412,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -1376,10 +1527,10 @@
       "max_alert_level": "Green",
       "days_observed": 2,
       "lifecycle": {
-        "label": "New this period",
+        "label": "New & resolved this period",
         "new_this_period": true,
         "ongoing": false,
-        "resolved_this_period": false,
+        "resolved_this_period": true,
         "first_seen": "2026-12-15T05:15:37Z",
         "last_seen": "2026-12-16T18:58:27Z"
       },
@@ -1399,7 +1550,7 @@
       "region": "Australia",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 1,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -1424,7 +1575,7 @@
       "region": "Togo, Benin, Burkina Faso",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 1,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -1451,10 +1602,10 @@
       "max_alert_level": "Green",
       "days_observed": 2,
       "lifecycle": {
-        "label": "New this period",
+        "label": "New & resolved this period",
         "new_this_period": true,
         "ongoing": false,
-        "resolved_this_period": false,
+        "resolved_this_period": true,
         "first_seen": "2026-12-15T05:15:37Z",
         "last_seen": "2026-12-16T18:58:27Z"
       },
@@ -1474,7 +1625,7 @@
       "region": "Central African Republic",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 6,
+      "days_observed": 5,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -1506,7 +1657,7 @@
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-12-08T20:30:46Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_wind_39kt",
       "preferred_population_peak_raw": 0,
@@ -1520,8 +1671,8 @@
     {
       "stable_id": "gdacs:TC:1001353",
       "type": "Storm",
-      "title": "Tropical Cyclone Bertrand",
-      "region": "-21.40°, 68.00°",
+      "title": "Tropical Cyclone BERTRAND-27",
+      "region": "-21.40°, 67.92°",
       "public_significant": false,
       "max_alert_level": "Green",
       "days_observed": 7,
@@ -1531,14 +1682,14 @@
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-12-04T08:57:24Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_wind_39kt",
       "preferred_population_peak_raw": 0,
-      "preferred_population_metric_latest": null,
-      "preferred_population_latest_raw": null,
-      "period_mapped_footprint_union_km2": 2357342.5,
-      "additional_mapped_area_after_first_observed_day_km2": 606300.9,
+      "preferred_population_metric_latest": "population_wind_39kt",
+      "preferred_population_latest_raw": 0,
+      "period_mapped_footprint_union_km2": 2358162.0,
+      "additional_mapped_area_after_first_observed_day_km2": 607120.4,
       "burned_area_ha_max": null,
       "agricultural_drought_impact_area_km2_max": null
     },
@@ -1556,14 +1707,14 @@
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-09-05T03:52:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
       "preferred_population_metric_latest": null,
       "preferred_population_latest_raw": null,
       "period_mapped_footprint_union_km2": 110417.6,
-      "additional_mapped_area_after_first_observed_day_km2": 9641.7,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
       "burned_area_ha_max": null,
       "agricultural_drought_impact_area_km2_max": 110418
     },
@@ -1581,14 +1732,14 @@
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-09-05T03:52:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
       "preferred_population_metric_latest": null,
       "preferred_population_latest_raw": null,
-      "period_mapped_footprint_union_km2": 112906.8,
-      "additional_mapped_area_after_first_observed_day_km2": 48452.9,
+      "period_mapped_footprint_union_km2": 112891.0,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
       "burned_area_ha_max": null,
       "agricultural_drought_impact_area_km2_max": 112841
     },
@@ -1606,7 +1757,7 @@
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-09-24T16:31:14Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
@@ -1631,14 +1782,14 @@
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-09-05T03:52:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
       "preferred_population_metric_latest": null,
       "preferred_population_latest_raw": null,
-      "period_mapped_footprint_union_km2": 95401.3,
-      "additional_mapped_area_after_first_observed_day_km2": 10648.3,
+      "period_mapped_footprint_union_km2": 95400.5,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
       "burned_area_ha_max": null,
       "agricultural_drought_impact_area_km2_max": 95396
     },
@@ -1656,14 +1807,14 @@
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-09-05T03:52:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
       "preferred_population_metric_latest": null,
       "preferred_population_latest_raw": null,
-      "period_mapped_footprint_union_km2": 1703983.6,
-      "additional_mapped_area_after_first_observed_day_km2": 227469.5,
+      "period_mapped_footprint_union_km2": 1702907.8,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
       "burned_area_ha_max": null,
       "agricultural_drought_impact_area_km2_max": 1704211
     },
@@ -1674,7 +1825,7 @@
       "region": "Paraguay",
       "public_significant": true,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 1,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -1699,7 +1850,7 @@
       "region": "Ethiopia, South Sudan",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 4,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -1724,7 +1875,7 @@
       "region": "Central African Republic, Chad",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 1,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -1749,7 +1900,7 @@
       "region": "Australia",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 3,
+      "days_observed": 2,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -1781,14 +1932,14 @@
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-12-04T23:18:16Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 271.1,
-      "additional_mapped_area_after_first_observed_day_km2": 35.9,
+      "period_mapped_footprint_union_km2": 271.0,
+      "additional_mapped_area_after_first_observed_day_km2": 2.3,
       "burned_area_ha_max": 26865,
       "agricultural_drought_impact_area_km2_max": null
     },
@@ -1806,14 +1957,14 @@
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-12-06T17:13:13Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 350.5,
-      "additional_mapped_area_after_first_observed_day_km2": 20.8,
+      "period_mapped_footprint_union_km2": 350.3,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
       "burned_area_ha_max": 34652,
       "agricultural_drought_impact_area_km2_max": null
     },
@@ -1824,7 +1975,7 @@
       "region": "Australia",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 1,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -1849,7 +2000,7 @@
       "region": "Australia",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 6,
+      "days_observed": 5,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -1874,7 +2025,7 @@
       "region": "Australia",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 1,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -1899,7 +2050,7 @@
       "region": "Australia",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 3,
+      "days_observed": 2,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -1924,7 +2075,7 @@
       "region": "Australia",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 1,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -1949,7 +2100,7 @@
       "region": "Australia",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 3,
+      "days_observed": 2,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -1981,14 +2132,14 @@
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-12-08T20:30:46Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
-      "preferred_population_metric_latest": null,
-      "preferred_population_latest_raw": null,
-      "period_mapped_footprint_union_km2": 174.3,
-      "additional_mapped_area_after_first_observed_day_km2": 38.5,
+      "preferred_population_metric_latest": "population_direct",
+      "preferred_population_latest_raw": 0,
+      "period_mapped_footprint_union_km2": 174.2,
+      "additional_mapped_area_after_first_observed_day_km2": 0.8,
       "burned_area_ha_max": 17235,
       "agricultural_drought_impact_area_km2_max": null
     },
@@ -1999,12 +2150,12 @@
       "region": "Central African Republic, South Sudan, Sudan",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 7,
+      "days_observed": 6,
       "lifecycle": {
-        "label": "Ongoing",
+        "label": "Resolved this period",
         "new_this_period": false,
-        "ongoing": true,
-        "resolved_this_period": false,
+        "ongoing": false,
+        "resolved_this_period": true,
         "first_seen": "2026-12-06T17:13:13Z",
         "last_seen": "2026-12-16T18:58:27Z"
       },
@@ -2031,14 +2182,14 @@
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-12-05T17:16:01Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 287.3,
-      "additional_mapped_area_after_first_observed_day_km2": 10.7,
+      "period_mapped_footprint_union_km2": 287.2,
+      "additional_mapped_area_after_first_observed_day_km2": 1.0,
       "burned_area_ha_max": 28547,
       "agricultural_drought_impact_area_km2_max": null
     },
@@ -2049,7 +2200,7 @@
       "region": "Australia",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 4,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -2074,12 +2225,12 @@
       "region": "Australia",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 6,
+      "days_observed": 5,
       "lifecycle": {
-        "label": "Ongoing",
+        "label": "Resolved this period",
         "new_this_period": false,
-        "ongoing": true,
-        "resolved_this_period": false,
+        "ongoing": false,
+        "resolved_this_period": true,
         "first_seen": "2026-12-06T17:13:13Z",
         "last_seen": "2026-12-16T18:58:27Z"
       },
@@ -2099,7 +2250,7 @@
       "region": "Australia",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 4,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -2112,8 +2263,8 @@
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 110.9,
-      "additional_mapped_area_after_first_observed_day_km2": 2.1,
+      "period_mapped_footprint_union_km2": 110.8,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
       "burned_area_ha_max": 10879,
       "agricultural_drought_impact_area_km2_max": null
     },
@@ -2131,15 +2282,15 @@
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-12-08T20:30:46Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 453.0,
-      "additional_mapped_area_after_first_observed_day_km2": 237.4,
-      "burned_area_ha_max": 44804,
+      "period_mapped_footprint_union_km2": 530.4,
+      "additional_mapped_area_after_first_observed_day_km2": 314.7,
+      "burned_area_ha_max": 52466,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -2151,20 +2302,20 @@
       "max_alert_level": "Green",
       "days_observed": 5,
       "lifecycle": {
-        "label": "Resolved this period",
+        "label": "Ongoing",
         "new_this_period": false,
-        "ongoing": false,
-        "resolved_this_period": true,
+        "ongoing": true,
+        "resolved_this_period": false,
         "first_seen": "2026-12-04T23:18:16Z",
-        "last_seen": "2026-12-14T06:29:09Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 221.2,
-      "additional_mapped_area_after_first_observed_day_km2": 11.0,
-      "burned_area_ha_max": 21934,
+      "period_mapped_footprint_union_km2": 222.6,
+      "additional_mapped_area_after_first_observed_day_km2": 1.5,
+      "burned_area_ha_max": 22075,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -2176,19 +2327,19 @@
       "max_alert_level": "Green",
       "days_observed": 5,
       "lifecycle": {
-        "label": "Resolved this period",
+        "label": "Ongoing",
         "new_this_period": false,
-        "ongoing": false,
-        "resolved_this_period": true,
+        "ongoing": true,
+        "resolved_this_period": false,
         "first_seen": "2026-09-17T16:27:44Z",
-        "last_seen": "2026-12-14T06:29:09Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
       "preferred_population_metric_latest": null,
       "preferred_population_latest_raw": null,
-      "period_mapped_footprint_union_km2": 7225.5,
-      "additional_mapped_area_after_first_observed_day_km2": 0.0,
+      "period_mapped_footprint_union_km2": 9124.1,
+      "additional_mapped_area_after_first_observed_day_km2": 1898.6,
       "burned_area_ha_max": null,
       "agricultural_drought_impact_area_km2_max": null
     },
@@ -2199,7 +2350,7 @@
       "region": "Australia",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 4,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -2213,7 +2364,7 @@
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
       "period_mapped_footprint_union_km2": 121.9,
-      "additional_mapped_area_after_first_observed_day_km2": 8.1,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
       "burned_area_ha_max": 12076,
       "agricultural_drought_impact_area_km2_max": null
     },
@@ -2224,12 +2375,12 @@
       "region": "Australia",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 6,
+      "days_observed": 5,
       "lifecycle": {
-        "label": "New this period",
-        "new_this_period": true,
+        "label": "Resolved this period",
+        "new_this_period": false,
         "ongoing": false,
-        "resolved_this_period": false,
+        "resolved_this_period": true,
         "first_seen": "2026-12-10T06:17:13Z",
         "last_seen": "2026-12-16T18:58:27Z"
       },
@@ -2237,8 +2388,8 @@
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 164.5,
-      "additional_mapped_area_after_first_observed_day_km2": 59.5,
+      "period_mapped_footprint_union_km2": 164.4,
+      "additional_mapped_area_after_first_observed_day_km2": 0.7,
       "burned_area_ha_max": 16355,
       "agricultural_drought_impact_area_km2_max": null
     },
@@ -2249,12 +2400,12 @@
       "region": "South Sudan",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 6,
+      "days_observed": 5,
       "lifecycle": {
-        "label": "Ongoing",
+        "label": "Resolved this period",
         "new_this_period": false,
-        "ongoing": true,
-        "resolved_this_period": false,
+        "ongoing": false,
+        "resolved_this_period": true,
         "first_seen": "2026-12-09T11:33:31Z",
         "last_seen": "2026-12-16T18:58:27Z"
       },
@@ -2281,15 +2432,15 @@
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-12-08T20:30:46Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 227.8,
-      "additional_mapped_area_after_first_observed_day_km2": 112.8,
-      "burned_area_ha_max": 22570,
+      "period_mapped_footprint_union_km2": 249.8,
+      "additional_mapped_area_after_first_observed_day_km2": 70.8,
+      "burned_area_ha_max": 24781,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -2299,7 +2450,7 @@
       "region": "South Sudan",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 4,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -2324,7 +2475,7 @@
       "region": "South Sudan, Central African Republic",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 4,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -2349,7 +2500,7 @@
       "region": "Central African Republic, South Sudan, Sudan",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 4,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -2374,7 +2525,7 @@
       "region": "Central African Republic, Sudan",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 4,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -2399,12 +2550,12 @@
       "region": "Australia",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 6,
+      "days_observed": 5,
       "lifecycle": {
-        "label": "Ongoing",
+        "label": "Resolved this period",
         "new_this_period": false,
-        "ongoing": true,
-        "resolved_this_period": false,
+        "ongoing": false,
+        "resolved_this_period": true,
         "first_seen": "2026-12-08T20:30:46Z",
         "last_seen": "2026-12-16T18:58:27Z"
       },
@@ -2412,8 +2563,8 @@
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 264.9,
-      "additional_mapped_area_after_first_observed_day_km2": 50.5,
+      "period_mapped_footprint_union_km2": 264.8,
+      "additional_mapped_area_after_first_observed_day_km2": 34.0,
       "burned_area_ha_max": 26207,
       "agricultural_drought_impact_area_km2_max": null
     },
@@ -2424,7 +2575,7 @@
       "region": "Australia",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 4,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -2456,15 +2607,15 @@
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-12-08T20:30:46Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 182.3,
-      "additional_mapped_area_after_first_observed_day_km2": 68.0,
-      "burned_area_ha_max": 18015,
+      "period_mapped_footprint_union_km2": 201.9,
+      "additional_mapped_area_after_first_observed_day_km2": 64.1,
+      "burned_area_ha_max": 19933,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -2474,7 +2625,7 @@
       "region": "Australia",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 1,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -2487,8 +2638,8 @@
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 289.0,
-      "additional_mapped_area_after_first_observed_day_km2": 0.0,
+      "period_mapped_footprint_union_km2": null,
+      "additional_mapped_area_after_first_observed_day_km2": null,
       "burned_area_ha_max": 28707,
       "agricultural_drought_impact_area_km2_max": null
     },
@@ -2499,7 +2650,7 @@
       "region": "Australia",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 1,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -2512,8 +2663,8 @@
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 120.3,
-      "additional_mapped_area_after_first_observed_day_km2": 0.0,
+      "period_mapped_footprint_union_km2": null,
+      "additional_mapped_area_after_first_observed_day_km2": null,
       "burned_area_ha_max": 11929,
       "agricultural_drought_impact_area_km2_max": null
     },
@@ -2524,7 +2675,7 @@
       "region": "Cameroon",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 3,
+      "days_observed": 2,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -2549,7 +2700,7 @@
       "region": "Australia",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 1,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -2562,8 +2713,8 @@
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 127.5,
-      "additional_mapped_area_after_first_observed_day_km2": 0.0,
+      "period_mapped_footprint_union_km2": null,
+      "additional_mapped_area_after_first_observed_day_km2": null,
       "burned_area_ha_max": 12660,
       "agricultural_drought_impact_area_km2_max": null
     },
@@ -2574,7 +2725,7 @@
       "region": "Australia",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 4,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -2601,19 +2752,19 @@
       "max_alert_level": "Green",
       "days_observed": 6,
       "lifecycle": {
-        "label": "Resolved this period",
+        "label": "Ongoing",
         "new_this_period": false,
-        "ongoing": false,
-        "resolved_this_period": true,
+        "ongoing": true,
+        "resolved_this_period": false,
         "first_seen": "2026-11-20T16:59:52Z",
-        "last_seen": "2026-12-15T05:15:37Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
       "preferred_population_metric_latest": null,
       "preferred_population_latest_raw": null,
-      "period_mapped_footprint_union_km2": 1601.7,
-      "additional_mapped_area_after_first_observed_day_km2": 0.0,
+      "period_mapped_footprint_union_km2": 1611.9,
+      "additional_mapped_area_after_first_observed_day_km2": 10.2,
       "burned_area_ha_max": null,
       "agricultural_drought_impact_area_km2_max": null
     },
@@ -2626,19 +2777,19 @@
       "max_alert_level": "Green",
       "days_observed": 6,
       "lifecycle": {
-        "label": "Resolved this period",
+        "label": "Ongoing",
         "new_this_period": false,
-        "ongoing": false,
-        "resolved_this_period": true,
+        "ongoing": true,
+        "resolved_this_period": false,
         "first_seen": "2026-10-19T16:08:11Z",
-        "last_seen": "2026-12-15T05:15:37Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
       "preferred_population_metric_latest": null,
       "preferred_population_latest_raw": null,
-      "period_mapped_footprint_union_km2": 77.9,
-      "additional_mapped_area_after_first_observed_day_km2": 0.0,
+      "period_mapped_footprint_union_km2": 28542.8,
+      "additional_mapped_area_after_first_observed_day_km2": 28464.9,
       "burned_area_ha_max": null,
       "agricultural_drought_impact_area_km2_max": null
     },
@@ -2651,19 +2802,19 @@
       "max_alert_level": "Green",
       "days_observed": 6,
       "lifecycle": {
-        "label": "Resolved this period",
+        "label": "Ongoing",
         "new_this_period": false,
-        "ongoing": false,
-        "resolved_this_period": true,
+        "ongoing": true,
+        "resolved_this_period": false,
         "first_seen": "2026-10-29T21:11:23Z",
-        "last_seen": "2026-12-15T05:15:37Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
       "preferred_population_metric_latest": null,
       "preferred_population_latest_raw": null,
-      "period_mapped_footprint_union_km2": 7364.6,
-      "additional_mapped_area_after_first_observed_day_km2": 0.0,
+      "period_mapped_footprint_union_km2": 64291.4,
+      "additional_mapped_area_after_first_observed_day_km2": 56926.7,
       "burned_area_ha_max": null,
       "agricultural_drought_impact_area_km2_max": null
     },
@@ -2674,7 +2825,7 @@
       "region": "Colombia",
       "public_significant": true,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 4,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -2699,7 +2850,7 @@
       "region": "Peru",
       "public_significant": true,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 4,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -2724,7 +2875,7 @@
       "region": "Central African Republic",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 3,
+      "days_observed": 2,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -2749,7 +2900,7 @@
       "region": "Australia",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 1,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -2774,7 +2925,7 @@
       "region": "Central African Republic",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 1,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -2801,19 +2952,19 @@
       "max_alert_level": "Green",
       "days_observed": 3,
       "lifecycle": {
-        "label": "Resolved this period",
+        "label": "Ongoing",
         "new_this_period": false,
-        "ongoing": false,
-        "resolved_this_period": true,
+        "ongoing": true,
+        "resolved_this_period": false,
         "first_seen": "2026-11-21T16:12:18Z",
-        "last_seen": "2026-12-12T01:35:05Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
       "preferred_population_metric_latest": null,
       "preferred_population_latest_raw": null,
-      "period_mapped_footprint_union_km2": 63.2,
-      "additional_mapped_area_after_first_observed_day_km2": 0.0,
+      "period_mapped_footprint_union_km2": 22039.0,
+      "additional_mapped_area_after_first_observed_day_km2": 21975.8,
       "burned_area_ha_max": null,
       "agricultural_drought_impact_area_km2_max": null
     },
@@ -2824,7 +2975,7 @@
       "region": "Iraq",
       "public_significant": true,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 1,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -2851,19 +3002,19 @@
       "max_alert_level": "Green",
       "days_observed": 2,
       "lifecycle": {
-        "label": "Resolved this period",
+        "label": "Ongoing",
         "new_this_period": false,
-        "ongoing": false,
-        "resolved_this_period": true,
+        "ongoing": true,
+        "resolved_this_period": false,
         "first_seen": "2026-11-29T16:58:20Z",
-        "last_seen": "2026-12-11T01:37:03Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
       "preferred_population_metric_latest": null,
       "preferred_population_latest_raw": null,
-      "period_mapped_footprint_union_km2": null,
-      "additional_mapped_area_after_first_observed_day_km2": null,
+      "period_mapped_footprint_union_km2": 29938.7,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
       "burned_area_ha_max": null,
       "agricultural_drought_impact_area_km2_max": null
     },
@@ -2874,12 +3025,12 @@
       "region": "Indonesia",
       "public_significant": true,
       "max_alert_level": "Green",
-      "days_observed": 7,
+      "days_observed": 6,
       "lifecycle": {
-        "label": "Ongoing",
+        "label": "Resolved this period",
         "new_this_period": false,
-        "ongoing": true,
-        "resolved_this_period": false,
+        "ongoing": false,
+        "resolved_this_period": true,
         "first_seen": "2026-12-07T08:23:11Z",
         "last_seen": "2026-12-16T18:58:27Z"
       },
@@ -2924,22 +3075,22 @@
       "region": "South Sudan, Central African Republic",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 3,
+      "days_observed": 4,
       "lifecycle": {
-        "label": "New & resolved this period",
+        "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
-        "resolved_this_period": true,
+        "resolved_this_period": false,
         "first_seen": "2026-12-12T01:35:05Z",
-        "last_seen": "2026-12-14T06:29:09Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 120.3,
-      "additional_mapped_area_after_first_observed_day_km2": 0.0,
-      "burned_area_ha_max": 11909,
+      "period_mapped_footprint_union_km2": 122.4,
+      "additional_mapped_area_after_first_observed_day_km2": 2.1,
+      "burned_area_ha_max": 12094,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -2949,14 +3100,14 @@
       "region": "South Sudan",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 4,
+      "days_observed": 5,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-12T01:35:05Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
@@ -3026,10 +3177,10 @@
       "max_alert_level": "Green",
       "days_observed": 5,
       "lifecycle": {
-        "label": "New this period",
+        "label": "New & resolved this period",
         "new_this_period": true,
         "ongoing": false,
-        "resolved_this_period": false,
+        "resolved_this_period": true,
         "first_seen": "2026-12-12T01:35:05Z",
         "last_seen": "2026-12-16T18:58:27Z"
       },
@@ -3049,22 +3200,22 @@
       "region": "South Sudan",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 6,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-12T01:35:05Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 194.3,
-      "additional_mapped_area_after_first_observed_day_km2": 52.5,
-      "burned_area_ha_max": 19265,
+      "period_mapped_footprint_union_km2": 198.1,
+      "additional_mapped_area_after_first_observed_day_km2": 56.3,
+      "burned_area_ha_max": 19647,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -3101,10 +3252,10 @@
       "max_alert_level": "Green",
       "days_observed": 5,
       "lifecycle": {
-        "label": "New this period",
+        "label": "New & resolved this period",
         "new_this_period": true,
         "ongoing": false,
-        "resolved_this_period": false,
+        "resolved_this_period": true,
         "first_seen": "2026-12-12T01:35:05Z",
         "last_seen": "2026-12-16T18:58:27Z"
       },
@@ -3124,14 +3275,14 @@
       "region": "New Zealand",
       "public_significant": true,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 6,
       "lifecycle": {
         "label": "Ongoing",
         "new_this_period": false,
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-11-12T16:51:11Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
@@ -3149,14 +3300,14 @@
       "region": "India",
       "public_significant": true,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 6,
       "lifecycle": {
         "label": "Ongoing",
         "new_this_period": false,
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-09-05T03:52:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
@@ -3174,14 +3325,14 @@
       "region": "China, Kazakhstan, Mongolia",
       "public_significant": true,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 6,
       "lifecycle": {
         "label": "Ongoing",
         "new_this_period": false,
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-09-05T03:52:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
@@ -3199,14 +3350,14 @@
       "region": "Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Thailand, Vietnam",
       "public_significant": true,
       "max_alert_level": "Green",
-      "days_observed": 5,
+      "days_observed": 6,
       "lifecycle": {
         "label": "Ongoing",
         "new_this_period": false,
         "ongoing": true,
         "resolved_this_period": false,
         "first_seen": "2026-10-29T21:11:23Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
@@ -3224,22 +3375,22 @@
       "region": "Australia",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 4,
+      "days_observed": 5,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-13T00:11:54Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 173.8,
-      "additional_mapped_area_after_first_observed_day_km2": 66.4,
-      "burned_area_ha_max": 17244,
+      "period_mapped_footprint_union_km2": 177.1,
+      "additional_mapped_area_after_first_observed_day_km2": 69.7,
+      "burned_area_ha_max": 17573,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -3274,22 +3425,22 @@
       "region": "Central African Republic, South Sudan, Sudan",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 4,
+      "days_observed": 5,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-13T00:11:54Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 117.7,
-      "additional_mapped_area_after_first_observed_day_km2": 12.2,
-      "burned_area_ha_max": 11604,
+      "period_mapped_footprint_union_km2": 120.7,
+      "additional_mapped_area_after_first_observed_day_km2": 15.1,
+      "burned_area_ha_max": 11892,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -3301,10 +3452,10 @@
       "max_alert_level": "Green",
       "days_observed": 4,
       "lifecycle": {
-        "label": "New this period",
+        "label": "New & resolved this period",
         "new_this_period": true,
         "ongoing": false,
-        "resolved_this_period": false,
+        "resolved_this_period": true,
         "first_seen": "2026-12-13T00:11:54Z",
         "last_seen": "2026-12-16T18:58:27Z"
       },
@@ -3324,22 +3475,22 @@
       "region": "Côte d'Ivoire",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 4,
+      "days_observed": 5,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-13T00:11:54Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 190.5,
-      "additional_mapped_area_after_first_observed_day_km2": 74.0,
-      "burned_area_ha_max": 18940,
+      "period_mapped_footprint_union_km2": 193.7,
+      "additional_mapped_area_after_first_observed_day_km2": 77.2,
+      "burned_area_ha_max": 19248,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -3349,14 +3500,14 @@
       "region": "South Sudan",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 3,
+      "days_observed": 4,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-13T00:11:54Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
@@ -3374,22 +3525,22 @@
       "region": "Australia",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 3,
+      "days_observed": 4,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-13T00:11:54Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 111.1,
-      "additional_mapped_area_after_first_observed_day_km2": 9.2,
-      "burned_area_ha_max": 11017,
+      "period_mapped_footprint_union_km2": 112.7,
+      "additional_mapped_area_after_first_observed_day_km2": 10.9,
+      "burned_area_ha_max": 11140,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -3399,22 +3550,22 @@
       "region": "Australia",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 4,
+      "days_observed": 5,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-13T13:32:15Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 148.4,
-      "additional_mapped_area_after_first_observed_day_km2": 33.3,
-      "burned_area_ha_max": 14635,
+      "period_mapped_footprint_union_km2": 162.4,
+      "additional_mapped_area_after_first_observed_day_km2": 47.2,
+      "burned_area_ha_max": 16021,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -3424,14 +3575,14 @@
       "region": "Central African Republic",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 4,
+      "days_observed": 5,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-13T13:32:15Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
@@ -3449,22 +3600,22 @@
       "region": "South Sudan",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 3,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-15T05:15:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 141.2,
-      "additional_mapped_area_after_first_observed_day_km2": 33.3,
-      "burned_area_ha_max": 13948,
+      "period_mapped_footprint_union_km2": 141.6,
+      "additional_mapped_area_after_first_observed_day_km2": 33.7,
+      "burned_area_ha_max": 13986,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -3474,22 +3625,22 @@
       "region": "South Sudan",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 3,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-15T05:15:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 166.5,
-      "additional_mapped_area_after_first_observed_day_km2": 46.8,
-      "burned_area_ha_max": 16524,
+      "period_mapped_footprint_union_km2": 233.3,
+      "additional_mapped_area_after_first_observed_day_km2": 113.5,
+      "burned_area_ha_max": 23172,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -3499,22 +3650,22 @@
       "region": "Central African Republic",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 3,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-15T05:15:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 155.4,
-      "additional_mapped_area_after_first_observed_day_km2": 25.3,
-      "burned_area_ha_max": 15396,
+      "period_mapped_footprint_union_km2": 196.1,
+      "additional_mapped_area_after_first_observed_day_km2": 65.9,
+      "burned_area_ha_max": 19396,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -3524,22 +3675,22 @@
       "region": "South Sudan",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 3,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-15T05:15:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 142.6,
-      "additional_mapped_area_after_first_observed_day_km2": 11.2,
-      "burned_area_ha_max": 14148,
+      "period_mapped_footprint_union_km2": 155.3,
+      "additional_mapped_area_after_first_observed_day_km2": 23.9,
+      "burned_area_ha_max": 15413,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -3549,22 +3700,22 @@
       "region": "South Sudan, Central African Republic",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 3,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-15T05:15:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 191.5,
-      "additional_mapped_area_after_first_observed_day_km2": 9.9,
-      "burned_area_ha_max": 18927,
+      "period_mapped_footprint_union_km2": 212.2,
+      "additional_mapped_area_after_first_observed_day_km2": 30.6,
+      "burned_area_ha_max": 20983,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -3574,14 +3725,14 @@
       "region": "South Sudan, Central African Republic",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 3,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-15T05:15:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
@@ -3599,22 +3750,22 @@
       "region": "Australia",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 3,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-15T05:15:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 125.7,
-      "additional_mapped_area_after_first_observed_day_km2": 10.6,
-      "burned_area_ha_max": 12458,
+      "period_mapped_footprint_union_km2": 127.9,
+      "additional_mapped_area_after_first_observed_day_km2": 12.8,
+      "burned_area_ha_max": 12645,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -3624,22 +3775,22 @@
       "region": "South Sudan",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 3,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-15T05:15:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 137.6,
-      "additional_mapped_area_after_first_observed_day_km2": 25.0,
-      "burned_area_ha_max": 13632,
+      "period_mapped_footprint_union_km2": 323.6,
+      "additional_mapped_area_after_first_observed_day_km2": 210.9,
+      "burned_area_ha_max": 32184,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -3649,14 +3800,14 @@
       "region": "South Sudan",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 3,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-15T05:15:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
@@ -3674,22 +3825,22 @@
       "region": "South Sudan",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 3,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-15T05:15:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 148.2,
-      "additional_mapped_area_after_first_observed_day_km2": 12.6,
-      "burned_area_ha_max": 14686,
+      "period_mapped_footprint_union_km2": 159.1,
+      "additional_mapped_area_after_first_observed_day_km2": 23.6,
+      "burned_area_ha_max": 15751,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -3699,22 +3850,22 @@
       "region": "South Sudan, Central African Republic",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 3,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-15T05:15:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 353.7,
-      "additional_mapped_area_after_first_observed_day_km2": 50.3,
-      "burned_area_ha_max": 35104,
+      "period_mapped_footprint_union_km2": 840.6,
+      "additional_mapped_area_after_first_observed_day_km2": 537.1,
+      "burned_area_ha_max": 83489,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -3724,22 +3875,22 @@
       "region": "Australia",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 2,
+      "days_observed": 3,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-15T05:15:37Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 191.5,
-      "additional_mapped_area_after_first_observed_day_km2": 25.2,
-      "burned_area_ha_max": 18965,
+      "period_mapped_footprint_union_km2": 210.7,
+      "additional_mapped_area_after_first_observed_day_km2": 44.4,
+      "burned_area_ha_max": 20821,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -3774,22 +3925,22 @@
       "region": "Australia",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 1,
+      "days_observed": 2,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-16T03:46:31Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 101.4,
-      "additional_mapped_area_after_first_observed_day_km2": 0.0,
-      "burned_area_ha_max": 10072,
+      "period_mapped_footprint_union_km2": 151.0,
+      "additional_mapped_area_after_first_observed_day_km2": 49.6,
+      "burned_area_ha_max": 14979,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -3799,26 +3950,151 @@
       "region": "South Sudan",
       "public_significant": false,
       "max_alert_level": "Green",
-      "days_observed": 1,
+      "days_observed": 2,
       "lifecycle": {
         "label": "New this period",
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
         "first_seen": "2026-12-16T03:46:31Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 112.2,
-      "additional_mapped_area_after_first_observed_day_km2": 0.0,
-      "burned_area_ha_max": 11088,
+      "period_mapped_footprint_union_km2": 117.7,
+      "additional_mapped_area_after_first_observed_day_km2": 5.5,
+      "burned_area_ha_max": 11631,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
       "stable_id": "gdacs:WF:1034517",
+      "type": "Wildfire",
+      "title": "Forest fires in South Sudan",
+      "region": "South Sudan",
+      "public_significant": false,
+      "max_alert_level": "Green",
+      "days_observed": 2,
+      "lifecycle": {
+        "label": "New this period",
+        "new_this_period": true,
+        "ongoing": false,
+        "resolved_this_period": false,
+        "first_seen": "2026-12-16T03:46:31Z",
+        "last_seen": "2026-12-17T05:59:01Z"
+      },
+      "preferred_population_metric_peak": "population_direct",
+      "preferred_population_peak_raw": 0,
+      "preferred_population_metric_latest": "population_direct",
+      "preferred_population_latest_raw": 0,
+      "period_mapped_footprint_union_km2": 255.2,
+      "additional_mapped_area_after_first_observed_day_km2": 37.2,
+      "burned_area_ha_max": 25350,
+      "agricultural_drought_impact_area_km2_max": null
+    },
+    {
+      "stable_id": "gdacs:WF:1034430",
+      "type": "Wildfire",
+      "title": "Forest fires in Ethiopia, South Sudan",
+      "region": "Ethiopia, South Sudan",
+      "public_significant": false,
+      "max_alert_level": "Green",
+      "days_observed": 2,
+      "lifecycle": {
+        "label": "New this period",
+        "new_this_period": true,
+        "ongoing": false,
+        "resolved_this_period": false,
+        "first_seen": "2026-12-16T03:46:31Z",
+        "last_seen": "2026-12-17T05:59:01Z"
+      },
+      "preferred_population_metric_peak": "population_direct",
+      "preferred_population_peak_raw": 0,
+      "preferred_population_metric_latest": "population_direct",
+      "preferred_population_latest_raw": 0,
+      "period_mapped_footprint_union_km2": 115.2,
+      "additional_mapped_area_after_first_observed_day_km2": 5.9,
+      "burned_area_ha_max": 11440,
+      "agricultural_drought_impact_area_km2_max": null
+    },
+    {
+      "stable_id": "gdacs:WF:1034459",
+      "type": "Wildfire",
+      "title": "Forest fires in Central African Republic, Sudan",
+      "region": "Central African Republic, Sudan",
+      "public_significant": false,
+      "max_alert_level": "Green",
+      "days_observed": 2,
+      "lifecycle": {
+        "label": "New this period",
+        "new_this_period": true,
+        "ongoing": false,
+        "resolved_this_period": false,
+        "first_seen": "2026-12-16T03:46:31Z",
+        "last_seen": "2026-12-17T05:59:01Z"
+      },
+      "preferred_population_metric_peak": "population_direct",
+      "preferred_population_peak_raw": 0,
+      "preferred_population_metric_latest": "population_direct",
+      "preferred_population_latest_raw": 0,
+      "period_mapped_footprint_union_km2": 130.0,
+      "additional_mapped_area_after_first_observed_day_km2": 2.9,
+      "burned_area_ha_max": 12897,
+      "agricultural_drought_impact_area_km2_max": null
+    },
+    {
+      "stable_id": "gdacs:FL:1104216",
+      "type": "Flood",
+      "title": "Flood in Brazil",
+      "region": "Brazil",
+      "public_significant": true,
+      "max_alert_level": "Green",
+      "days_observed": 1,
+      "lifecycle": {
+        "label": "Ongoing",
+        "new_this_period": false,
+        "ongoing": true,
+        "resolved_this_period": false,
+        "first_seen": "2026-10-09T06:14:36Z",
+        "last_seen": "2026-12-17T05:59:01Z"
+      },
+      "preferred_population_metric_peak": null,
+      "preferred_population_peak_raw": null,
+      "preferred_population_metric_latest": null,
+      "preferred_population_latest_raw": null,
+      "period_mapped_footprint_union_km2": 269601.0,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
+      "burned_area_ha_max": null,
+      "agricultural_drought_impact_area_km2_max": null
+    },
+    {
+      "stable_id": "gdacs:WF:1034457",
+      "type": "Wildfire",
+      "title": "Forest fires in Brazil",
+      "region": "Brazil",
+      "public_significant": false,
+      "max_alert_level": "Green",
+      "days_observed": 1,
+      "lifecycle": {
+        "label": "New this period",
+        "new_this_period": true,
+        "ongoing": false,
+        "resolved_this_period": false,
+        "first_seen": "2026-12-17T05:59:01Z",
+        "last_seen": "2026-12-17T05:59:01Z"
+      },
+      "preferred_population_metric_peak": "population_direct",
+      "preferred_population_peak_raw": 0,
+      "preferred_population_metric_latest": "population_direct",
+      "preferred_population_latest_raw": 0,
+      "period_mapped_footprint_union_km2": 102.1,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
+      "burned_area_ha_max": 10126,
+      "agricultural_drought_impact_area_km2_max": null
+    },
+    {
+      "stable_id": "gdacs:WF:1034424",
       "type": "Wildfire",
       "title": "Forest fires in South Sudan",
       "region": "South Sudan",
@@ -3830,91 +4106,141 @@
         "new_this_period": true,
         "ongoing": false,
         "resolved_this_period": false,
-        "first_seen": "2026-12-16T03:46:31Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "first_seen": "2026-12-17T05:59:01Z",
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": "population_direct",
       "preferred_population_peak_raw": 0,
       "preferred_population_metric_latest": "population_direct",
       "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 218.1,
+      "period_mapped_footprint_union_km2": 110.2,
       "additional_mapped_area_after_first_observed_day_km2": 0.0,
-      "burned_area_ha_max": 21813,
+      "burned_area_ha_max": 10953,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
-      "stable_id": "gdacs:WF:1034430",
-      "type": "Wildfire",
-      "title": "Forest fires in Ethiopia, South Sudan",
-      "region": "Ethiopia, South Sudan",
-      "public_significant": false,
-      "max_alert_level": "Green",
-      "days_observed": 1,
-      "lifecycle": {
-        "label": "New this period",
-        "new_this_period": true,
-        "ongoing": false,
-        "resolved_this_period": false,
-        "first_seen": "2026-12-16T03:46:31Z",
-        "last_seen": "2026-12-16T18:58:27Z"
-      },
-      "preferred_population_metric_peak": "population_direct",
-      "preferred_population_peak_raw": 0,
-      "preferred_population_metric_latest": "population_direct",
-      "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 109.3,
-      "additional_mapped_area_after_first_observed_day_km2": 0.0,
-      "burned_area_ha_max": 10861,
-      "agricultural_drought_impact_area_km2_max": null
-    },
-    {
-      "stable_id": "gdacs:WF:1034459",
-      "type": "Wildfire",
-      "title": "Forest fires in Central African Republic, Sudan",
-      "region": "Central African Republic, Sudan",
-      "public_significant": false,
-      "max_alert_level": "Green",
-      "days_observed": 1,
-      "lifecycle": {
-        "label": "New this period",
-        "new_this_period": true,
-        "ongoing": false,
-        "resolved_this_period": false,
-        "first_seen": "2026-12-16T03:46:31Z",
-        "last_seen": "2026-12-16T18:58:27Z"
-      },
-      "preferred_population_metric_peak": "population_direct",
-      "preferred_population_peak_raw": 0,
-      "preferred_population_metric_latest": "population_direct",
-      "preferred_population_latest_raw": 0,
-      "period_mapped_footprint_union_km2": 127.1,
-      "additional_mapped_area_after_first_observed_day_km2": 0.0,
-      "burned_area_ha_max": 12609,
-      "agricultural_drought_impact_area_km2_max": null
-    },
-    {
-      "stable_id": "cems:FL:EMSR939",
+      "stable_id": "gdacs:FL:1104323",
       "type": "Flood",
-      "title": "Flood in Manabi, Ecuador",
-      "region": "Ecuador",
+      "title": "Flood in Paraguay",
+      "region": "Paraguay",
       "public_significant": true,
-      "max_alert_level": "",
-      "days_observed": 7,
+      "max_alert_level": "Green",
+      "days_observed": 1,
       "lifecycle": {
-        "label": "Ongoing",
-        "new_this_period": false,
-        "ongoing": true,
+        "label": "New this period",
+        "new_this_period": true,
+        "ongoing": false,
         "resolved_this_period": false,
-        "first_seen": "2026-12-08T05:05:47Z",
-        "last_seen": "2026-12-16T18:58:27Z"
+        "first_seen": "2026-12-17T05:59:01Z",
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
       "preferred_population_metric_latest": null,
       "preferred_population_latest_raw": null,
-      "period_mapped_footprint_union_km2": null,
-      "additional_mapped_area_after_first_observed_day_km2": null,
+      "period_mapped_footprint_union_km2": 20331.7,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
       "burned_area_ha_max": null,
+      "agricultural_drought_impact_area_km2_max": null
+    },
+    {
+      "stable_id": "gdacs:FL:1104322",
+      "type": "Flood",
+      "title": "Flood in Canada",
+      "region": "Canada",
+      "public_significant": true,
+      "max_alert_level": "Green",
+      "days_observed": 1,
+      "lifecycle": {
+        "label": "New this period",
+        "new_this_period": true,
+        "ongoing": false,
+        "resolved_this_period": false,
+        "first_seen": "2026-12-17T05:59:01Z",
+        "last_seen": "2026-12-17T05:59:01Z"
+      },
+      "preferred_population_metric_peak": null,
+      "preferred_population_peak_raw": null,
+      "preferred_population_metric_latest": null,
+      "preferred_population_latest_raw": null,
+      "period_mapped_footprint_union_km2": 50.7,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
+      "burned_area_ha_max": null,
+      "agricultural_drought_impact_area_km2_max": null
+    },
+    {
+      "stable_id": "gdacs:FL:1104321",
+      "type": "Flood",
+      "title": "Flood in Afghanistan",
+      "region": "Afghanistan",
+      "public_significant": true,
+      "max_alert_level": "Green",
+      "days_observed": 1,
+      "lifecycle": {
+        "label": "New this period",
+        "new_this_period": true,
+        "ongoing": false,
+        "resolved_this_period": false,
+        "first_seen": "2026-12-17T05:59:01Z",
+        "last_seen": "2026-12-17T05:59:01Z"
+      },
+      "preferred_population_metric_peak": null,
+      "preferred_population_peak_raw": null,
+      "preferred_population_metric_latest": null,
+      "preferred_population_latest_raw": null,
+      "period_mapped_footprint_union_km2": 53438.8,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
+      "burned_area_ha_max": null,
+      "agricultural_drought_impact_area_km2_max": null
+    },
+    {
+      "stable_id": "gdacs:FL:1104313",
+      "type": "Flood",
+      "title": "Flood in Mexico",
+      "region": "Mexico",
+      "public_significant": true,
+      "max_alert_level": "Green",
+      "days_observed": 1,
+      "lifecycle": {
+        "label": "Ongoing",
+        "new_this_period": false,
+        "ongoing": true,
+        "resolved_this_period": false,
+        "first_seen": "2026-12-04T08:57:24Z",
+        "last_seen": "2026-12-17T05:59:01Z"
+      },
+      "preferred_population_metric_peak": null,
+      "preferred_population_peak_raw": null,
+      "preferred_population_metric_latest": null,
+      "preferred_population_latest_raw": null,
+      "period_mapped_footprint_union_km2": 73305.8,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
+      "burned_area_ha_max": null,
+      "agricultural_drought_impact_area_km2_max": null
+    },
+    {
+      "stable_id": "gdacs:WF:1034490",
+      "type": "Wildfire",
+      "title": "Forest fires in Central African Republic, South Sudan",
+      "region": "Central African Republic, South Sudan",
+      "public_significant": false,
+      "max_alert_level": "Green",
+      "days_observed": 1,
+      "lifecycle": {
+        "label": "New this period",
+        "new_this_period": true,
+        "ongoing": false,
+        "resolved_this_period": false,
+        "first_seen": "2026-12-17T05:59:01Z",
+        "last_seen": "2026-12-17T05:59:01Z"
+      },
+      "preferred_population_metric_peak": "population_direct",
+      "preferred_population_peak_raw": 0,
+      "preferred_population_metric_latest": "population_direct",
+      "preferred_population_latest_raw": 0,
+      "period_mapped_footprint_union_km2": 101.3,
+      "additional_mapped_area_after_first_observed_day_km2": 0.0,
+      "burned_area_ha_max": 10086,
       "agricultural_drought_impact_area_km2_max": null
     },
     {
@@ -3924,7 +4250,7 @@
       "region": "1.90°, 73.70°",
       "public_significant": true,
       "max_alert_level": "",
-      "days_observed": 2,
+      "days_observed": 1,
       "lifecycle": {
         "label": "Resolved this period",
         "new_this_period": false,
@@ -3949,14 +4275,39 @@
       "region": "-20.40°, 67.70°",
       "public_significant": false,
       "max_alert_level": "",
+      "days_observed": 6,
+      "lifecycle": {
+        "label": "Resolved this period",
+        "new_this_period": false,
+        "ongoing": false,
+        "resolved_this_period": true,
+        "first_seen": "2026-12-04T23:18:16Z",
+        "last_seen": "2026-12-16T03:46:31Z"
+      },
+      "preferred_population_metric_peak": null,
+      "preferred_population_peak_raw": null,
+      "preferred_population_metric_latest": null,
+      "preferred_population_latest_raw": null,
+      "period_mapped_footprint_union_km2": null,
+      "additional_mapped_area_after_first_observed_day_km2": null,
+      "burned_area_ha_max": null,
+      "agricultural_drought_impact_area_km2_max": null
+    },
+    {
+      "stable_id": "cems:FL:EMSR939",
+      "type": "Flood",
+      "title": "Flood in Manabi, Ecuador",
+      "region": "Ecuador",
+      "public_significant": true,
+      "max_alert_level": "",
       "days_observed": 7,
       "lifecycle": {
         "label": "Ongoing",
         "new_this_period": false,
         "ongoing": true,
         "resolved_this_period": false,
-        "first_seen": "2026-12-04T23:18:16Z",
-        "last_seen": "2026-12-16T03:46:31Z"
+        "first_seen": "2026-12-08T05:05:47Z",
+        "last_seen": "2026-12-17T05:59:01Z"
       },
       "preferred_population_metric_peak": null,
       "preferred_population_peak_raw": null,
@@ -3976,10 +4327,10 @@
       "max_alert_level": "",
       "days_observed": 4,
       "lifecycle": {
-        "label": "New this period",
+        "label": "New & resolved this period",
         "new_this_period": true,
         "ongoing": false,
-        "resolved_this_period": false,
+        "resolved_this_period": true,
         "first_seen": "2026-12-13T00:11:54Z",
         "last_seen": "2026-12-16T03:46:31Z"
       },
