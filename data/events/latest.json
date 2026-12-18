@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated_at": "2026-12-17T15:08:51Z",
+  "generated_at": "2026-12-18T15:04:08Z",
   "monitor": {
     "cadence": "3x daily",
     "schedule_utc": [
@@ -25,7 +25,7 @@
           21
         ]
       ],
-      "recovered_source_events": 45,
+      "recovered_source_events": 47,
       "errors": []
     },
     "wildfire_identity_policy": "distinct wildfire source IDs are published individually; proximity does not merge or cluster fires",
@@ -44,7 +44,7 @@
       "no_polygon_behavior": "do not display a footprint panel or polygon-derived exposure metric"
     },
     "asset_exposure": {
-      "calculated_at": "2026-12-17T15:16:51Z",
+      "calculated_at": "2026-12-18T15:09:32Z",
       "drought": "mapped area; MODIS 2024 land/forest area and FAO CROPGRIDS 2020 crop physical area when prepared",
       "wildfire": "MODIS 2024 forest area within mapped wildfire footprint when prepared",
       "flood_population": "GHSL 2025 population inside the QC-passed GDACS reported flood event-area polygon; labelled potentially affected population, not confirmed impact",
@@ -78,50 +78,16 @@
     },
     "incremental_event_refresh": {
       "version": "INCREMENTAL_EVENT_REFRESH_V1",
-      "changed_canonical_event_count": 42,
+      "changed_canonical_event_count": 8,
       "changed_canonical_event_ids": [
-        "gdacs-FL-1104216",
-        "gdacs-FL-1104253",
-        "gdacs-FL-1104311",
-        "gdacs-FL-1104313",
-        "gdacs-FL-1104323",
-        "gdacs-WF-1034261",
-        "gdacs-WF-1034305",
-        "gdacs-WF-1034318",
-        "gdacs-WF-1034324",
-        "gdacs-WF-1034326",
-        "gdacs-WF-1034340",
-        "gdacs-WF-1034342",
-        "gdacs-WF-1034356",
-        "gdacs-WF-1034371",
-        "gdacs-WF-1034382",
-        "gdacs-WF-1034399",
-        "gdacs-WF-1034410",
-        "gdacs-WF-1034424",
-        "gdacs-WF-1034430",
-        "gdacs-WF-1034433",
-        "gdacs-WF-1034436",
-        "gdacs-WF-1034437",
-        "gdacs-WF-1034441",
-        "gdacs-WF-1034447",
-        "gdacs-WF-1034451",
-        "gdacs-WF-1034457",
-        "gdacs-WF-1034458",
-        "gdacs-WF-1034459",
-        "gdacs-WF-1034460",
-        "gdacs-WF-1034466",
-        "gdacs-WF-1034468",
-        "gdacs-WF-1034478",
-        "gdacs-WF-1034479",
-        "gdacs-WF-1034480",
-        "gdacs-WF-1034484",
-        "gdacs-WF-1034490",
-        "gdacs-WF-1034505",
-        "gdacs-WF-1034517",
-        "gdacs-WF-1034528",
-        "gdacs-WF-1034532",
-        "gdacs-WF-1034547",
-        "gdacs-WF-1034559"
+        "gdacs-WF-1034306",
+        "gdacs-WF-1034307",
+        "gdacs-WF-1034426",
+        "gdacs-WF-1034471",
+        "gdacs-WF-1034495",
+        "gdacs-WF-1034496",
+        "gdacs-WF-1034511",
+        "gdacs-WF-1034581"
       ],
       "strategy": "reuse unchanged published products; run existing expensive event enrichers only on changed canonical events; rebuild global display afterward"
     }
@@ -133,9 +99,9 @@
       "error": null
     },
     "gdacs": {
-      "status": "ok",
-      "relevant_count": 65,
-      "error": null
+      "status": "stale_carry_forward",
+      "relevant_count": 90,
+      "error": "TimeoutError: The read operation timed out"
     },
     "cems": {
       "status": "ok",
@@ -144,10 +110,10 @@
     }
   },
   "diagnostics": {
-    "wildfire_raw": 100,
-    "wildfire_with_area": 100,
-    "wildfire_major": 37,
-    "wildfire_below_threshold": 63,
+    "wildfire_raw": 0,
+    "wildfire_with_area": 0,
+    "wildfire_major": 0,
+    "wildfire_below_threshold": 0,
     "wildfire_area_unknown": 0
   },
   "source_events": [
@@ -161,7 +127,7 @@
       "lat": -10.5,
       "lon": -165.7,
       "status": "Open",
-      "updated": "Updated 21 h ago",
+      "updated": "Updated 2 days ago",
       "priority": "Standard",
       "climate_link": "Not assessed",
       "summary": "Storm event tracked by NASA EONET.",
@@ -183,7 +149,7 @@
       "lat": -21.4,
       "lon": 68.0,
       "status": "Open",
-      "updated": "Updated 1 day ago",
+      "updated": "Updated 2 days ago",
       "priority": "Standard",
       "climate_link": "Not assessed",
       "summary": "Storm event tracked by NASA EONET.",
@@ -1691,29 +1657,6 @@
       "burned_area_ha": 11343.0
     },
     {
-      "id": "cems-EMSR939",
-      "source_id": "EMSR939",
-      "origin": "cems",
-      "title": "Flood in Manabi, Ecuador",
-      "type": "Flood",
-      "region": "Ecuador",
-      "lat": -0.585691,
-      "lon": -80.408174,
-      "status": "Active",
-      "updated": "Updated 4 days ago",
-      "priority": "Review",
-      "climate_link": "Not assessed",
-      "summary": "Copernicus EMS Rapid Mapping activation EMSR939. Linked GDACS ID: FL1104167.",
-      "source": "Copernicus CEMS",
-      "source_url": "https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR939",
-      "event_date": "2026-12-13T20:27:01.746340",
-      "source_updated_at": "2026-12-13T20:27:01.746340",
-      "event_start": "2026-12-04T22:00:00",
-      "event_end": null,
-      "last_detection": "2026-12-13T20:27:01.746340",
-      "gdacs_id": "FL1104167"
-    },
-    {
       "id": "gdacs-WF-1034442",
       "source_id": "1034442",
       "origin": "gdacs",
@@ -2287,9 +2230,1264 @@
       "event_end": "2026-12-11T00:00:00",
       "last_detection": "2026-12-11T00:00:00",
       "burned_area_ha": 34652.0
+    },
+    {
+      "id": "cems-EMSR939",
+      "source_id": "EMSR939",
+      "origin": "cems",
+      "title": "Flood in Manabi, Ecuador",
+      "type": "Flood",
+      "region": "Ecuador",
+      "lat": -0.585691,
+      "lon": -80.408174,
+      "status": "Active",
+      "updated": "Updated 5 days ago",
+      "priority": "Review",
+      "climate_link": "Not assessed",
+      "summary": "Copernicus EMS Rapid Mapping activation EMSR939. Linked GDACS ID: FL1104167.",
+      "source": "Copernicus CEMS",
+      "source_url": "https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR939",
+      "event_date": "2026-12-13T20:27:01.746340",
+      "source_updated_at": "2026-12-13T20:27:01.746340",
+      "event_start": "2026-12-04T22:00:00",
+      "event_end": null,
+      "last_detection": "2026-12-13T20:27:01.746340",
+      "gdacs_id": "FL1104167"
+    },
+    {
+      "id": "gdacs-WF-1034471",
+      "source_id": "1034471",
+      "origin": "gdacs",
+      "title": "Forest fires in Central African Republic, Sudan",
+      "type": "Wildfire",
+      "region": "Central African Republic, Sudan",
+      "lat": 8.5986,
+      "lon": 23.803,
+      "status": "Recent",
+      "updated": "Updated 3 h ago",
+      "priority": "Standard",
+      "climate_link": "Not assessed",
+      "summary": "Burned area: 19,686 ha. Green impact for forestfire in 19686 ha Alert level: Green.",
+      "source": "GDACS · Green",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1034471&eventtype=WF",
+      "event_date": "2026-12-18T12:21:02",
+      "source_updated_at": "2026-12-18T12:21:02",
+      "event_start": "2026-12-07T00:00:00",
+      "event_end": "2026-12-18T00:00:00",
+      "last_detection": "2026-12-18T00:00:00",
+      "burned_area_ha": 19686.0
+    },
+    {
+      "id": "gdacs-WF-1034495",
+      "source_id": "1034495",
+      "origin": "gdacs",
+      "title": "Forest fires in South Sudan, Central African Republic",
+      "type": "Wildfire",
+      "region": "South Sudan, Central African Republic",
+      "lat": 7.1519,
+      "lon": 26.2247,
+      "status": "Recent",
+      "updated": "Updated 3 h ago",
+      "priority": "Standard",
+      "climate_link": "Not assessed",
+      "summary": "Burned area: 16,510 ha. Green impact for forestfire in 16510 ha Alert level: Green.",
+      "source": "GDACS · Green",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1034495&eventtype=WF",
+      "event_date": "2026-12-18T12:17:04",
+      "source_updated_at": "2026-12-18T12:17:04",
+      "event_start": "2026-12-09T00:00:00",
+      "event_end": "2026-12-18T00:00:00",
+      "last_detection": "2026-12-18T00:00:00",
+      "burned_area_ha": 16510.0
+    },
+    {
+      "id": "gdacs-WF-1034511",
+      "source_id": "1034511",
+      "origin": "gdacs",
+      "title": "Forest fires in South Sudan, Central African Republic",
+      "type": "Wildfire",
+      "region": "South Sudan, Central African Republic",
+      "lat": 7.2102,
+      "lon": 25.3363,
+      "status": "Recent",
+      "updated": "Updated 3 h ago",
+      "priority": "Standard",
+      "climate_link": "Not assessed",
+      "summary": "Burned area: 20,862 ha. Green impact for forestfire in 20862 ha Alert level: Green.",
+      "source": "GDACS · Green",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1034511&eventtype=WF",
+      "event_date": "2026-12-18T12:13:16",
+      "source_updated_at": "2026-12-18T12:13:16",
+      "event_start": "2026-12-10T00:00:00",
+      "event_end": "2026-12-18T00:00:00",
+      "last_detection": "2026-12-18T00:00:00",
+      "burned_area_ha": 20862.0
+    },
+    {
+      "id": "gdacs-WF-1034581",
+      "source_id": "1034581",
+      "origin": "gdacs",
+      "title": "Forest fires in South Sudan",
+      "type": "Wildfire",
+      "region": "South Sudan",
+      "lat": 5.6688,
+      "lon": 28.9683,
+      "status": "Recent",
+      "updated": "Updated 3 h ago",
+      "priority": "Standard",
+      "climate_link": "Not assessed",
+      "summary": "Burned area: 13,216 ha. Green impact for forestfire in 13216 ha Alert level: Green.",
+      "source": "GDACS · Green",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1034581&eventtype=WF",
+      "event_date": "2026-12-18T12:12:27",
+      "source_updated_at": "2026-12-18T12:12:27",
+      "event_start": "2026-12-10T00:00:00",
+      "event_end": "2026-12-18T00:00:00",
+      "last_detection": "2026-12-18T00:00:00",
+      "burned_area_ha": 13216.0
+    },
+    {
+      "id": "gdacs-WF-1034496",
+      "source_id": "1034496",
+      "origin": "gdacs",
+      "title": "Forest fires in South Sudan",
+      "type": "Wildfire",
+      "region": "South Sudan",
+      "lat": 5.3516,
+      "lon": 29.975,
+      "status": "Recent",
+      "updated": "Updated 3 h ago",
+      "priority": "Standard",
+      "climate_link": "Not assessed",
+      "summary": "Burned area: 10,188 ha. Green impact for forestfire in 10188 ha Alert level: Green.",
+      "source": "GDACS · Green",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1034496&eventtype=WF",
+      "event_date": "2026-12-18T12:17:52",
+      "source_updated_at": "2026-12-18T12:17:52",
+      "event_start": "2026-12-09T00:00:00",
+      "event_end": "2026-12-17T00:00:00",
+      "last_detection": "2026-12-17T00:00:00",
+      "burned_area_ha": 10188.0
+    },
+    {
+      "id": "gdacs-WF-1034426",
+      "source_id": "1034426",
+      "origin": "gdacs",
+      "title": "Forest fires in Central African Republic",
+      "type": "Wildfire",
+      "region": "Central African Republic",
+      "lat": 8.8533,
+      "lon": 21.2364,
+      "status": "Recent",
+      "updated": "Updated 2 h ago",
+      "priority": "Standard",
+      "climate_link": "Not assessed",
+      "summary": "Burned area: 12,077 ha. Green impact for forestfire in 12077 ha Alert level: Green.",
+      "source": "GDACS · Green",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1034426&eventtype=WF",
+      "event_date": "2026-12-18T12:39:07",
+      "source_updated_at": "2026-12-18T12:39:07",
+      "event_start": "2026-12-04T00:00:00",
+      "event_end": "2026-12-17T00:00:00",
+      "last_detection": "2026-12-17T00:00:00",
+      "burned_area_ha": 12077.0
+    },
+    {
+      "id": "gdacs-WF-1034306",
+      "source_id": "1034306",
+      "origin": "gdacs",
+      "title": "Forest fires in South Sudan",
+      "type": "Wildfire",
+      "region": "South Sudan",
+      "lat": 7.6011,
+      "lon": 25.9797,
+      "status": "Recent",
+      "updated": "Updated 2 h ago",
+      "priority": "Standard",
+      "climate_link": "Not assessed",
+      "summary": "Burned area: 17,450 ha. Green impact for forestfire in 17450 ha Alert level: Green.",
+      "source": "GDACS · Green",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1034306&eventtype=WF",
+      "event_date": "2026-12-18T12:48:29",
+      "source_updated_at": "2026-12-18T12:48:29",
+      "event_start": "2026-12-03T00:00:00",
+      "event_end": "2026-12-13T00:00:00",
+      "last_detection": "2026-12-13T00:00:00",
+      "burned_area_ha": 17450.0
+    },
+    {
+      "id": "gdacs-WF-1034307",
+      "source_id": "1034307",
+      "origin": "gdacs",
+      "title": "Forest fires in Australia",
+      "type": "Wildfire",
+      "region": "Australia",
+      "lat": -14.507,
+      "lon": 127.7208,
+      "status": "Recent",
+      "updated": "Updated 2 h ago",
+      "priority": "Standard",
+      "climate_link": "Not assessed",
+      "summary": "Burned area: 16,355 ha. Green impact for forestfire in 16355 ha Alert level: Green.",
+      "source": "GDACS · Green",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1034307&eventtype=WF",
+      "event_date": "2026-12-18T12:44:10",
+      "source_updated_at": "2026-12-18T12:44:10",
+      "event_start": "2026-12-03T00:00:00",
+      "event_end": "2026-12-13T00:00:00",
+      "last_detection": "2026-12-13T00:00:00",
+      "burned_area_ha": 16355.0
     }
   ],
   "canonical_events": [
+    {
+      "id": "gdacs-WF-1034306",
+      "source_id": "1034306",
+      "origin": "gdacs",
+      "title": "Forest fires in South Sudan",
+      "type": "Wildfire",
+      "region": "South Sudan",
+      "lat": 7.6011,
+      "lon": 25.9797,
+      "status": "Recent",
+      "updated": "Updated 2 h ago",
+      "priority": "Standard",
+      "climate_link": "Not assessed",
+      "summary": "Burned area: 17,450 ha. Green impact for forestfire in 17,450 ha Alert level: Green.",
+      "source": "GDACS · Green",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1034306&eventtype=WF",
+      "event_date": "2026-12-13",
+      "source_updated_at": "2026-12-18T12:48:29",
+      "event_start": "2026-12-03T00:00:00",
+      "event_end": "2026-12-13T00:00:00",
+      "last_detection": "2026-12-13T00:00:00",
+      "burned_area_ha": 17450.0,
+      "source_urls": [
+        "https://www.gdacs.org/report.aspx?eventid=1034306&eventtype=WF"
+      ],
+      "source_members": [
+        {
+          "origin": "gdacs",
+          "source_id": "1034306"
+        }
+      ],
+      "alert_level": "Green",
+      "exposure": {
+        "hazard": "wildfire",
+        "population_direct": 0,
+        "population_within_1km": 0,
+        "population_within_2km": 0,
+        "population_within_5km": 0,
+        "population_within_10km": 0,
+        "source_model": "GDACS/GWIS wildfire exposure",
+        "source_model_run": null,
+        "source_model_status": null,
+        "gdacs_event_id": "1034306",
+        "gdacs_episode_id": 9,
+        "quality": "source_modelled_exposure",
+        "metric_provenance": {
+          "population_direct": {
+            "source": "GDACS/GWIS",
+            "source_field": "POPAFFECTED",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_1km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP1.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_2km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP2.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_5km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP5.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_10km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP10.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "burned_area_ha": {
+            "source": "GDACS/GWIS",
+            "source_field": "severitytext",
+            "method": "source_reported_current_episode",
+            "derived_by_climate_pulse": false,
+            "gdacs_episode_id": 9
+          }
+        },
+        "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
+        "burned_area_ha": 17450.0
+      },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "source_metrics": {
+        "wildfire_current_episode_id": 9,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 17450.0,
+        "wildfire_start_date": "2026-12-03",
+        "wildfire_last_detection": "2026-12-13",
+        "wildfire_duration_days": 10
+      },
+      "footprint_qc": {
+        "status": "pass",
+        "reason": "episode_aligned_gdacs_gwis_burned_area_perimeter",
+        "semantic_role": "burned_area_perimeter",
+        "exposure_grade_eligible": true,
+        "source_authority_verified": true,
+        "episode_aligned": true,
+        "footprint_episode_id": 9,
+        "source_burned_area_episode_id": 9,
+        "source_burned_area_ha": 17450.0,
+        "mapped_polygon_area_ha": 17554.92,
+        "mapped_to_source_area_ratio": 1.006,
+        "relative_area_difference_pct": 0.6,
+        "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
+      },
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034306.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
+      },
+      "climate_context": {
+        "status": "ready",
+        "path": "data/climate/event_timeseries/gdacs-WF-1034306.json",
+        "variables": [
+          "tmp",
+          "pre",
+          "vpd"
+        ],
+        "grid_lat": 7.75,
+        "grid_lon": 25.75,
+        "grid_distance_km": 30.2,
+        "recent_status": "ready"
+      }
+    },
+    {
+      "id": "gdacs-WF-1034307",
+      "source_id": "1034307",
+      "origin": "gdacs",
+      "title": "Forest fires in Australia",
+      "type": "Wildfire",
+      "region": "Australia",
+      "lat": -14.507,
+      "lon": 127.7208,
+      "status": "Recent",
+      "updated": "Updated 2 h ago",
+      "priority": "Standard",
+      "climate_link": "Not assessed",
+      "summary": "Burned area: 16,355 ha. Green impact for forestfire in 16,355 ha Alert level: Green.",
+      "source": "GDACS · Green",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1034307&eventtype=WF",
+      "event_date": "2026-12-13",
+      "source_updated_at": "2026-12-18T12:44:10",
+      "event_start": "2026-12-03T00:00:00",
+      "event_end": "2026-12-13T00:00:00",
+      "last_detection": "2026-12-13T00:00:00",
+      "burned_area_ha": 16355.0,
+      "source_urls": [
+        "https://www.gdacs.org/report.aspx?eventid=1034307&eventtype=WF"
+      ],
+      "source_members": [
+        {
+          "origin": "gdacs",
+          "source_id": "1034307"
+        }
+      ],
+      "alert_level": "Green",
+      "exposure": {
+        "hazard": "wildfire",
+        "population_direct": 0,
+        "population_within_1km": 0,
+        "population_within_2km": 0,
+        "population_within_5km": 1,
+        "population_within_10km": 9,
+        "source_model": "GDACS/GWIS wildfire exposure",
+        "source_model_run": null,
+        "source_model_status": null,
+        "gdacs_event_id": "1034307",
+        "gdacs_episode_id": 5,
+        "quality": "source_modelled_exposure",
+        "metric_provenance": {
+          "population_direct": {
+            "source": "GDACS/GWIS",
+            "source_field": "POPAFFECTED",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_1km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP1.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_2km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP2.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_5km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP5.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_10km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP10.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "burned_area_ha": {
+            "source": "GDACS/GWIS",
+            "source_field": "severitytext",
+            "method": "source_reported_current_episode",
+            "derived_by_climate_pulse": false,
+            "gdacs_episode_id": 5
+          }
+        },
+        "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
+        "burned_area_ha": 16355.0
+      },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "source_metrics": {
+        "wildfire_current_episode_id": 5,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 16355.0,
+        "wildfire_start_date": "2026-12-03",
+        "wildfire_last_detection": "2026-12-13",
+        "wildfire_duration_days": 10
+      },
+      "footprint_qc": {
+        "status": "pass",
+        "reason": "episode_aligned_gdacs_gwis_burned_area_perimeter",
+        "semantic_role": "burned_area_perimeter",
+        "exposure_grade_eligible": true,
+        "source_authority_verified": true,
+        "episode_aligned": true,
+        "footprint_episode_id": 5,
+        "source_burned_area_episode_id": 5,
+        "source_burned_area_ha": 16355.0,
+        "mapped_polygon_area_ha": 16437.86,
+        "mapped_to_source_area_ratio": 1.0051,
+        "relative_area_difference_pct": 0.51,
+        "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
+      },
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034307.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
+      },
+      "climate_context": {
+        "status": "ready",
+        "path": "data/climate/event_timeseries/gdacs-WF-1034307.json",
+        "variables": [
+          "tmp",
+          "pre",
+          "vpd"
+        ],
+        "grid_lat": -14.75,
+        "grid_lon": 127.75,
+        "grid_distance_km": 27.2,
+        "recent_status": "ready"
+      }
+    },
+    {
+      "id": "gdacs-WF-1034426",
+      "source_id": "1034426",
+      "origin": "gdacs",
+      "title": "Forest fires in Central African Republic",
+      "type": "Wildfire",
+      "region": "Central African Republic",
+      "lat": 8.8533,
+      "lon": 21.2364,
+      "status": "Recent",
+      "updated": "Updated 2 h ago",
+      "priority": "Standard",
+      "climate_link": "Not assessed",
+      "summary": "Burned area: 12,077 ha. Green impact for forestfire in 12,077 ha Alert level: Green.",
+      "source": "GDACS · Green",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1034426&eventtype=WF",
+      "event_date": "2026-12-17",
+      "source_updated_at": "2026-12-18T12:39:07",
+      "event_start": "2026-12-04T00:00:00",
+      "event_end": "2026-12-17T00:00:00",
+      "last_detection": "2026-12-17T00:00:00",
+      "burned_area_ha": 12077.0,
+      "source_urls": [
+        "https://www.gdacs.org/report.aspx?eventid=1034426&eventtype=WF"
+      ],
+      "source_members": [
+        {
+          "origin": "gdacs",
+          "source_id": "1034426"
+        }
+      ],
+      "alert_level": "Green",
+      "exposure": {
+        "hazard": "wildfire",
+        "population_direct": 0,
+        "population_within_1km": 0,
+        "population_within_2km": 0,
+        "population_within_5km": 0,
+        "population_within_10km": 1,
+        "source_model": "GDACS/GWIS wildfire exposure",
+        "source_model_run": null,
+        "source_model_status": null,
+        "gdacs_event_id": "1034426",
+        "gdacs_episode_id": 9,
+        "quality": "source_modelled_exposure",
+        "metric_provenance": {
+          "population_direct": {
+            "source": "GDACS/GWIS",
+            "source_field": "POPAFFECTED",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_1km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP1.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_2km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP2.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_5km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP5.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_10km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP10.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "burned_area_ha": {
+            "source": "GDACS/GWIS",
+            "source_field": "severitytext",
+            "method": "source_reported_current_episode",
+            "derived_by_climate_pulse": false,
+            "gdacs_episode_id": 9
+          }
+        },
+        "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
+        "burned_area_ha": 12077.0
+      },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "source_metrics": {
+        "wildfire_current_episode_id": 9,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 12077.0,
+        "wildfire_start_date": "2026-12-04",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 13
+      },
+      "footprint_qc": {
+        "status": "pass",
+        "reason": "episode_aligned_gdacs_gwis_burned_area_perimeter",
+        "semantic_role": "burned_area_perimeter",
+        "exposure_grade_eligible": true,
+        "source_authority_verified": true,
+        "episode_aligned": true,
+        "footprint_episode_id": 9,
+        "source_burned_area_episode_id": 9,
+        "source_burned_area_ha": 12077.0,
+        "mapped_polygon_area_ha": 12128.1,
+        "mapped_to_source_area_ratio": 1.0042,
+        "relative_area_difference_pct": 0.42,
+        "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
+      },
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034426.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
+      },
+      "climate_context": {
+        "status": "ready",
+        "path": "data/climate/event_timeseries/gdacs-WF-1034426.json",
+        "variables": [
+          "tmp",
+          "pre",
+          "vpd"
+        ],
+        "grid_lat": 8.75,
+        "grid_lon": 21.25,
+        "grid_distance_km": 11.6,
+        "recent_status": "ready"
+      }
+    },
+    {
+      "id": "gdacs-WF-1034471",
+      "source_id": "1034471",
+      "origin": "gdacs",
+      "title": "Forest fires in Central African Republic, Sudan",
+      "type": "Wildfire",
+      "region": "Central African Republic, Sudan",
+      "lat": 8.5986,
+      "lon": 23.803,
+      "status": "Recent",
+      "updated": "Updated 3 h ago",
+      "priority": "Standard",
+      "climate_link": "Not assessed",
+      "summary": "Burned area: 19,686 ha. Green impact for forestfire in 19,686 ha Alert level: Green.",
+      "source": "GDACS · Green",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1034471&eventtype=WF",
+      "event_date": "2026-12-18",
+      "source_updated_at": "2026-12-18T12:21:02",
+      "event_start": "2026-12-07T00:00:00",
+      "event_end": "2026-12-18T00:00:00",
+      "last_detection": "2026-12-18T00:00:00",
+      "burned_area_ha": 19686.0,
+      "source_urls": [
+        "https://www.gdacs.org/report.aspx?eventid=1034471&eventtype=WF"
+      ],
+      "source_members": [
+        {
+          "origin": "gdacs",
+          "source_id": "1034471"
+        }
+      ],
+      "alert_level": "Green",
+      "exposure": {
+        "hazard": "wildfire",
+        "population_direct": 0,
+        "population_within_1km": 0,
+        "population_within_2km": 0,
+        "population_within_5km": 0,
+        "population_within_10km": 0,
+        "source_model": "GDACS/GWIS wildfire exposure",
+        "source_model_run": null,
+        "source_model_status": null,
+        "gdacs_event_id": "1034471",
+        "gdacs_episode_id": 10,
+        "quality": "source_modelled_exposure",
+        "metric_provenance": {
+          "population_direct": {
+            "source": "GDACS/GWIS",
+            "source_field": "POPAFFECTED",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_1km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP1.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_2km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP2.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_5km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP5.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_10km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP10.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "burned_area_ha": {
+            "source": "GDACS/GWIS",
+            "source_field": "severitytext",
+            "method": "source_reported_current_episode",
+            "derived_by_climate_pulse": false,
+            "gdacs_episode_id": 10
+          }
+        },
+        "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
+        "burned_area_ha": 19686.0
+      },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "source_metrics": {
+        "wildfire_current_episode_id": 10,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 19686.0,
+        "wildfire_start_date": "2026-12-07",
+        "wildfire_last_detection": "2026-12-18",
+        "wildfire_duration_days": 11
+      },
+      "footprint_qc": {
+        "status": "pass",
+        "reason": "episode_aligned_gdacs_gwis_burned_area_perimeter",
+        "semantic_role": "burned_area_perimeter",
+        "exposure_grade_eligible": true,
+        "source_authority_verified": true,
+        "episode_aligned": true,
+        "footprint_episode_id": 10,
+        "source_burned_area_episode_id": 10,
+        "source_burned_area_ha": 19686.0,
+        "mapped_polygon_area_ha": 19824.61,
+        "mapped_to_source_area_ratio": 1.007,
+        "relative_area_difference_pct": 0.7,
+        "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
+      },
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034471.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
+      },
+      "climate_context": {
+        "status": "ready",
+        "path": "data/climate/event_timeseries/gdacs-WF-1034471.json",
+        "variables": [
+          "tmp",
+          "pre",
+          "vpd"
+        ],
+        "grid_lat": 8.75,
+        "grid_lon": 23.75,
+        "grid_distance_km": 17.8,
+        "recent_status": "ready"
+      }
+    },
+    {
+      "id": "gdacs-WF-1034496",
+      "source_id": "1034496",
+      "origin": "gdacs",
+      "title": "Forest fires in South Sudan",
+      "type": "Wildfire",
+      "region": "South Sudan",
+      "lat": 5.3516,
+      "lon": 29.975,
+      "status": "Recent",
+      "updated": "Updated 3 h ago",
+      "priority": "Standard",
+      "climate_link": "Not assessed",
+      "summary": "Burned area: 10,188 ha. Green impact for forestfire in 10,188 ha Alert level: Green.",
+      "source": "GDACS · Green",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1034496&eventtype=WF",
+      "event_date": "2026-12-17",
+      "source_updated_at": "2026-12-18T12:17:52",
+      "event_start": "2026-12-09T00:00:00",
+      "event_end": "2026-12-17T00:00:00",
+      "last_detection": "2026-12-17T00:00:00",
+      "burned_area_ha": 10188.0,
+      "source_urls": [
+        "https://www.gdacs.org/report.aspx?eventid=1034496&eventtype=WF"
+      ],
+      "source_members": [
+        {
+          "origin": "gdacs",
+          "source_id": "1034496"
+        }
+      ],
+      "alert_level": "Green",
+      "exposure": {
+        "hazard": "wildfire",
+        "population_direct": 2,
+        "population_within_1km": 4,
+        "population_within_2km": 4,
+        "population_within_5km": 25,
+        "population_within_10km": 66,
+        "source_model": "GDACS/GWIS wildfire exposure",
+        "source_model_run": null,
+        "source_model_status": null,
+        "gdacs_event_id": "1034496",
+        "gdacs_episode_id": 5,
+        "quality": "source_modelled_exposure",
+        "metric_provenance": {
+          "population_direct": {
+            "source": "GDACS/GWIS",
+            "source_field": "POPAFFECTED",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_1km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP1.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_2km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP2.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_5km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP5.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_10km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP10.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "burned_area_ha": {
+            "source": "GDACS/GWIS",
+            "source_field": "severitytext",
+            "method": "source_reported_current_episode",
+            "derived_by_climate_pulse": false,
+            "gdacs_episode_id": 5
+          }
+        },
+        "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
+        "burned_area_ha": 10188.0
+      },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "source_metrics": {
+        "wildfire_current_episode_id": 5,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 10188.0,
+        "wildfire_start_date": "2026-12-09",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 8
+      },
+      "footprint_qc": {
+        "status": "pass",
+        "reason": "episode_aligned_gdacs_gwis_burned_area_perimeter",
+        "semantic_role": "burned_area_perimeter",
+        "exposure_grade_eligible": true,
+        "source_authority_verified": true,
+        "episode_aligned": true,
+        "footprint_episode_id": 5,
+        "source_burned_area_episode_id": 5,
+        "source_burned_area_ha": 10188.0,
+        "mapped_polygon_area_ha": 10218.63,
+        "mapped_to_source_area_ratio": 1.003,
+        "relative_area_difference_pct": 0.3,
+        "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
+      },
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034496.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
+      },
+      "climate_context": {
+        "status": "ready",
+        "path": "data/climate/event_timeseries/gdacs-WF-1034496.json",
+        "variables": [
+          "tmp",
+          "pre",
+          "vpd"
+        ],
+        "grid_lat": 5.25,
+        "grid_lon": 29.75,
+        "grid_distance_km": 27.4,
+        "recent_status": "ready"
+      }
+    },
+    {
+      "id": "gdacs-WF-1034495",
+      "source_id": "1034495",
+      "origin": "gdacs",
+      "title": "Forest fires in South Sudan, Central African Republic",
+      "type": "Wildfire",
+      "region": "South Sudan, Central African Republic",
+      "lat": 7.1519,
+      "lon": 26.2247,
+      "status": "Recent",
+      "updated": "Updated 3 h ago",
+      "priority": "Standard",
+      "climate_link": "Not assessed",
+      "summary": "Burned area: 16,510 ha. Green impact for forestfire in 16,510 ha Alert level: Green.",
+      "source": "GDACS · Green",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1034495&eventtype=WF",
+      "event_date": "2026-12-18",
+      "source_updated_at": "2026-12-18T12:17:04",
+      "event_start": "2026-12-09T00:00:00",
+      "event_end": "2026-12-18T00:00:00",
+      "last_detection": "2026-12-18T00:00:00",
+      "burned_area_ha": 16510.0,
+      "source_urls": [
+        "https://www.gdacs.org/report.aspx?eventid=1034495&eventtype=WF"
+      ],
+      "source_members": [
+        {
+          "origin": "gdacs",
+          "source_id": "1034495"
+        }
+      ],
+      "alert_level": "Green",
+      "exposure": {
+        "hazard": "wildfire",
+        "population_direct": 0,
+        "population_within_1km": 0,
+        "population_within_2km": 0,
+        "population_within_5km": 0,
+        "population_within_10km": 0,
+        "source_model": "GDACS/GWIS wildfire exposure",
+        "source_model_run": null,
+        "source_model_status": null,
+        "gdacs_event_id": "1034495",
+        "gdacs_episode_id": 8,
+        "quality": "source_modelled_exposure",
+        "metric_provenance": {
+          "population_direct": {
+            "source": "GDACS/GWIS",
+            "source_field": "POPAFFECTED",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_1km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP1.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_2km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP2.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_5km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP5.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_10km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP10.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "burned_area_ha": {
+            "source": "GDACS/GWIS",
+            "source_field": "severitytext",
+            "method": "source_reported_current_episode",
+            "derived_by_climate_pulse": false,
+            "gdacs_episode_id": 8
+          }
+        },
+        "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
+        "burned_area_ha": 16510.0
+      },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "source_metrics": {
+        "wildfire_current_episode_id": 8,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 16510.0,
+        "wildfire_start_date": "2026-12-09",
+        "wildfire_last_detection": "2026-12-18",
+        "wildfire_duration_days": 9
+      },
+      "footprint_qc": {
+        "status": "pass",
+        "reason": "episode_aligned_gdacs_gwis_burned_area_perimeter",
+        "semantic_role": "burned_area_perimeter",
+        "exposure_grade_eligible": true,
+        "source_authority_verified": true,
+        "episode_aligned": true,
+        "footprint_episode_id": 8,
+        "source_burned_area_episode_id": 8,
+        "source_burned_area_ha": 16510.0,
+        "mapped_polygon_area_ha": 16605.61,
+        "mapped_to_source_area_ratio": 1.0058,
+        "relative_area_difference_pct": 0.58,
+        "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
+      },
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034495.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
+      },
+      "climate_context": {
+        "status": "ready",
+        "path": "data/climate/event_timeseries/gdacs-WF-1034495.json",
+        "variables": [
+          "tmp",
+          "pre",
+          "vpd"
+        ],
+        "grid_lat": 7.25,
+        "grid_lon": 26.25,
+        "grid_distance_km": 11.3,
+        "recent_status": "ready"
+      }
+    },
+    {
+      "id": "gdacs-WF-1034511",
+      "source_id": "1034511",
+      "origin": "gdacs",
+      "title": "Forest fires in South Sudan, Central African Republic",
+      "type": "Wildfire",
+      "region": "South Sudan, Central African Republic",
+      "lat": 7.2102,
+      "lon": 25.3363,
+      "status": "Recent",
+      "updated": "Updated 3 h ago",
+      "priority": "Standard",
+      "climate_link": "Not assessed",
+      "summary": "Burned area: 20,862 ha. Green impact for forestfire in 20862 ha Alert level: Green.",
+      "source": "GDACS · Green",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1034511&eventtype=WF",
+      "event_date": "2026-12-18T12:13:16",
+      "source_updated_at": "2026-12-18T12:13:16",
+      "event_start": "2026-12-10T00:00:00",
+      "event_end": "2026-12-18T00:00:00",
+      "last_detection": "2026-12-18T00:00:00",
+      "burned_area_ha": 20862.0,
+      "source_urls": [
+        "https://www.gdacs.org/report.aspx?eventid=1034511&eventtype=WF"
+      ],
+      "source_members": [
+        {
+          "origin": "gdacs",
+          "source_id": "1034511"
+        }
+      ],
+      "alert_level": "Green",
+      "exposure": {
+        "hazard": "wildfire",
+        "population_direct": 0,
+        "population_within_1km": 0,
+        "population_within_2km": 0,
+        "population_within_5km": 5,
+        "population_within_10km": 115,
+        "source_model": "GDACS/GWIS wildfire exposure",
+        "source_model_run": null,
+        "source_model_status": null,
+        "gdacs_event_id": "1034511",
+        "gdacs_episode_id": 7,
+        "quality": "source_modelled_exposure",
+        "metric_provenance": {
+          "population_direct": {
+            "source": "GDACS/GWIS",
+            "source_field": "POPAFFECTED",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_1km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP1.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_2km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP2.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_5km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP5.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_10km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP10.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          }
+        },
+        "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation."
+      },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "footprint_qc": {
+        "status": "failed",
+        "reason": "burned_area_source_provenance_not_verified_gdacs_gwis;burned_area_and_footprint_episode_not_aligned",
+        "semantic_role": "wildfire_event_geometry_unverified",
+        "exposure_grade_eligible": false,
+        "source_authority_verified": false,
+        "episode_aligned": false,
+        "footprint_episode_id": 7,
+        "source_burned_area_episode_id": null,
+        "source_burned_area_ha": 20862.0,
+        "mapped_polygon_area_ha": 20996.71,
+        "mapped_to_source_area_ratio": 1.0065,
+        "relative_area_difference_pct": 0.65,
+        "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
+      },
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034511.json",
+        "source": "GDACS",
+        "method": "gdacs_wildfire_event_polygon_unverified",
+        "qc_status": "failed"
+      },
+      "climate_context": {
+        "status": "ready",
+        "path": "data/climate/event_timeseries/gdacs-WF-1034511.json",
+        "variables": [
+          "tmp",
+          "pre",
+          "vpd"
+        ],
+        "grid_lat": 7.25,
+        "grid_lon": 25.25,
+        "grid_distance_km": 10.5,
+        "recent_status": "ready"
+      }
+    },
+    {
+      "id": "gdacs-WF-1034581",
+      "source_id": "1034581",
+      "origin": "gdacs",
+      "title": "Forest fires in South Sudan",
+      "type": "Wildfire",
+      "region": "South Sudan",
+      "lat": 5.6688,
+      "lon": 28.9683,
+      "status": "Recent",
+      "updated": "Updated 3 h ago",
+      "priority": "Standard",
+      "climate_link": "Not assessed",
+      "summary": "Burned area: 13,216 ha. Green impact for forestfire in 13,216 ha Alert level: Green.",
+      "source": "GDACS · Green",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1034581&eventtype=WF",
+      "event_date": "2026-12-18",
+      "source_updated_at": "2026-12-18T12:12:27",
+      "event_start": "2026-12-10T00:00:00",
+      "event_end": "2026-12-18T00:00:00",
+      "last_detection": "2026-12-18T00:00:00",
+      "burned_area_ha": 13216.0,
+      "source_urls": [
+        "https://www.gdacs.org/report.aspx?eventid=1034581&eventtype=WF"
+      ],
+      "source_members": [
+        {
+          "origin": "gdacs",
+          "source_id": "1034581"
+        }
+      ],
+      "alert_level": "Green",
+      "exposure": {
+        "hazard": "wildfire",
+        "population_direct": 0,
+        "population_within_1km": 0,
+        "population_within_2km": 0,
+        "population_within_5km": 0,
+        "population_within_10km": 0,
+        "source_model": "GDACS/GWIS wildfire exposure",
+        "source_model_run": null,
+        "source_model_status": null,
+        "gdacs_event_id": "1034581",
+        "gdacs_episode_id": 3,
+        "quality": "source_modelled_exposure",
+        "metric_provenance": {
+          "population_direct": {
+            "source": "GDACS/GWIS",
+            "source_field": "POPAFFECTED",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_1km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP1.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_2km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP2.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_5km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP5.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "population_within_10km": {
+            "source": "GDACS/GWIS",
+            "source_field": "SUMPOP10.0",
+            "method": "source_modelled",
+            "derived_by_climate_pulse": false
+          },
+          "burned_area_ha": {
+            "source": "GDACS/GWIS",
+            "source_field": "severitytext",
+            "method": "source_reported_current_episode",
+            "derived_by_climate_pulse": false,
+            "gdacs_episode_id": 3
+          }
+        },
+        "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
+        "burned_area_ha": 13216.0
+      },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "source_metrics": {
+        "wildfire_current_episode_id": 3,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 13216.0,
+        "wildfire_start_date": "2026-12-10",
+        "wildfire_last_detection": "2026-12-18",
+        "wildfire_duration_days": 8
+      },
+      "footprint_qc": {
+        "status": "pass",
+        "reason": "episode_aligned_gdacs_gwis_burned_area_perimeter",
+        "semantic_role": "burned_area_perimeter",
+        "exposure_grade_eligible": true,
+        "source_authority_verified": true,
+        "episode_aligned": true,
+        "footprint_episode_id": 3,
+        "source_burned_area_episode_id": 3,
+        "source_burned_area_ha": 13216.0,
+        "mapped_polygon_area_ha": 13261.42,
+        "mapped_to_source_area_ratio": 1.0034,
+        "relative_area_difference_pct": 0.34,
+        "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
+      },
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034581.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
+      },
+      "climate_context": {
+        "status": "ready",
+        "path": "data/climate/event_timeseries/gdacs-WF-1034581.json",
+        "variables": [
+          "tmp",
+          "pre",
+          "vpd"
+        ],
+        "grid_lat": 5.75,
+        "grid_lon": 28.75,
+        "grid_distance_km": 25.8,
+        "recent_status": "ready"
+      }
+    },
     {
       "id": "gdacs-WF-1034253",
       "source_id": "1034253",
@@ -2454,7 +3652,6 @@
           "source_id": "1034399"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 70603,
@@ -2510,15 +3707,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 13448.0
       },
-      "display_eligible": true,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 12,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 13448.0,
-        "wildfire_start_date": "2026-12-02",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 15
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034399.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -2535,13 +3729,17 @@
         "relative_area_difference_pct": 1.38,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034399.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 12,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 13448.0,
+        "wildfire_start_date": "2026-12-02",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 15
       },
+      "display_eligible": true,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034399.json",
@@ -2720,7 +3918,6 @@
           "source_id": "1034478"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 14,
@@ -2776,15 +3973,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 34917.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 6,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 34917.0,
-        "wildfire_start_date": "2026-12-02",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 15
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034478.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -2801,13 +3995,17 @@
         "relative_area_difference_pct": 0.01,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034478.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 6,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 34917.0,
+        "wildfire_start_date": "2026-12-02",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 15
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034478.json",
@@ -2853,7 +4051,6 @@
           "source_id": "1034382"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -2909,15 +4106,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 32524.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 15,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 32524.0,
-        "wildfire_start_date": "2026-12-03",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 14
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034382.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -2934,13 +4128,17 @@
         "relative_area_difference_pct": 0.71,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034382.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 15,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 32524.0,
+        "wildfire_start_date": "2026-12-03",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 14
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034382.json",
@@ -3119,7 +4317,6 @@
           "source_id": "1034458"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -3175,15 +4372,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 16641.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 15,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 16641.0,
-        "wildfire_start_date": "2026-12-03",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 14
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034458.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -3200,13 +4394,17 @@
         "relative_area_difference_pct": 0.69,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034458.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 15,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 16641.0,
+        "wildfire_start_date": "2026-12-03",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 14
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034458.json",
@@ -3252,7 +4450,6 @@
           "source_id": "1034305"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 1,
@@ -3308,15 +4505,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 25669.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 28,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 25669.0,
-        "wildfire_start_date": "2026-12-03",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 14
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034305.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -3333,13 +4527,17 @@
         "relative_area_difference_pct": 0.8,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034305.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 28,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 25669.0,
+        "wildfire_start_date": "2026-12-03",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 14
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034305.json",
@@ -3385,7 +4583,6 @@
           "source_id": "1034326"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -3441,15 +4638,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 16549.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 23,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 16549.0,
-        "wildfire_start_date": "2026-12-03",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 14
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034326.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -3466,13 +4660,17 @@
         "relative_area_difference_pct": 1.19,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034326.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 23,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 16549.0,
+        "wildfire_start_date": "2026-12-03",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 14
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034326.json",
@@ -3651,7 +4849,6 @@
           "source_id": "1034342"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 9,
@@ -3707,15 +4904,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 10114.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 15,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 10114.0,
-        "wildfire_start_date": "2026-12-03",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 14
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034342.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -3732,13 +4926,17 @@
         "relative_area_difference_pct": 0.44,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034342.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 15,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 10114.0,
+        "wildfire_start_date": "2026-12-03",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 14
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034342.json",
@@ -3784,7 +4982,6 @@
           "source_id": "1034457"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -3840,15 +5037,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 10172.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 10,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 10172.0,
-        "wildfire_start_date": "2026-12-03",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 14
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034457.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -3865,13 +5059,17 @@
         "relative_area_difference_pct": 0.63,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034457.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 10,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 10172.0,
+        "wildfire_start_date": "2026-12-03",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 14
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034457.json",
@@ -3917,7 +5115,6 @@
           "source_id": "1034261"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -3973,15 +5170,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 20220.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 30,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 20220.0,
-        "wildfire_start_date": "2026-12-04",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 13
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034261.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -3998,13 +5192,17 @@
         "relative_area_difference_pct": 1.38,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034261.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 30,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 20220.0,
+        "wildfire_start_date": "2026-12-04",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 13
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034261.json",
@@ -4183,7 +5381,6 @@
           "source_id": "1034318"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -4239,15 +5436,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 12184.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 15,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 12184.0,
-        "wildfire_start_date": "2026-12-04",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 13
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034318.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -4264,13 +5458,17 @@
         "relative_area_difference_pct": 1.42,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034318.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 15,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 12184.0,
+        "wildfire_start_date": "2026-12-04",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 13
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034318.json",
@@ -4449,7 +5647,6 @@
           "source_id": "1034424"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -4505,15 +5702,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 11100.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 7,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 11100.0,
-        "wildfire_start_date": "2026-12-05",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 12
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034424.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -4530,13 +5724,17 @@
         "relative_area_difference_pct": 0.64,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034424.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 7,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 11100.0,
+        "wildfire_start_date": "2026-12-05",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 12
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034424.json",
@@ -4582,7 +5780,6 @@
           "source_id": "1034340"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -4638,15 +5835,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 11430.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 10,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 11430.0,
-        "wildfire_start_date": "2026-12-05",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 12
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034340.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -4663,13 +5857,17 @@
         "relative_area_difference_pct": 1.12,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034340.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 10,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 11430.0,
+        "wildfire_start_date": "2026-12-05",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 12
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034340.json",
@@ -4848,7 +6046,6 @@
           "source_id": "1034324"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 9,
@@ -4904,15 +6101,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 18445.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 17,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 18445.0,
-        "wildfire_start_date": "2026-12-05",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 12
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034324.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -4929,13 +6123,17 @@
         "relative_area_difference_pct": 0.62,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034324.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 17,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 18445.0,
+        "wildfire_start_date": "2026-12-05",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 12
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034324.json",
@@ -5114,7 +6312,6 @@
           "source_id": "1034371"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -5170,15 +6367,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 91066.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 18,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 91066.0,
-        "wildfire_start_date": "2026-12-05",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 12
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034371.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -5195,13 +6389,17 @@
         "relative_area_difference_pct": 0.73,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034371.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 18,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 91066.0,
+        "wildfire_start_date": "2026-12-05",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 12
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034371.json",
@@ -5247,7 +6445,6 @@
           "source_id": "1034517"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -5303,15 +6500,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 25919.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 6,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 25919.0,
-        "wildfire_start_date": "2026-12-06",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 11
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034517.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -5328,13 +6522,17 @@
         "relative_area_difference_pct": 0.64,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034517.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 6,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 25919.0,
+        "wildfire_start_date": "2026-12-06",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 11
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034517.json",
@@ -5380,7 +6578,6 @@
           "source_id": "1034430"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -5436,15 +6633,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 11468.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 11,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 11468.0,
-        "wildfire_start_date": "2026-12-07",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 10
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034430.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -5461,13 +6655,17 @@
         "relative_area_difference_pct": 0.69,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034430.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 11,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 11468.0,
+        "wildfire_start_date": "2026-12-07",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 10
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034430.json",
@@ -5779,7 +6977,6 @@
           "source_id": "1034451"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -5835,15 +7032,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 19434.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 9,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 19434.0,
-        "wildfire_start_date": "2026-12-07",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 10
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034451.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -5860,13 +7054,17 @@
         "relative_area_difference_pct": 0.97,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034451.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 9,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 19434.0,
+        "wildfire_start_date": "2026-12-07",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 10
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034451.json",
@@ -6045,7 +7243,6 @@
           "source_id": "1034356"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -6101,15 +7298,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 23690.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 15,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 23690.0,
-        "wildfire_start_date": "2026-12-07",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 10
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034356.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -6126,13 +7320,17 @@
         "relative_area_difference_pct": 0.64,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034356.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 15,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 23690.0,
+        "wildfire_start_date": "2026-12-07",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 10
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034356.json",
@@ -6178,7 +7376,6 @@
           "source_id": "1034484"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -6234,15 +7431,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 10302.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 8,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 10302.0,
-        "wildfire_start_date": "2026-12-08",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 9
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034484.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -6259,13 +7453,17 @@
         "relative_area_difference_pct": 0.55,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034484.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 8,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 10302.0,
+        "wildfire_start_date": "2026-12-08",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 9
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034484.json",
@@ -6311,36 +7509,6 @@
           "source_id": "1104253"
         }
       ],
-      "alert_level": "Green",
-      "footprint_qc": {
-        "semantic_role": "reported_event_area_context",
-        "exposure_grade_eligible": false,
-        "inundation_status": "not_established",
-        "scientific_interpretation": "Selected GDACS flood geometry is a reported event/affected-area context feature; it is not interpreted as observed or modelled inundation extent.",
-        "status": "pass",
-        "reason": "center_aligned_source_feature",
-        "candidate_polygon_features": 2,
-        "selected_feature_index": 1,
-        "discarded_polygon_features": 1,
-        "reported_center_inside": true,
-        "reported_center_distance_km": 0.0,
-        "selected_area_km2": 83335.58,
-        "selected_feature_metadata_context_like": false,
-        "selection_policy": "single GDACS polygon feature aligned to the reported event coordinate; unrelated polygon features are not unioned",
-        "selected_bbox": [
-          116.9905,
-          -3.9747,
-          119.8748,
-          -0.2274
-        ]
-      },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-FL-1104253.json",
-        "source": "GDACS",
-        "method": "GDACS reported flood event/affected-area polygon · center-aligned context feature",
-        "qc_status": "pass"
-      },
       "exposure": {
         "hazard": "flood",
         "gdacs_event_id": "1104253",
@@ -6375,6 +7543,36 @@
         ],
         "gdp_proxy_interpretation": "Economic activity exposure proxy only; not observed loss, asset damage, business interruption, or a gridded local-GDP estimate."
       },
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-FL-1104253.json",
+        "source": "GDACS",
+        "method": "GDACS reported flood event/affected-area polygon · center-aligned context feature",
+        "qc_status": "pass"
+      },
+      "footprint_qc": {
+        "semantic_role": "reported_event_area_context",
+        "exposure_grade_eligible": false,
+        "inundation_status": "not_established",
+        "scientific_interpretation": "Selected GDACS flood geometry is a reported event/affected-area context feature; it is not interpreted as observed or modelled inundation extent.",
+        "status": "pass",
+        "reason": "center_aligned_source_feature",
+        "candidate_polygon_features": 2,
+        "selected_feature_index": 1,
+        "discarded_polygon_features": 1,
+        "reported_center_inside": true,
+        "reported_center_distance_km": 0.0,
+        "selected_area_km2": 83335.58,
+        "selected_feature_metadata_context_like": false,
+        "selection_policy": "single GDACS polygon feature aligned to the reported event coordinate; unrelated polygon features are not unioned",
+        "selected_bbox": [
+          116.9905,
+          -3.9747,
+          119.8748,
+          -0.2274
+        ]
+      },
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-FL-1104253.json",
@@ -6685,36 +7883,6 @@
           "source_id": "1104216"
         }
       ],
-      "alert_level": "Green",
-      "footprint_qc": {
-        "semantic_role": "reported_event_area_context",
-        "exposure_grade_eligible": false,
-        "inundation_status": "not_established",
-        "scientific_interpretation": "Selected GDACS flood geometry is a reported event/affected-area context feature; it is not interpreted as observed or modelled inundation extent.",
-        "status": "pass",
-        "reason": "center_aligned_source_feature",
-        "candidate_polygon_features": 2,
-        "selected_feature_index": 1,
-        "discarded_polygon_features": 1,
-        "reported_center_inside": true,
-        "reported_center_distance_km": 0.0,
-        "selected_area_km2": 6794.35,
-        "selected_feature_metadata_context_like": false,
-        "selection_policy": "single GDACS polygon feature aligned to the reported event coordinate; unrelated polygon features are not unioned",
-        "selected_bbox": [
-          -51.4004,
-          -23.2258,
-          -45.289,
-          -21.853
-        ]
-      },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-FL-1104216.json",
-        "source": "GDACS",
-        "method": "GDACS reported flood event/affected-area polygon · center-aligned context feature",
-        "qc_status": "pass"
-      },
       "exposure": {
         "hazard": "flood",
         "gdacs_event_id": "1104216",
@@ -6749,6 +7917,36 @@
         ],
         "gdp_proxy_interpretation": "Economic activity exposure proxy only; not observed loss, asset damage, business interruption, or a gridded local-GDP estimate."
       },
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-FL-1104216.json",
+        "source": "GDACS",
+        "method": "GDACS reported flood event/affected-area polygon · center-aligned context feature",
+        "qc_status": "pass"
+      },
+      "footprint_qc": {
+        "semantic_role": "reported_event_area_context",
+        "exposure_grade_eligible": false,
+        "inundation_status": "not_established",
+        "scientific_interpretation": "Selected GDACS flood geometry is a reported event/affected-area context feature; it is not interpreted as observed or modelled inundation extent.",
+        "status": "pass",
+        "reason": "center_aligned_source_feature",
+        "candidate_polygon_features": 2,
+        "selected_feature_index": 1,
+        "discarded_polygon_features": 1,
+        "reported_center_inside": true,
+        "reported_center_distance_km": 0.0,
+        "selected_area_km2": 6794.35,
+        "selected_feature_metadata_context_like": false,
+        "selection_policy": "single GDACS polygon feature aligned to the reported event coordinate; unrelated polygon features are not unioned",
+        "selected_bbox": [
+          -51.4004,
+          -23.2258,
+          -45.289,
+          -21.853
+        ]
+      },
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-FL-1104216.json",
@@ -6926,7 +8124,6 @@
           "source_id": "1034441"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 59,
@@ -6982,15 +8179,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 21336.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 10,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 21336.0,
-        "wildfire_start_date": "2026-12-09",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 8
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034441.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -7007,13 +8201,17 @@
         "relative_area_difference_pct": 0.67,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034441.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 10,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 21336.0,
+        "wildfire_start_date": "2026-12-09",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 8
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034441.json",
@@ -7059,7 +8257,6 @@
           "source_id": "1034459"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -7115,15 +8312,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 13176.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 10,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 13176.0,
-        "wildfire_start_date": "2026-12-10",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 7
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034459.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -7140,13 +8334,17 @@
         "relative_area_difference_pct": 0.71,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034459.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 10,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 13176.0,
+        "wildfire_start_date": "2026-12-10",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 7
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034459.json",
@@ -7192,7 +8390,6 @@
           "source_id": "1034490"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -7248,15 +8445,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 10446.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 5,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 10446.0,
-        "wildfire_start_date": "2026-12-10",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 7
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034490.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -7273,13 +8467,17 @@
         "relative_area_difference_pct": 0.58,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034490.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 5,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 10446.0,
+        "wildfire_start_date": "2026-12-10",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 7
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034490.json",
@@ -7325,7 +8523,6 @@
           "source_id": "1034468"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -7381,15 +8578,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 10134.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 11,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 10134.0,
-        "wildfire_start_date": "2026-12-11",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 6
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034468.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -7406,13 +8600,17 @@
         "relative_area_difference_pct": 0.84,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034468.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 11,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 10134.0,
+        "wildfire_start_date": "2026-12-11",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 6
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034468.json",
@@ -7458,7 +8656,6 @@
           "source_id": "1034547"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -7514,15 +8711,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 18925.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 2,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 18925.0,
-        "wildfire_start_date": "2026-12-11",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 6
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034547.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -7539,13 +8733,17 @@
         "relative_area_difference_pct": 0.2,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034547.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 2,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 18925.0,
+        "wildfire_start_date": "2026-12-11",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 6
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034547.json",
@@ -7591,7 +8789,6 @@
           "source_id": "1034433"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 312,
@@ -7647,15 +8844,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 12921.0
       },
-      "display_eligible": true,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 10,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 12921.0,
-        "wildfire_start_date": "2026-12-11",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 6
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034433.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -7672,13 +8866,17 @@
         "relative_area_difference_pct": 0.37,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034433.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 10,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 12921.0,
+        "wildfire_start_date": "2026-12-11",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 6
       },
+      "display_eligible": true,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034433.json",
@@ -7724,7 +8922,6 @@
           "source_id": "1034436"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -7780,15 +8977,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 21983.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 17,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 21983.0,
-        "wildfire_start_date": "2026-12-11",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 6
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034436.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -7805,13 +8999,17 @@
         "relative_area_difference_pct": 1.03,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034436.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 17,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 21983.0,
+        "wildfire_start_date": "2026-12-11",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 6
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034436.json",
@@ -7857,7 +9055,6 @@
           "source_id": "1034410"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -7913,15 +9110,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 12646.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 18,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 12646.0,
-        "wildfire_start_date": "2026-12-11",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 6
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034410.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -7938,13 +9132,17 @@
         "relative_area_difference_pct": 0.94,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034410.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 18,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 12646.0,
+        "wildfire_start_date": "2026-12-11",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 6
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034410.json",
@@ -7990,7 +9188,6 @@
           "source_id": "1034447"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -8046,15 +9243,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 10226.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 8,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 10226.0,
-        "wildfire_start_date": "2026-12-11",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 6
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034447.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -8071,13 +9265,17 @@
         "relative_area_difference_pct": 1.35,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034447.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 8,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 10226.0,
+        "wildfire_start_date": "2026-12-11",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 6
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034447.json",
@@ -8123,7 +9321,6 @@
           "source_id": "1034480"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -8179,15 +9376,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 11087.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 7,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 11087.0,
-        "wildfire_start_date": "2026-12-12",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 5
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034480.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -8204,13 +9398,17 @@
         "relative_area_difference_pct": 1.02,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034480.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 7,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 11087.0,
+        "wildfire_start_date": "2026-12-12",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 5
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034480.json",
@@ -8256,7 +9454,6 @@
           "source_id": "1034460"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -8312,15 +9509,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 11785.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 8,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 11785.0,
-        "wildfire_start_date": "2026-12-12",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 5
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034460.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -8337,13 +9531,17 @@
         "relative_area_difference_pct": 0.78,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034460.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 8,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 11785.0,
+        "wildfire_start_date": "2026-12-12",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 5
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034460.json",
@@ -8389,7 +9587,6 @@
           "source_id": "1034466"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -8445,15 +9642,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 12119.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 11,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 12119.0,
-        "wildfire_start_date": "2026-12-12",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 5
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034466.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -8470,13 +9664,17 @@
         "relative_area_difference_pct": 0.99,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034466.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 11,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 12119.0,
+        "wildfire_start_date": "2026-12-12",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 5
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034466.json",
@@ -8522,7 +9720,6 @@
           "source_id": "1034479"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -8578,15 +9775,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 10838.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 5,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 10838.0,
-        "wildfire_start_date": "2026-12-12",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 5
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034479.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -8603,13 +9797,17 @@
         "relative_area_difference_pct": 0.84,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034479.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 5,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 10838.0,
+        "wildfire_start_date": "2026-12-12",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 5
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034479.json",
@@ -8655,7 +9853,6 @@
           "source_id": "1034437"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -8711,15 +9908,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 11343.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 14,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 11343.0,
-        "wildfire_start_date": "2026-12-12",
-        "wildfire_last_detection": "2026-12-16",
-        "wildfire_duration_days": 4
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034437.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -8736,13 +9930,17 @@
         "relative_area_difference_pct": 0.93,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034437.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 14,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 11343.0,
+        "wildfire_start_date": "2026-12-12",
+        "wildfire_last_detection": "2026-12-16",
+        "wildfire_duration_days": 4
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034437.json",
@@ -8788,7 +9986,6 @@
           "source_id": "1034532"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -8844,15 +10041,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 15612.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 3,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 15612.0,
-        "wildfire_start_date": "2026-12-15",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 2
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034532.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -8869,13 +10063,17 @@
         "relative_area_difference_pct": 0.47,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034532.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 3,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 15612.0,
+        "wildfire_start_date": "2026-12-15",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 2
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034532.json",
@@ -8921,7 +10119,6 @@
           "source_id": "1034559"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -8977,15 +10174,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 10789.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 2,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 10789.0,
-        "wildfire_start_date": "2026-12-16",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 1
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034559.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -9002,13 +10196,17 @@
         "relative_area_difference_pct": 0.62,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034559.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 2,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 10789.0,
+        "wildfire_start_date": "2026-12-16",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 1
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034559.json",
@@ -9054,36 +10252,6 @@
           "source_id": "1104311"
         }
       ],
-      "alert_level": "Green",
-      "footprint_qc": {
-        "semantic_role": "reported_event_area_context",
-        "exposure_grade_eligible": false,
-        "inundation_status": "not_established",
-        "scientific_interpretation": "Selected GDACS flood geometry is a reported event/affected-area context feature; it is not interpreted as observed or modelled inundation extent.",
-        "status": "pass",
-        "reason": "center_aligned_source_feature",
-        "candidate_polygon_features": 2,
-        "selected_feature_index": 1,
-        "discarded_polygon_features": 1,
-        "reported_center_inside": true,
-        "reported_center_distance_km": 0.0,
-        "selected_area_km2": 11822.89,
-        "selected_feature_metadata_context_like": false,
-        "selection_policy": "single GDACS polygon feature aligned to the reported event coordinate; unrelated polygon features are not unioned",
-        "selected_bbox": [
-          -58.6638,
-          -27.4442,
-          -57.1821,
-          -25.7671
-        ]
-      },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-FL-1104311.json",
-        "source": "GDACS",
-        "method": "GDACS reported flood event/affected-area polygon · center-aligned context feature",
-        "qc_status": "pass"
-      },
       "exposure": {
         "hazard": "flood",
         "gdacs_event_id": "1104311",
@@ -9125,6 +10293,36 @@
         ],
         "gdp_proxy_interpretation": "Economic activity exposure proxy only; not observed loss, asset damage, business interruption, or a gridded local-GDP estimate."
       },
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-FL-1104311.json",
+        "source": "GDACS",
+        "method": "GDACS reported flood event/affected-area polygon · center-aligned context feature",
+        "qc_status": "pass"
+      },
+      "footprint_qc": {
+        "semantic_role": "reported_event_area_context",
+        "exposure_grade_eligible": false,
+        "inundation_status": "not_established",
+        "scientific_interpretation": "Selected GDACS flood geometry is a reported event/affected-area context feature; it is not interpreted as observed or modelled inundation extent.",
+        "status": "pass",
+        "reason": "center_aligned_source_feature",
+        "candidate_polygon_features": 2,
+        "selected_feature_index": 1,
+        "discarded_polygon_features": 1,
+        "reported_center_inside": true,
+        "reported_center_distance_km": 0.0,
+        "selected_area_km2": 11822.89,
+        "selected_feature_metadata_context_like": false,
+        "selection_policy": "single GDACS polygon feature aligned to the reported event coordinate; unrelated polygon features are not unioned",
+        "selected_bbox": [
+          -58.6638,
+          -27.4442,
+          -57.1821,
+          -25.7671
+        ]
+      },
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-FL-1104311.json",
@@ -9169,36 +10367,6 @@
           "source_id": "1104323"
         }
       ],
-      "alert_level": "Green",
-      "footprint_qc": {
-        "semantic_role": "reported_event_area_context",
-        "exposure_grade_eligible": false,
-        "inundation_status": "not_established",
-        "scientific_interpretation": "Selected GDACS flood geometry is a reported event/affected-area context feature; it is not interpreted as observed or modelled inundation extent.",
-        "status": "pass",
-        "reason": "center_aligned_source_feature",
-        "candidate_polygon_features": 2,
-        "selected_feature_index": 1,
-        "discarded_polygon_features": 1,
-        "reported_center_inside": true,
-        "reported_center_distance_km": 0.0,
-        "selected_area_km2": 15965.06,
-        "selected_feature_metadata_context_like": false,
-        "selection_policy": "single GDACS polygon feature aligned to the reported event coordinate; unrelated polygon features are not unioned",
-        "selected_bbox": [
-          -57.043,
-          -27.6064,
-          -54.6488,
-          -26.0922
-        ]
-      },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-FL-1104323.json",
-        "source": "GDACS",
-        "method": "GDACS reported flood event/affected-area polygon · center-aligned context feature",
-        "qc_status": "pass"
-      },
       "exposure": {
         "hazard": "flood",
         "gdacs_event_id": "1104323",
@@ -9240,6 +10408,36 @@
         ],
         "gdp_proxy_interpretation": "Economic activity exposure proxy only; not observed loss, asset damage, business interruption, or a gridded local-GDP estimate."
       },
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-FL-1104323.json",
+        "source": "GDACS",
+        "method": "GDACS reported flood event/affected-area polygon · center-aligned context feature",
+        "qc_status": "pass"
+      },
+      "footprint_qc": {
+        "semantic_role": "reported_event_area_context",
+        "exposure_grade_eligible": false,
+        "inundation_status": "not_established",
+        "scientific_interpretation": "Selected GDACS flood geometry is a reported event/affected-area context feature; it is not interpreted as observed or modelled inundation extent.",
+        "status": "pass",
+        "reason": "center_aligned_source_feature",
+        "candidate_polygon_features": 2,
+        "selected_feature_index": 1,
+        "discarded_polygon_features": 1,
+        "reported_center_inside": true,
+        "reported_center_distance_km": 0.0,
+        "selected_area_km2": 15965.06,
+        "selected_feature_metadata_context_like": false,
+        "selection_policy": "single GDACS polygon feature aligned to the reported event coordinate; unrelated polygon features are not unioned",
+        "selected_bbox": [
+          -57.043,
+          -27.6064,
+          -54.6488,
+          -26.0922
+        ]
+      },
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-FL-1104323.json",
@@ -9683,36 +10881,6 @@
           "source_id": "1104313"
         }
       ],
-      "alert_level": "Green",
-      "footprint_qc": {
-        "semantic_role": "reported_event_area_context",
-        "exposure_grade_eligible": false,
-        "inundation_status": "not_established",
-        "scientific_interpretation": "Selected GDACS flood geometry is a reported event/affected-area context feature; it is not interpreted as observed or modelled inundation extent.",
-        "status": "pass",
-        "reason": "center_aligned_source_feature",
-        "candidate_polygon_features": 2,
-        "selected_feature_index": 1,
-        "discarded_polygon_features": 1,
-        "reported_center_inside": true,
-        "reported_center_distance_km": 0.0,
-        "selected_area_km2": 24734.0,
-        "selected_feature_metadata_context_like": false,
-        "selection_policy": "single GDACS polygon feature aligned to the reported event coordinate; unrelated polygon features are not unioned",
-        "selected_bbox": [
-          -94.13,
-          17.2509,
-          -90.9873,
-          18.6504
-        ]
-      },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-FL-1104313.json",
-        "source": "GDACS",
-        "method": "GDACS reported flood event/affected-area polygon · center-aligned context feature",
-        "qc_status": "pass"
-      },
       "exposure": {
         "hazard": "flood",
         "gdacs_event_id": "1104313",
@@ -9754,6 +10922,36 @@
         ],
         "gdp_proxy_interpretation": "Economic activity exposure proxy only; not observed loss, asset damage, business interruption, or a gridded local-GDP estimate."
       },
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-FL-1104313.json",
+        "source": "GDACS",
+        "method": "GDACS reported flood event/affected-area polygon · center-aligned context feature",
+        "qc_status": "pass"
+      },
+      "footprint_qc": {
+        "semantic_role": "reported_event_area_context",
+        "exposure_grade_eligible": false,
+        "inundation_status": "not_established",
+        "scientific_interpretation": "Selected GDACS flood geometry is a reported event/affected-area context feature; it is not interpreted as observed or modelled inundation extent.",
+        "status": "pass",
+        "reason": "center_aligned_source_feature",
+        "candidate_polygon_features": 2,
+        "selected_feature_index": 1,
+        "discarded_polygon_features": 1,
+        "reported_center_inside": true,
+        "reported_center_distance_km": 0.0,
+        "selected_area_km2": 24734.0,
+        "selected_feature_metadata_context_like": false,
+        "selection_policy": "single GDACS polygon feature aligned to the reported event coordinate; unrelated polygon features are not unioned",
+        "selected_bbox": [
+          -94.13,
+          17.2509,
+          -90.9873,
+          18.6504
+        ]
+      },
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-FL-1104313.json",
@@ -9798,7 +10996,6 @@
           "source_id": "1034505"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -9854,15 +11051,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 10926.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 4,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 10926.0,
-        "wildfire_start_date": "2026-12-12",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 5
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034505.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -9879,13 +11073,17 @@
         "relative_area_difference_pct": 0.56,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034505.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 4,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 10926.0,
+        "wildfire_start_date": "2026-12-12",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 5
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034505.json",
@@ -9931,7 +11129,6 @@
           "source_id": "1034528"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 0,
@@ -9987,15 +11184,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 13375.0
       },
-      "display_eligible": false,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 4,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 13375.0,
-        "wildfire_start_date": "2026-12-16",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 1
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034528.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -10012,13 +11206,17 @@
         "relative_area_difference_pct": 0.57,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034528.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 4,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 13375.0,
+        "wildfire_start_date": "2026-12-16",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 1
       },
+      "display_eligible": false,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034528.json",
@@ -13002,7 +14200,7 @@
       "lat": -0.585691,
       "lon": -80.408174,
       "status": "Active",
-      "updated": "Updated 4 days ago",
+      "updated": "Updated 5 days ago",
       "priority": "Review",
       "climate_link": "Not assessed",
       "summary": "Copernicus EMS Rapid Mapping activation EMSR939. Linked GDACS ID: FL1104167.",
@@ -13291,36 +14489,6 @@
           "source_id": "1104253"
         }
       ],
-      "alert_level": "Green",
-      "footprint_qc": {
-        "semantic_role": "reported_event_area_context",
-        "exposure_grade_eligible": false,
-        "inundation_status": "not_established",
-        "scientific_interpretation": "Selected GDACS flood geometry is a reported event/affected-area context feature; it is not interpreted as observed or modelled inundation extent.",
-        "status": "pass",
-        "reason": "center_aligned_source_feature",
-        "candidate_polygon_features": 2,
-        "selected_feature_index": 1,
-        "discarded_polygon_features": 1,
-        "reported_center_inside": true,
-        "reported_center_distance_km": 0.0,
-        "selected_area_km2": 83335.58,
-        "selected_feature_metadata_context_like": false,
-        "selection_policy": "single GDACS polygon feature aligned to the reported event coordinate; unrelated polygon features are not unioned",
-        "selected_bbox": [
-          116.9905,
-          -3.9747,
-          119.8748,
-          -0.2274
-        ]
-      },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-FL-1104253.json",
-        "source": "GDACS",
-        "method": "GDACS reported flood event/affected-area polygon · center-aligned context feature",
-        "qc_status": "pass"
-      },
       "exposure": {
         "hazard": "flood",
         "gdacs_event_id": "1104253",
@@ -13355,6 +14523,36 @@
         ],
         "gdp_proxy_interpretation": "Economic activity exposure proxy only; not observed loss, asset damage, business interruption, or a gridded local-GDP estimate."
       },
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-FL-1104253.json",
+        "source": "GDACS",
+        "method": "GDACS reported flood event/affected-area polygon · center-aligned context feature",
+        "qc_status": "pass"
+      },
+      "footprint_qc": {
+        "semantic_role": "reported_event_area_context",
+        "exposure_grade_eligible": false,
+        "inundation_status": "not_established",
+        "scientific_interpretation": "Selected GDACS flood geometry is a reported event/affected-area context feature; it is not interpreted as observed or modelled inundation extent.",
+        "status": "pass",
+        "reason": "center_aligned_source_feature",
+        "candidate_polygon_features": 2,
+        "selected_feature_index": 1,
+        "discarded_polygon_features": 1,
+        "reported_center_inside": true,
+        "reported_center_distance_km": 0.0,
+        "selected_area_km2": 83335.58,
+        "selected_feature_metadata_context_like": false,
+        "selection_policy": "single GDACS polygon feature aligned to the reported event coordinate; unrelated polygon features are not unioned",
+        "selected_bbox": [
+          116.9905,
+          -3.9747,
+          119.8748,
+          -0.2274
+        ]
+      },
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-FL-1104253.json",
@@ -13399,36 +14597,6 @@
           "source_id": "1104216"
         }
       ],
-      "alert_level": "Green",
-      "footprint_qc": {
-        "semantic_role": "reported_event_area_context",
-        "exposure_grade_eligible": false,
-        "inundation_status": "not_established",
-        "scientific_interpretation": "Selected GDACS flood geometry is a reported event/affected-area context feature; it is not interpreted as observed or modelled inundation extent.",
-        "status": "pass",
-        "reason": "center_aligned_source_feature",
-        "candidate_polygon_features": 2,
-        "selected_feature_index": 1,
-        "discarded_polygon_features": 1,
-        "reported_center_inside": true,
-        "reported_center_distance_km": 0.0,
-        "selected_area_km2": 6794.35,
-        "selected_feature_metadata_context_like": false,
-        "selection_policy": "single GDACS polygon feature aligned to the reported event coordinate; unrelated polygon features are not unioned",
-        "selected_bbox": [
-          -51.4004,
-          -23.2258,
-          -45.289,
-          -21.853
-        ]
-      },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-FL-1104216.json",
-        "source": "GDACS",
-        "method": "GDACS reported flood event/affected-area polygon · center-aligned context feature",
-        "qc_status": "pass"
-      },
       "exposure": {
         "hazard": "flood",
         "gdacs_event_id": "1104216",
@@ -13463,6 +14631,36 @@
         ],
         "gdp_proxy_interpretation": "Economic activity exposure proxy only; not observed loss, asset damage, business interruption, or a gridded local-GDP estimate."
       },
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-FL-1104216.json",
+        "source": "GDACS",
+        "method": "GDACS reported flood event/affected-area polygon · center-aligned context feature",
+        "qc_status": "pass"
+      },
+      "footprint_qc": {
+        "semantic_role": "reported_event_area_context",
+        "exposure_grade_eligible": false,
+        "inundation_status": "not_established",
+        "scientific_interpretation": "Selected GDACS flood geometry is a reported event/affected-area context feature; it is not interpreted as observed or modelled inundation extent.",
+        "status": "pass",
+        "reason": "center_aligned_source_feature",
+        "candidate_polygon_features": 2,
+        "selected_feature_index": 1,
+        "discarded_polygon_features": 1,
+        "reported_center_inside": true,
+        "reported_center_distance_km": 0.0,
+        "selected_area_km2": 6794.35,
+        "selected_feature_metadata_context_like": false,
+        "selection_policy": "single GDACS polygon feature aligned to the reported event coordinate; unrelated polygon features are not unioned",
+        "selected_bbox": [
+          -51.4004,
+          -23.2258,
+          -45.289,
+          -21.853
+        ]
+      },
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-FL-1104216.json",
@@ -13507,36 +14705,6 @@
           "source_id": "1104311"
         }
       ],
-      "alert_level": "Green",
-      "footprint_qc": {
-        "semantic_role": "reported_event_area_context",
-        "exposure_grade_eligible": false,
-        "inundation_status": "not_established",
-        "scientific_interpretation": "Selected GDACS flood geometry is a reported event/affected-area context feature; it is not interpreted as observed or modelled inundation extent.",
-        "status": "pass",
-        "reason": "center_aligned_source_feature",
-        "candidate_polygon_features": 2,
-        "selected_feature_index": 1,
-        "discarded_polygon_features": 1,
-        "reported_center_inside": true,
-        "reported_center_distance_km": 0.0,
-        "selected_area_km2": 11822.89,
-        "selected_feature_metadata_context_like": false,
-        "selection_policy": "single GDACS polygon feature aligned to the reported event coordinate; unrelated polygon features are not unioned",
-        "selected_bbox": [
-          -58.6638,
-          -27.4442,
-          -57.1821,
-          -25.7671
-        ]
-      },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-FL-1104311.json",
-        "source": "GDACS",
-        "method": "GDACS reported flood event/affected-area polygon · center-aligned context feature",
-        "qc_status": "pass"
-      },
       "exposure": {
         "hazard": "flood",
         "gdacs_event_id": "1104311",
@@ -13578,6 +14746,36 @@
         ],
         "gdp_proxy_interpretation": "Economic activity exposure proxy only; not observed loss, asset damage, business interruption, or a gridded local-GDP estimate."
       },
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-FL-1104311.json",
+        "source": "GDACS",
+        "method": "GDACS reported flood event/affected-area polygon · center-aligned context feature",
+        "qc_status": "pass"
+      },
+      "footprint_qc": {
+        "semantic_role": "reported_event_area_context",
+        "exposure_grade_eligible": false,
+        "inundation_status": "not_established",
+        "scientific_interpretation": "Selected GDACS flood geometry is a reported event/affected-area context feature; it is not interpreted as observed or modelled inundation extent.",
+        "status": "pass",
+        "reason": "center_aligned_source_feature",
+        "candidate_polygon_features": 2,
+        "selected_feature_index": 1,
+        "discarded_polygon_features": 1,
+        "reported_center_inside": true,
+        "reported_center_distance_km": 0.0,
+        "selected_area_km2": 11822.89,
+        "selected_feature_metadata_context_like": false,
+        "selection_policy": "single GDACS polygon feature aligned to the reported event coordinate; unrelated polygon features are not unioned",
+        "selected_bbox": [
+          -58.6638,
+          -27.4442,
+          -57.1821,
+          -25.7671
+        ]
+      },
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-FL-1104311.json",
@@ -13622,36 +14820,6 @@
           "source_id": "1104323"
         }
       ],
-      "alert_level": "Green",
-      "footprint_qc": {
-        "semantic_role": "reported_event_area_context",
-        "exposure_grade_eligible": false,
-        "inundation_status": "not_established",
-        "scientific_interpretation": "Selected GDACS flood geometry is a reported event/affected-area context feature; it is not interpreted as observed or modelled inundation extent.",
-        "status": "pass",
-        "reason": "center_aligned_source_feature",
-        "candidate_polygon_features": 2,
-        "selected_feature_index": 1,
-        "discarded_polygon_features": 1,
-        "reported_center_inside": true,
-        "reported_center_distance_km": 0.0,
-        "selected_area_km2": 15965.06,
-        "selected_feature_metadata_context_like": false,
-        "selection_policy": "single GDACS polygon feature aligned to the reported event coordinate; unrelated polygon features are not unioned",
-        "selected_bbox": [
-          -57.043,
-          -27.6064,
-          -54.6488,
-          -26.0922
-        ]
-      },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-FL-1104323.json",
-        "source": "GDACS",
-        "method": "GDACS reported flood event/affected-area polygon · center-aligned context feature",
-        "qc_status": "pass"
-      },
       "exposure": {
         "hazard": "flood",
         "gdacs_event_id": "1104323",
@@ -13693,6 +14861,36 @@
         ],
         "gdp_proxy_interpretation": "Economic activity exposure proxy only; not observed loss, asset damage, business interruption, or a gridded local-GDP estimate."
       },
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-FL-1104323.json",
+        "source": "GDACS",
+        "method": "GDACS reported flood event/affected-area polygon · center-aligned context feature",
+        "qc_status": "pass"
+      },
+      "footprint_qc": {
+        "semantic_role": "reported_event_area_context",
+        "exposure_grade_eligible": false,
+        "inundation_status": "not_established",
+        "scientific_interpretation": "Selected GDACS flood geometry is a reported event/affected-area context feature; it is not interpreted as observed or modelled inundation extent.",
+        "status": "pass",
+        "reason": "center_aligned_source_feature",
+        "candidate_polygon_features": 2,
+        "selected_feature_index": 1,
+        "discarded_polygon_features": 1,
+        "reported_center_inside": true,
+        "reported_center_distance_km": 0.0,
+        "selected_area_km2": 15965.06,
+        "selected_feature_metadata_context_like": false,
+        "selection_policy": "single GDACS polygon feature aligned to the reported event coordinate; unrelated polygon features are not unioned",
+        "selected_bbox": [
+          -57.043,
+          -27.6064,
+          -54.6488,
+          -26.0922
+        ]
+      },
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-FL-1104323.json",
@@ -13737,36 +14935,6 @@
           "source_id": "1104313"
         }
       ],
-      "alert_level": "Green",
-      "footprint_qc": {
-        "semantic_role": "reported_event_area_context",
-        "exposure_grade_eligible": false,
-        "inundation_status": "not_established",
-        "scientific_interpretation": "Selected GDACS flood geometry is a reported event/affected-area context feature; it is not interpreted as observed or modelled inundation extent.",
-        "status": "pass",
-        "reason": "center_aligned_source_feature",
-        "candidate_polygon_features": 2,
-        "selected_feature_index": 1,
-        "discarded_polygon_features": 1,
-        "reported_center_inside": true,
-        "reported_center_distance_km": 0.0,
-        "selected_area_km2": 24734.0,
-        "selected_feature_metadata_context_like": false,
-        "selection_policy": "single GDACS polygon feature aligned to the reported event coordinate; unrelated polygon features are not unioned",
-        "selected_bbox": [
-          -94.13,
-          17.2509,
-          -90.9873,
-          18.6504
-        ]
-      },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-FL-1104313.json",
-        "source": "GDACS",
-        "method": "GDACS reported flood event/affected-area polygon · center-aligned context feature",
-        "qc_status": "pass"
-      },
       "exposure": {
         "hazard": "flood",
         "gdacs_event_id": "1104313",
@@ -13808,6 +14976,36 @@
         ],
         "gdp_proxy_interpretation": "Economic activity exposure proxy only; not observed loss, asset damage, business interruption, or a gridded local-GDP estimate."
       },
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-FL-1104313.json",
+        "source": "GDACS",
+        "method": "GDACS reported flood event/affected-area polygon · center-aligned context feature",
+        "qc_status": "pass"
+      },
+      "footprint_qc": {
+        "semantic_role": "reported_event_area_context",
+        "exposure_grade_eligible": false,
+        "inundation_status": "not_established",
+        "scientific_interpretation": "Selected GDACS flood geometry is a reported event/affected-area context feature; it is not interpreted as observed or modelled inundation extent.",
+        "status": "pass",
+        "reason": "center_aligned_source_feature",
+        "candidate_polygon_features": 2,
+        "selected_feature_index": 1,
+        "discarded_polygon_features": 1,
+        "reported_center_inside": true,
+        "reported_center_distance_km": 0.0,
+        "selected_area_km2": 24734.0,
+        "selected_feature_metadata_context_like": false,
+        "selection_policy": "single GDACS polygon feature aligned to the reported event coordinate; unrelated polygon features are not unioned",
+        "selected_bbox": [
+          -94.13,
+          17.2509,
+          -90.9873,
+          18.6504
+        ]
+      },
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-FL-1104313.json",
@@ -15696,7 +16894,6 @@
           "source_id": "1034399"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 70603,
@@ -15752,15 +16949,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 13448.0
       },
-      "display_eligible": true,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 12,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 13448.0,
-        "wildfire_start_date": "2026-12-02",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 15
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034399.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -15777,13 +16971,17 @@
         "relative_area_difference_pct": 1.38,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034399.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 12,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 13448.0,
+        "wildfire_start_date": "2026-12-02",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 15
       },
+      "display_eligible": true,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034399.json",
@@ -15829,7 +17027,6 @@
           "source_id": "1034433"
         }
       ],
-      "alert_level": "Green",
       "exposure": {
         "hazard": "wildfire",
         "population_direct": 312,
@@ -15885,15 +17082,12 @@
         "interpretation": "Population exposure is modelled spatial exposure, not observed harm, casualties or evacuation.",
         "burned_area_ha": 12921.0
       },
-      "display_eligible": true,
-      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
-      "source_metrics": {
-        "wildfire_current_episode_id": 10,
-        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
-        "wildfire_burned_area_ha": 12921.0,
-        "wildfire_start_date": "2026-12-11",
-        "wildfire_last_detection": "2026-12-17",
-        "wildfire_duration_days": 6
+      "footprint": {
+        "status": "ready",
+        "path": "data/footprints/gdacs-WF-1034433.json",
+        "source": "GDACS",
+        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
+        "qc_status": "pass"
       },
       "footprint_qc": {
         "status": "pass",
@@ -15910,13 +17104,17 @@
         "relative_area_difference_pct": 0.37,
         "area_integrity_rule": "0.5 <= mapped_polygon_area/source_burned_area <= 2.0; coarse integrity gate, not an uncertainty interval"
       },
-      "footprint": {
-        "status": "ready",
-        "path": "data/footprints/gdacs-WF-1034433.json",
-        "source": "GDACS",
-        "method": "gdacs_gwis_episode_aligned_burned_area_perimeter_polygon",
-        "qc_status": "pass"
+      "source_metrics": {
+        "wildfire_current_episode_id": 10,
+        "wildfire_episode_alignment": "Headline burned area and population exposure are aligned to the same GDACS episode.",
+        "wildfire_burned_area_ha": 12921.0,
+        "wildfire_start_date": "2026-12-11",
+        "wildfire_last_detection": "2026-12-17",
+        "wildfire_duration_days": 6
       },
+      "display_eligible": true,
+      "display_rule": "green_requires_current_episode_10000ha_and_population_within_5km_gte_10000",
+      "alert_level": "Green",
       "climate_context": {
         "status": "ready",
         "path": "data/climate/event_timeseries/gdacs-WF-1034433.json",
@@ -16035,7 +17233,7 @@
       "lat": -0.585691,
       "lon": -80.408174,
       "status": "Active",
-      "updated": "Updated 4 days ago",
+      "updated": "Updated 5 days ago",
       "priority": "Review",
       "climate_link": "Not assessed",
       "summary": "Copernicus EMS Rapid Mapping activation EMSR939. Linked GDACS ID: FL1104167.",
@@ -16071,12 +17269,12 @@
     }
   ],
   "hazard_exposure": {
-    "calculated_at": "2026-12-17T15:12:21Z",
+    "calculated_at": "2026-12-18T15:06:42Z",
     "wildfire_rule": "GDACS Orange/Red visible; Green requires burned area >= 10,000 ha AND population within 5 km > 10,000. GDACS/GWIS POP scalars are preferred; polygon × GHSL is fallback only.",
     "storm_rule": "GDACS advisory pop39/pop74/popstormsurge preferred; polygon × GHSL is fallback when structured source exposure is unavailable. Orange/Red remain visible.",
     "interpretation": "Exposure is not observed harm, casualties, displacement, crop loss or economic loss.",
     "diagnostics": {
-      "wildfire_enriched": 62,
+      "wildfire_enriched": 70,
       "wildfire_polygon_missing": 0,
       "storm_enriched": 3,
       "storm_visible": 1,
@@ -16093,7 +17291,7 @@
     "wildfire_source_alignment": "GDACS/GWIS current-episode headline metrics; event-list values are discovery metadata only."
   },
   "asset_exposure": {
-    "calculated_at": "2026-12-17T15:16:51Z",
+    "calculated_at": "2026-12-18T15:09:32Z",
     "drought": "mapped area; MODIS 2024 land/forest area and FAO CROPGRIDS 2020 crop physical area when prepared",
     "wildfire": "MODIS 2024 forest area within mapped wildfire footprint when prepared",
     "flood_population": "GHSL 2025 population inside the QC-passed GDACS reported flood event-area polygon; labelled potentially affected population, not confirmed impact",
@@ -16110,13 +17308,13 @@
   },
   "footprint_diagnostics": {
     "canonical": {
-      "eligible": 90,
-      "ready": 90,
+      "eligible": 98,
+      "ready": 98,
       "missing": 0,
       "flood_qc_pass": 12,
       "flood_qc_failed": 0,
-      "wildfire_qc_pass": 62,
-      "wildfire_qc_failed": 0
+      "wildfire_qc_pass": 69,
+      "wildfire_qc_failed": 1
     },
     "display": {
       "eligible": 28,
@@ -16127,12 +17325,12 @@
       "wildfire_qc_pass": 2,
       "wildfire_qc_failed": 0
     },
-    "unique_source_geometries": 90,
+    "unique_source_geometries": 98,
     "incremental_refresh_note": "Diagnostics rebuilt from merged published event state; only changed source geometries were refetched this run."
   },
   "wildfire_display_diagnostics": {
     "visible_canonical_wildfires": 2,
-    "hidden_canonical_wildfires": 60,
+    "hidden_canonical_wildfires": 68,
     "published_wildfire_clusters": 0,
     "green_boundary_policy": "inclusive at 10,000 people within 5 km to avoid source-rounding threshold flicker",
     "identity_policy": "one eligible wildfire event per explicit source identity; no proximity clustering"
